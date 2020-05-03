@@ -8,7 +8,7 @@ dialog:create_label_left(col_spec, text)
 
 || Type | Description |
 |---|---|---|
-`col_spec` | `integer or {first, last}` | Index of the column or specification of the column-span, where the control is places.
+`col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
 `text` | `string` | Initial text-content of the label
 
 ### Return value
