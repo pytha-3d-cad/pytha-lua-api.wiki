@@ -4,7 +4,7 @@ Of course, we need to write a `main` function for our plugin:
 
 ```lua
 function main()
-    local data = {size = 500., name = "Box"}
+    local data = {size=500., name="Box"}
 	
     recreate_geometry(data)
 ```
