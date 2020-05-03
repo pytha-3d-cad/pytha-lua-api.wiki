@@ -1,0 +1,1 @@
+Creates and displays a dialog window to enable user interaction with the plugin.
