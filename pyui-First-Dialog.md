@@ -10,7 +10,7 @@ function main()
 ```
 We need somewhere to keep track of the currently entered data values and we find it useful to bundle them in one lua table (`data`). We have also created the initial version of the geometry, so that the user has a direct visual feedback (see below for the content of `recreate_geometry`).
 
-Now we create and display the modal dialog where we allow the user to enter the size of our box and give it a part-name.
+Now we create and display the modal dialog where we allow the user to enter the size of the box and to give it a (part-) name.
 ```lua
     pyui.run_modal_dialog(cube_dialog, data) 
 end
