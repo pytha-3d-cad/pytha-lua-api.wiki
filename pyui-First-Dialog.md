@@ -70,3 +70,8 @@ function recreate_geometry(data)
     ... 
 end
 ```
+
+We recommend that you take a look at some of the samples where you can find more elaborate dialogs.
+
+## See also
+[Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-dialog-layout)
