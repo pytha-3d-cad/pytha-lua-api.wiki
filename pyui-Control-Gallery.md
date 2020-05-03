@@ -8,6 +8,7 @@ Control | Api Call | Picture
 [`create_button()`](pyui.create_button) | A button that the user can press |
 [`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
 [`create_cancel_button()`](pyui.create_cancel_button) | Cancel button to abort the action and end the plugin |
+[`create_check_box()`](pyui.create_check_box) | Check box where the user can select an option (yes or no) |
 [`create_radio_button()`](pyui.create_radio_button) | Radio button to select one of several options |
 [`create_linked_radio_button()`](pyui.create_linked_radio_button) | Defines further options (the first option in the set must be a standard radio button) |
 [`create_drop_list()`](pyui.create_drop_list) | Drop-Down List to select one of several options |
