@@ -48,8 +48,8 @@ function test_dialog(dialog, data)
 	
 end
 
--- This tutorial is concerned with the dialog itself, so the geometry creation routine is not included
+
 function recreate_geometry(data)
- ...
+ ... -- This tutorial is concerned with the dialog itself, so the geometry creation routine is not included
 end
 ```
