@@ -1,4 +1,4 @@
-Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
+Creates a solid block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
 
 ```lua
 pytha.create_block(length, width, height, origin, options) 
