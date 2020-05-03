@@ -1,1 +1,1 @@
-From the perspective of the Lua api, all elements in PYTHA are referred to by **element handles**.
+From the perspective of the Lua api, all elements in PYTHA are referred to by **element handles**. All functions in the [[pytha]] api that create an element (like `pytha.create_block()`) return an element handle for the new part. 
