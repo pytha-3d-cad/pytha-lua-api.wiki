@@ -4,8 +4,9 @@ Create a label or static text. Labels are most often used to label/describe anot
 pyui.create_label_left(dialog, col_spec [,text])
 dialog:create_label_left(col_spec, text)
 ```
+### Parameters
 
-Parameter | Type | Description
+ | Type | Description
 ---|---|---
 `col_spec` | `integer or {first, last}` | Index of the column or specification of the column-span, where the control is places.
 `text` | `string` | Initial text-content of the label
