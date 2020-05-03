@@ -2,6 +2,8 @@
 
 A PYTHA-plugin is represented by a folder. The name of that folder is the display name of the plugin. For PYTHA to recognize a plugin, its folder must be located inside `PYTHA-Settings-Directory\plugins`, where PYTHA-Settings-Directory is the folder that you can access from PYTHA-Central. In a standard installation, its full path is `C:\Users\USERNAME\AppData\Roaming\PYTHA25.0`.
 
+
+
 ## Files
 
 Inside the plugin-folder, you can typically find the following files:
@@ -18,4 +20,11 @@ These are the source files of the plugin. PYTHA initially loads all files with a
 
 (Optional) Translation tables related to the pyui.getstring function.
 
-## Files
+
+
+## Execution
+
+When the plugin is invoked by the user, PYTHA tries to call the `function main()`. If no such function is defined, an error will be displayed for the user. If there are multiple `function main()` then any one of them will be executed.
+
+*Note:* when PYTHA "loads" the lua files, it actually reads the files and executes the lua code at file-scope. At this point in time, the Lua-Api entry points (e.g. `pytha.*` and `pyui.*`) are not available yet! So only place functions and initialization code at file-scope. 
+
