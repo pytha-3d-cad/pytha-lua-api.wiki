@@ -41,8 +41,8 @@ function test_dialog(dialog, data)
 		recreate_geometry(data)
 	end)
 
-	name:set_on_click_handler(function(state)
-		data.door_rh = state
+	name:set_on_change_handler(function(text)
+		data.name = text
 		recreate_geometry(data)
 	end)
 	
