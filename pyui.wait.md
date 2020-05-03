@@ -1,4 +1,4 @@
-Wait for the specified amount of time. This may be useful to display an intermediate geometry to the user. Note that the user can cancel the plugin execution even during wait.
+Wait for the specified amount of time. This may be useful to display an intermediate (geometric) state to the user. Note that the user can cancel the plugin execution even during wait.
  
 ```lua
 pyui.wait([duration])
