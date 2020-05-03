@@ -23,4 +23,4 @@ Type | Description
 
 ### See also:
 
-[[pytha]], [[element handles|pytha: Element Handles]]
+[pytha](pytha), [element handles](pytha-Element-Handles)
