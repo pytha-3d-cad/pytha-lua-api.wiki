@@ -1,6 +1,6 @@
 This is a small example showcasing, how easy it is to create a small plugin with an interactive dialog. The sample below is supposed to create a box of arbitrary size with a user-defined name.
 
-Of course, we need a `main` function:
+Of course, we need to write a `main` function for our plugin:
 
 ```lua
 function main()
