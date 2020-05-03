@@ -38,7 +38,7 @@ Now we create the controls.
     local cancel = dialog:create_cancel_button(2)
 ```
 
-The resulting layout looks like this:
+The resulting layout looks like this...
 
 [[images/cube-sample.png/]]
 
