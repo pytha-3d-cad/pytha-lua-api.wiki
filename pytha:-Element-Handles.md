@@ -1,0 +1,1 @@
+From the perspective of the Lua api, all elements in PYTHA are referred to by **element handles**.
