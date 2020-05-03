@@ -20,7 +20,11 @@ When controls are placed, they are docked from below into the highest accessible
 `XXX`
 
 </td><td></td><td></td><td></td></tr>
-<tr><td colspan="2" style="text-align:center;">YYY</td><td></td><td></td></tr>
+<tr><td colspan="2">
+
+`YYYYYYYYYYYYYY`
+
+</td><td></td><td></td></tr>
 <tr><td>
 
 `ZZZ`
