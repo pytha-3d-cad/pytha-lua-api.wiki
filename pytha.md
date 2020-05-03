@@ -6,4 +6,4 @@ A full list can be found in the sidebar on the right. Some important samples are
 
 ## See also:
 
-[pyui]
+[[pyui]]
