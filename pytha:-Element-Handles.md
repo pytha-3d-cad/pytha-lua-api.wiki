@@ -1,1 +1,3 @@
-From the perspective of the Lua api, all elements in PYTHA are referred to by **element handles**. All functions in the [[pytha]] api that create an element (like `pytha.create_block()`) return an element handle for the new part. 
+From the perspective of the Lua api, all elements in PYTHA are referred to by **element handles**. 
+
+All functions in the [[pytha]] api that create an element (like `pytha.create_block()`) return an element handle for the new part. And all modification functions take an element handle or a table of element handles as their parameter (in most instances, an element handle or a table of element handles can be supplied interchangably).
