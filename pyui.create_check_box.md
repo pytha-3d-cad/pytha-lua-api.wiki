@@ -19,7 +19,7 @@ Type | Description
 
 ## Events
 
-When the user changes the button state, the [on_click handler](pyui.set_on_click_handler) is called `on_click_handler(new_state)` with one boolean parameter `new_state` for the new state of the checkbox.
+When the user changes the check box state, the [on_click handler](pyui.set_on_click_handler) is called `on_click_handler(new_state)` with one boolean parameter `new_state` for the new state of the checkbox.
 
 ## See also
 [Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [set_on_click_handler](pyui.set_on_click_handler), [create_radio_button](pyui.create_radio_button)
