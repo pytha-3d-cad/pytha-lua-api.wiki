@@ -4,7 +4,6 @@ Control | Api Call | Picture
 [`create_label_left()`](pyui.create_label_left) | Same as label, but automatically related to the control on its right hand side |
 [`create_label_top()`](pyui.create_label_top) | Same as label, but automatically related to the next control below |
 [`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
-[`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
 [`create_button()`](pyui.create_button) | A button that the user can press |
 [`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
