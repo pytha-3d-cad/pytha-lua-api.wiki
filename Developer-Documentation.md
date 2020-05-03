@@ -1,3 +1,5 @@
 These pages contain a documentation of the PYTHA-Lua api for developers intent on creating plugins for PYTHA.
 
 A basic understanding of the programming language **Lua** is required. Many resources on Lua can be found on the web, but the guide "[Programming in Lua](https://www.lua.org/pil/contents.html)" is a very good starting point (note that this is the online version of a [book](https://www.lua.org/pil/) and the most recent editions are only available in print). For hardcore-programmers, we recommend the [Lua reference manual](https://www.lua.org/manual/5.3/).
+
+If you want to create your first PYTHA-Plugin, we recommend that you start from one of the provided samples. Take a look at the tutorial [[My first PYTHA-Plugin]] to get some ideas.
