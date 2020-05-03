@@ -13,8 +13,8 @@ Parameter | Type | Description
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the block
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the block
-`return`| `element_handle` | An [element handle](pytha: Element Handles) of the newly created part
+`return`| `element_handle` | An element handle of the newly created part
 
 ### See also:
 
-[[pytha]]
+[[pytha]], [[element handles|pytha: Element Handles]]
