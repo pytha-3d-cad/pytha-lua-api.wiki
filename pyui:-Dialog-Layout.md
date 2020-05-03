@@ -42,7 +42,9 @@ When controls are placed, they are docked from below into the highest accessible
 </tbody>
 </table>
 
-Note that the label gets to rest on the fourth row because the rows above are occupied and the text box will be placed on the second row, because `YYY...` prevents it from sliding into the first row
+Note that the label gets to rest on the fourth row because the rows above are occupied and the text box will be placed on the second row, because `YYY...` prevents it from sliding into the first row.
+
+While this may sound complicated at first, the layouts often come out naturally without much attention to placement.
 
 ## See also:
 [[pyui: Library of Controls]]
