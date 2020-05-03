@@ -24,7 +24,7 @@ As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been cr
 </td><td></td><td></td><td></td></tr>
 <tr><td colspan="2">
 
-`YYYYYYYYYYYYYY`
+`YYYYYYYYYYYYYYYYYYYYYYYYY`
 
 </td><td></td><td></td></tr>
 <tr><td>
@@ -33,12 +33,12 @@ As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been cr
 
 </td><td colspan="3">
 
-`New Edit Control`
+`^ New Edit Control ^`
 
 </td></tr>
 <tr><td>
 
-`New Label`
+`^ New Label ^`
 
 </td><td></td><td></td><td></td></tr>
 </tbody>
