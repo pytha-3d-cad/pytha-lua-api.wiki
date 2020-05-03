@@ -1,4 +1,4 @@
-Create a drop-down list for the user to select one of multiple options. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options.
+Create a drop-down list for the user to select one of multiple options. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options. Call [`set_control_selection`](pyui.set_control_selection) to initialize the selection status.
 
 Note that radio buttons are another way to present multiple options to the user. They require more space but are also more easily accessible.
  
@@ -23,4 +23,4 @@ Type | Description
 When the user changes the selected option of a drop list, the [on_change handler](pyui.set_on_change_handler) is called `on_change_handler(new_index)` with one integer argument for the newly selected option.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [set_on_click_handler](pyui.set_on_click_handler), [create_radio_button](pyui.create_radio_button), [create_check_box](pyui.create_check_box), [create_drop_list](pyui.create_drop_list)
+[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [set_on_click_handler](pyui.set_on_click_handler), [create_radio_button](pyui.create_radio_button), [create_check_box](pyui.create_check_box), [create_drop_list](pyui.create_drop_list)
