@@ -5,13 +5,19 @@ function main()
     local data = {size = 500., name = "Box"}
 	
     recreate_geometry(data) -- Create the box already
-	
-    -- Display the dialog. cube_dialog() is the initialization function and
+```
+We have already created the initial version of the geometry, so the user has a visual feedback right-away.
+
+Now we create and display the modal dialog where we allow the user to enter the size of our box and give it a part-name.
+```lua
     pyui.run_modal_dialog(cube_dialog, data) 
 end
 ```
+When we call `pyui.run_modal_dialog`, we pass the dialog initialization function and all other parameters, that it requires.
 
-Here comes the dialog function which creates the controls and hooks them up to the geometry creation logic.
+Now comes the definition of the dialog initialization function. It is responsible for creating the controls and hooking them up with the geometry creation logics. It receives all other arguments that we had passed to `pyui.run_modal_dialog` (here: `data`).
+
+Note that we could have placed it in a separate *.lua file if we had wanted to structure our code that way.
 
 ```lua
 function cube_dialog(dialog, data)
