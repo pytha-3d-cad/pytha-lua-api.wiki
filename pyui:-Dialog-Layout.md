@@ -50,8 +50,8 @@ While this may sound complicated at first, the layouts often come out naturally 
 
 ## Modifying the Grid-Placement
 
-In case a control is not placed into the natural position (like the text box in the example above), there are two possible work-arounds. Before creating the controls in the example, we could use
-- [[dialog:create_empty(2)|pyui.create_empty]] to create an empty placeholder. In the example, the placeholder would occupy space in column 2, row 3. So the subsequent text box would now be placed in row 4.
+In case a control is not placed into its expected position (like the text box in the example above), first check that you create all controls in their natural order. If you already do, then there are two ways to directly influence the grid placement. Before creating the offending control (the text box in our example), we could use
+- [[dialog:create_empty(2)|pyui.create_empty]] to create an empty placeholder. In the example, the placeholder would occupy space in column 2, row 3. So the subsequent text box would now be placed in row 4 next to the label.
 - [[dialog:create_align({1,4})|pyui.create_align]] to ensure that the subsequent controls from column 1 to and including column 4 now come to rest on the same row.
 
 ## See also:
