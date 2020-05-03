@@ -5,13 +5,44 @@ All functions that create controls take the column/columns for the control as th
 ```lua
 ...
 dialog:create_label_left(1, "Enter Text")
-dialog:create_edit_box({2,4})
+dialog:create_text_box({2,4})
 ```
-Here, the first call creates a label in the first column, the second call creates an edit box that spans all columns from 2 to (and including) 4.
+Here, the first call creates a label in the first column, the second call creates a text box that spans all columns from 2 to (and including) 4.
 
-When controls are placed, they are docked from below into the highest accessible row, like an upside-down tetris game. As an example, let `XXX` and `YYY` denote controls that have already been created when the code above is executed:
-Column1 | Column 2 | Column 3 | Column 4 
-:---:|:---:|:---:|:---:
-`XXX`| | | 
+When controls are placed, they are docked from below into the highest accessible row, like an upside-down tetris game. As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been created when the code above is executed:
+
+<table><thead>
+<tr><td>Column1</td><td>Column 2</td><td>Column 3</td><td>Column 4</td></tr>
+</thead>
+<tbody>
+<tr><td>
+
+`XXX`
+
+</td><td></td><td></td><td></td></tr>
+<tr><td colspan="2" style="text-align:center">
+
+`YYY`
+
+</td><td></td><td></td></tr>
+<tr><td>
+
+`ZZZ`
+
+</td><td colspan="3">
+
+`New Edit Control`
+
+</td></tr>
+<tr><td>
+
+`New Label`
+
+</td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+
+Note that the label gets to rest on the third row because the first and second are occupied and the text box will be placed on the second row, because `YYY` prevents it from sliding into the first row
+
 ## See also:
 [[pyui: Library of Controls]]
