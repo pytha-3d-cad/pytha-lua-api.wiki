@@ -1,4 +1,4 @@
-Here you can find a full list of the available controls in `pyui`:
+Here you can find a full list of the available controls in [`pyui`](pyui):
 
 Api Call | Control | Picture
 ---|---|---
