@@ -21,8 +21,6 @@ Now comes the definition of the dialog function. It will be responsible for crea
 
 Note that it receives all other arguments that we had passed to `pyui.run_modal_dialog` (here: `data`).
 
-Note also, that we could have placed it in a separate *.lua file if we had wanted to structure our code that way.
-
 ```lua
 function cube_dialog(dialog, data)
     dialog:set_window_title("My Cube")
@@ -60,8 +58,13 @@ And thet was it for the dialog initialization function.
 
 ```lua
 end
+```
 
+Note also, that we could have placed it in a separate *.lua file if we had wanted to structure our code that way.
 
+What is still missing is the geometry creation function. It's not the focus of this tutorial, but for completeness, we list it now:
+
+```lua
 function recreate_geometry(data)
     -- This tutorial is concerned with the dialog itself, so the geometry creation routine is not included
     ... 
