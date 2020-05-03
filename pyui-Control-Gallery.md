@@ -1,4 +1,6 @@
-Control | Api Call | Picture
+Here you can find a full list of the available controls in `pyui`:
+
+Api Call | Control | Picture
 ---|---|---
 [`create_label()`](pyui.create_label) | Label or Static Text |
 [`create_label_left()`](pyui.create_label_left) | Same as label, but automatically related to the control on its right hand side |
