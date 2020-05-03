@@ -1,6 +1,6 @@
-Dialog layout is based on a regular grid and the widths and heights of controls is inferred automatically.
+Dialog layout is based on a regular grid and the widths and heights of controls are inferred automatically.
 
-All functions that create controls take the column/columns for the control as their first parameter:
+All functions that create controls take the column position of the control as their first parameter:
 
 ```lua
 ...
@@ -9,7 +9,9 @@ dialog:create_text_box({2,4})
 ```
 Here, the first call creates a label in the first column, the second call creates a text box that spans all columns from 2 to (and including) 4.
 
-When controls are placed, they are docked from below into the highest accessible row, like an upside-down tetris game. As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been created in the dialog when the code above is executed:
+The row position of the controls is inferred automatically: When controls are placed, they are docked from below into the highest accessible row. Imagine this like an upside-down tetris game. 
+
+As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been created in the dialog when the code above is executed:
 
 <table><thead>
 <tr><td>Column1</td><td>Column 2</td><td>Column 3</td><td>Column 4</td></tr>
