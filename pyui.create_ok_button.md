@@ -22,4 +22,4 @@ Type | Description
 There is no on_click handler for the Ok-button!
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_on_click_handler](pyui.set_on_click_handler), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button)
+[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button)
