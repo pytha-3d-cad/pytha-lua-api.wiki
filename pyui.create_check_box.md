@@ -1,4 +1,4 @@
-Create a check box for the user to select an option (yes or no). Use the `set_control_checked` function to initialize the control state.
+Create a check box for the user to select an option (yes or no). Use the [`set_control_checked`](pyui.set_control_checked) function to initialize the control state.
  
 ```lua
 pyui.create_check_box(dialog, col_spec [,text])
