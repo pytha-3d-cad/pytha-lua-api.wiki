@@ -40,6 +40,8 @@ Now we create the controls.
 
 The resulting layout looks like this:
 
+[[images/cube-sample.png/]]
+
 Now we connect the control handlers. We react interactively to changes in the user input, because this gives a much superior user experience compared to evaluating the form only when the user presses Ok.
 
 ```lua
