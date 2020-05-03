@@ -1,5 +1,7 @@
 Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
 
+Similar to the `Parts->Block` function in the PYTHA user interface.
+
 ```lua
 pytha.create_block(length, width, height [,origin [,options]]) 
 ```
