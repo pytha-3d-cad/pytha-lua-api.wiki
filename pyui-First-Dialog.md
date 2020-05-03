@@ -17,9 +17,11 @@ end
 ```
 When we call `pyui.run_modal_dialog`, we pass the dialog initialization function and all other parameters, that it requires.
 
-Now comes the definition of the dialog initialization function. It is responsible for creating the controls and hooking them up with the geometry creation logics. It receives all other arguments that we had passed to `pyui.run_modal_dialog` (here: `data`).
+Now comes the definition of the dialog function. It will be responsible for creating the controls and hooking them up with the geometry creation logics. 
 
-Note that we could have placed it in a separate *.lua file if we had wanted to structure our code that way.
+Note that it receives all other arguments that we had passed to `pyui.run_modal_dialog` (here: `data`).
+
+Note also, that we could have placed it in a separate *.lua file if we had wanted to structure our code that way.
 
 ```lua
 function cube_dialog(dialog, data)
