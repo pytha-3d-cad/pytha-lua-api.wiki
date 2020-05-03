@@ -1,6 +1,16 @@
 Control | Api Call | Picture
 ---|---|---
- [`create_label()`](pyui.create_label) | Label or Static Text |
- [`create_label_left()`](pyui.create_label_left) | Same as label, but automatically related to the control on its right hand side |
- [`create_label_top()`](pyui.create_label_top) | Same as label, but automatically related to the next control below |
- [`create_label()`](pyui.create_label) | Label or Static Text |
+[`create_label()`](pyui.create_label) | Label or Static Text |
+[`create_label_left()`](pyui.create_label_left) | Same as label, but automatically related to the control on its right hand side |
+[`create_label_top()`](pyui.create_label_top) | Same as label, but automatically related to the next control below |
+[`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
+[`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
+[`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
+[`create_button()`](pyui.create_button) | A button that the user can press |
+[`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
+[`create_cancel_button()`](pyui.create_cancel_button) | Cancel button to abort the action and end the plugin |
+[`create_radio_button()`](pyui.create_radio_button) | Radio button to select one of several options |
+[`create_linked_radio_button()`](pyui.create_linked_radio_button) | Defines further options (the first option in the set must be a standard radio button) |
+[`create_drop_list()`](pyui.create_drop_list) | Drop-Down List to select one of several options |
+[`create_combo_box()`](pyui.create_combo_box) | Combo-Box, where the user can either select a pre-defined option or enter a custom text |
+
