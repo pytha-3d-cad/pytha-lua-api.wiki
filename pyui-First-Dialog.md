@@ -6,7 +6,7 @@ Of course, we need to write a `main` function for our plugin:
 function main()
     local data = {size = 500., name = "Box"}
 	
-    recreate_geometry(data) -- Create the box already
+    recreate_geometry(data)
 ```
 We need somewhere to keep track of the currently entered data values and we find it useful to bundle them in one lua table. We have also created the initial version of the geometry, so that the user has a direct visual feedback.
 
