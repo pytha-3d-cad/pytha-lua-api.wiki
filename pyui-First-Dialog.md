@@ -66,8 +66,11 @@ What is still missing is the geometry creation function. It's not the focus of t
 
 ```lua
 function recreate_geometry(data)
-    -- This tutorial is concerned with the dialog itself, so the geometry creation routine is not included
-    ... 
+    if data.current_element ~= nil
+        pytha.delete_element(data.current_element)
+    end
+    data.current_element = pytha.create_block(data.size, data.size, data.size, {0, 0, 0})
+    pytha.set_element_attributes(data.current_element, "name", data.name)
 end
 ```
 
