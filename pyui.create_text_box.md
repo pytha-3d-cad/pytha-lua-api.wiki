@@ -1,7 +1,5 @@
 Create an editable text box or edit control. This is often the main way to get text or numeric input from the user.
 
-When the user changes the text in the control, the [on_change handler](pyui.set_on_change_handler) is called.
-
 ```lua
 pyui.create_text_box(dialog, col_spec [,text])
 dialog:create_text_box(col_spec, text)
@@ -18,6 +16,10 @@ dialog:create_text_box(col_spec, text)
 Type | Description
 ---|---
 `control_handle` | A handle to the newly created control
+
+## Note
+
+When the user changes the text in the control, the [on_change handler](pyui.set_on_change_handler) is called.
 
 ## See also
 [Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler), [create_text_display](pyui.create_text_display), [create_label](pyui.create_label)
