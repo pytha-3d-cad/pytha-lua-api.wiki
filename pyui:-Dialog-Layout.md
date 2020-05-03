@@ -9,7 +9,7 @@ dialog:create_text_box({2,4})
 ```
 Here, the first call creates a label in the first column, the second call creates a text box that spans all columns from 2 to (and including) 4.
 
-When controls are placed, they are docked from below into the highest accessible row, like an upside-down tetris game. As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been created when the code above is executed:
+When controls are placed, they are docked from below into the highest accessible row, like an upside-down tetris game. As an example, let `XXX`, `YYY`, `ZZZ` denote controls that have already been created in the dialog when the code above is executed:
 
 <table><thead>
 <tr><td>Column1</td><td>Column 2</td><td>Column 3</td><td>Column 4</td></tr>
