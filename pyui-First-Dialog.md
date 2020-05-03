@@ -1,4 +1,6 @@
-This is a small example showcasing, how easy it is to create a small interactive plugin with a dialog
+This is a small example showcasing, how easy it is to create a small plugin with an interactive dialog. The sample below is supposed to create a box of arbitrary size with a user-defined name.
+
+Of course, we need a `main` function:
 
 ```lua
 function main()
@@ -6,7 +8,7 @@ function main()
 	
     recreate_geometry(data) -- Create the box already
 ```
-We have already created the initial version of the geometry, so the user has a visual feedback right-away.
+We need somewhere to keep track of the currently entered data values and we find it useful to bundle them in one lua table. We have also created the initial version of the geometry, so that the user has a direct visual feedback.
 
 Now we create and display the modal dialog where we allow the user to enter the size of our box and give it a part-name.
 ```lua
