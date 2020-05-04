@@ -1,0 +1,1 @@
+Pick a point in the user interface
