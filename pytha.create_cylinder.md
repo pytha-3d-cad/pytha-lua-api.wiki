@@ -13,8 +13,8 @@ Parameter | Type | Description
 `height` | `number` | Height of the block (in z-direction)   
 `origin` | `{x,y,z}` | Optional: origin point of the block
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the block
-`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the block
+`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the part
+`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the part
 
 ### Return value
 Type | Description
