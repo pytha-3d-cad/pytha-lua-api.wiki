@@ -5,16 +5,13 @@ Key/Value | Allowed input | Description
 ---|---|---
 `Key` | `u_axis`, `v_axis`, `w_axis` | Specifying the axes with a string key
 `Value` | `x`, `y`, `z`, `-x`, `-y`, `-z`, | Corresponding to unit vectors in the according direction
-`Value` | `number` | Height of the block (in z-direction)   
-`origin` | `{x,y,z}` | Optional: origin point of the block
-`options` | `{...}` | Optional: a table that may contain the following options:
-`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the block
-`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the block
+`Value` | `{x,y,z}` | Any directional vector
 
 ### Example
 ```lua
 pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = 'z'}) 
 ```
+
 
 ### See also
 [pytha.create_block](pytha.create_block)
