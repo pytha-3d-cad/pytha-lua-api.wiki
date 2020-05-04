@@ -2,7 +2,7 @@ By default, PYHTA uses the currently active coordinate system, i.e. either globa
 The optional parameter  has to be given as a table.
 
 Key/Value | Allowed input | Description
----|---
+---|---|---
 `Key` | `u_axis`, 'v_axis', 'w_axis' | Specifying the axes with a string key
 `Value` | `x`, 'y', `z`, '-x',`-y`, '-z', | Corresponding to unit vectors in the according direction
 `Value` | `number` | Height of the block (in z-direction)   
