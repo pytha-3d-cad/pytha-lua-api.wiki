@@ -1,0 +1,1 @@
+Pick many parts in the scene. Box dragging is also allowed.
