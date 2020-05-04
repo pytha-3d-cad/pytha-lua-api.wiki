@@ -15,6 +15,7 @@ Parameter | Type | Description
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the block
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the block
+`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the block
 
 ### Return value
 Type | Description
@@ -23,4 +24,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes and directions)
