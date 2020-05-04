@@ -1,0 +1,1 @@
+Loads a table from a settings file. Can be used to initialize dialog default values
