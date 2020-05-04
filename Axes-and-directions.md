@@ -7,6 +7,8 @@ Key/Value | Allowed input | Description
 `Value` | `x`, `y`, `z`, `-x`, `-y`, `-z`, | Corresponding to unit vectors in the according direction
 `Value` | `{x,y,z}` | Any directional vector
 
+ALl vectors will be converted into a right-handed orthonormal coordinate system. Therefore, specifying two vectors results in a well defined orientation and the following example is a valid coordinate system.
+
 ### Example
 ```lua
 pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = 'z'}) 
