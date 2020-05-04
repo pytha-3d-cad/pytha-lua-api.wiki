@@ -3,8 +3,8 @@ The optional parameter  has to be given as a table.
 
 Key/Value | Allowed input | Description
 ---|---|---
-`Key` | `u_axis`, 'v_axis', 'w_axis' | Specifying the axes with a string key
-`Value` | `x`, 'y', `z`, '-x',`-y`, '-z', | Corresponding to unit vectors in the according direction
+`Key` | `u_axis`, `v_axis`, `w_axis` | Specifying the axes with a string key
+`Value` | `x`, `y`, `z`, `-x`, `-y`, `-z`, | Corresponding to unit vectors in the according direction
 `Value` | `number` | Height of the block (in z-direction)   
 `origin` | `{x,y,z}` | Optional: origin point of the block
 `options` | `{...}` | Optional: a table that may contain the following options:
