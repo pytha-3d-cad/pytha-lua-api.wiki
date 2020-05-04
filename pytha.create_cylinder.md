@@ -3,7 +3,7 @@ Creates a [cylinder](https://en.wikipedia.org/wiki/Cylinder#Right_circular_cylin
 Similar to the `Parts -> Cylinder` function in the PYTHA user interface.
 
 ```lua
-pytha.create_block(length, width, height [,origin [,options]]) 
+pytha.create_cylinder(length, width, height [,origin [,options]]) 
 ```
 
 Parameter | Type | Description
