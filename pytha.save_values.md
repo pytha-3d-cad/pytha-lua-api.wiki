@@ -1,0 +1,1 @@
+Saves a table to a settings file
