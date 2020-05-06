@@ -14,7 +14,7 @@ Parameter | Type | Description
 `cross_section.length` | `number` | For rectangles: Length
 `cross_section.width` | `number` | For rectangles: Width
 `cross_section.radius` | `number` | For circles: Radius
-`cross_section.segments` | `number` | Optional: For circles: Number of segments
+`cross_section.segments` | `number` | For circles: Optional: Number of segments 
 
 ### Return value
 Type | Description
