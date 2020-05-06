@@ -8,7 +8,6 @@ pytha.create_sphere(radius [,origin [,options]])
 
 Parameter | Type | Description
 ---|---|---
-`height` | `number` | Height of the cylinder (in z-direction)
 `radius` | `number` | Radius of the cylinder 
 `origin` | `{x,y,z}` | Optional: origin point of the cylinder 
 `options` | `{...}` | Optional: a table that may contain the following options:
