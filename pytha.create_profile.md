@@ -1,4 +1,4 @@
-Creates a profile (mathematically a [straight prism](https://en.wikipedia.org/wiki/Prism_(geometry))) in PYTHA as new part. It uses an element handle to a face (e.g. a [poly_face](pytha-Element-Handles)) as its cross section.
+Creates a profile (mathematically a [straight prism](https://en.wikipedia.org/wiki/Prism_(geometry))) in PYTHA as new part. It uses an element handle to a face-part (e.g. a [poly_face](pytha-Element-Handles)) as its cross section.
 
 Similar to the `Parts -> Profile` function in the PYTHA user interface.
 
