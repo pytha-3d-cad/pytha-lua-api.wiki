@@ -15,7 +15,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`element_handle` | An element handle of the newly created part. If multiple parts are created, the return value will be a table of element handles.
+{`element_handle`, ...} | A table containing the element handles of the newly created parts (Often it is just one). 
 
 
 ### Additional information
