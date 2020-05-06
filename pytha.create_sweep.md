@@ -9,7 +9,7 @@ pytha.create_sweep(base_part, cross_section [,options])
 Parameter | Type | Description
 ---|---|---
 `base_part` | `element_handle` | The face (or faces) in the base part is used as the cross section of the profile
-`cross_section` | `{...}` | A table that may contain the following options:
+`cross_section` | `{...}` | Either an element handle to a face :
 `cross_section.type` | `string` | Optional: a table that may contain the following options:
 
 ### Return value
