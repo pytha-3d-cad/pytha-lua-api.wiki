@@ -9,11 +9,11 @@ pytha.create_sphere(radius [,origin [,options]])
 Parameter | Type | Description
 ---|---|---
 `radius` | `number` | Radius of the cylinder 
-`origin` | `{x,y,z}` | Optional: origin point of the cylinder 
+`origin` | `{x,y,z}` | Optional: center point of the sphere
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the cylinder 
-`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the cylinder 
-`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the cylinder 
+`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the sphere
+`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the sphere
+`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the sphere
 `options.segments` | `{x,y,z}` | Longitude segments of the sphere
 `options.latitude_segments` | `{x,y,z}` | Latitude segments of the sphere
 
