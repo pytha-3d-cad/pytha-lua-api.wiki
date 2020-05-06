@@ -10,7 +10,7 @@ Parameter | Type | Description
 ---|---|---
 `base_part` | `element_handle` | The face (or faces) in the base part is used as the cross section of the profile
 `height` | `number` | Height of the profile, perpendicular to the face orientation
-
+`options` | `{...}` | Optional: a table that may contain the following options:
 
 ### Return value
 Type | Description
