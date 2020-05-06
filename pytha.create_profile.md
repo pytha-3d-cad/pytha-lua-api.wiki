@@ -3,7 +3,7 @@ Creates a profile (mathematically a [straight prism](https://en.wikipedia.org/wi
 Similar to the `Parts -> Profile` function in the PYTHA user interface.
 
 ```lua
-pytha.create_profile(base_part, height) 
+pytha.create_profile(base_part, height [,options]) 
 ```
 
 Parameter | Type | Description
