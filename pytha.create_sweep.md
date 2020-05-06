@@ -1,4 +1,4 @@
-Creates a profile (mathematically a [straight prism](https://en.wikipedia.org/wiki/Prism_(geometry))) in PYTHA as new part. It uses an element handle to a face-part (e.g. a [poly_face](pytha.create_poly_face)) as its cross section.
+Creates a sweep along a line in PYTHA as new part. It uses an element handle to a face-part (e.g. a [poly_face](pytha.create_poly_face)) as its cross section.
 
 Similar to the `Parts -> Sweep` function in the PYTHA user interface.
 
