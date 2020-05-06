@@ -20,7 +20,7 @@ Parameter | Type | Description
 `options.top_radius` | `{x,y,z}` | Top radius of the cylinder.
 
 ### Additional information
-By specifying `options.top_radius`, both a [frustum](https://en.wikipedia.org/wiki/Frustum) can be created as well as a [cone](https://en.wikipedia.org/wiki/Cone) by setting `options.radius_2 = 0`
+By specifying `options.top_radius`, both a [frustum](https://en.wikipedia.org/wiki/Frustum) can be created as well as a [cone](https://en.wikipedia.org/wiki/Cone) by setting `options.top_radius = 0`
 
 ### Return value
 Type | Description
