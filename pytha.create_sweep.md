@@ -10,7 +10,7 @@ Parameter | Type | Description
 ---|---|---
 `base_part` | `element_handle` | The face (or faces) in the base part is used as the cross section of the profile
 `cross_section` | `element_handle` or `{...}` | Either an element handle to a face-part or a table specifying the cross section:
-`cross_section.type` | `string` | Specifies the shape of the cross section: `rectangle` or `circle`
+`cross_section.type` | `string` | Specifies the shape of the cross section: `"rectangle"` or `"circle"`
 
 ### Return value
 Type | Description
