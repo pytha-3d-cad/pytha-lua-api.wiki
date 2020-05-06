@@ -17,8 +17,6 @@ Parameter | Type | Description
 `options.segments` | `{x,y,z}` | Longitude segments of the sphere
 `options.latitude_segments` | `{x,y,z}` | Latitude segments of the sphere
 
-### Additional information
-By specifying `options.top_radius`, both a [frustum](https://en.wikipedia.org/wiki/Frustum) can be created as well as a [cone](https://en.wikipedia.org/wiki/Cone) by setting `options.top_radius = 0`
 
 ### Return value
 Type | Description
