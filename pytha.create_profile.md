@@ -3,13 +3,14 @@ Creates a profile (mathematically a [straight prism](https://en.wikipedia.org/wi
 Similar to the `Parts -> Profile` function in the PYTHA user interface.
 
 ```lua
-pytha.create_prism(height, base_part) 
+pytha.create_profile(base_part, height) 
 ```
 
 Parameter | Type | Description
 ---|---|---
+`base_part` | `element_handle` | The face (or faces) in the base part is used as the cross section of the profile
 `height` | `number` | Height of the profile, perpendicular to the face orientation
-`base_part` | `handle` | Handle to the part containing the face used as cross section
+
 
 ### Return value
 Type | Description
