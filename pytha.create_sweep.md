@@ -29,4 +29,4 @@ If `base_part` contains multiple faces, profiles over all faces will be created.
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [create_block](pytha.create_block), [create_cylinder](pytha.create_cylinder), [create_sweep](pytha.create_sweep)
+[pytha](pytha), [element handles](pytha-Element-Handles), [create_block](pytha.create_block), [create_cylinder](pytha.create_cylinder), [create_profile](pytha.create_profile)
