@@ -16,6 +16,10 @@ Parameter | Type | Description
 `segment.bulge` | `number` | Maximum distance between the secant and the arc, positive for counter-clockwise arcs
 `segment.angle` | `number` | Angle of the arc, positive for counter-clockwise arcs
 `holes` | `{hole_points, hole_segments, ...}` | Alternating hole-coordinates and hole-segments, similar to `loop_points` and `loop_segments`
+`options` | `{...}` | Optional: a table that may contain the following options:
+`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
+`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the plane
+`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the plane-normal
 
 ### Return value
 Type | Description
