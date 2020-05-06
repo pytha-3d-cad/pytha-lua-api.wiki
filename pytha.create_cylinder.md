@@ -29,4 +29,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_block](pytha.create_block), [create_sphere](pytha.create_sphere)
