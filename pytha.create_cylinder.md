@@ -3,7 +3,7 @@ Creates a [cylinder](https://en.wikipedia.org/wiki/Cylinder) in PYTHA as new par
 Similar to the `Parts -> Cylinder` function in the PYTHA user interface. 
 
 ```lua
-pytha.create_cylinder(height, radius, [,origin [,options]]) 
+pytha.create_cylinder(height, radius [,origin [,options]]) 
 ```
 
 Parameter | Type | Description
