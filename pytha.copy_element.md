@@ -20,8 +20,6 @@ Type | Description
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be copied as well and the structural hierarchy of the groups will be preserved. 
 
-To perform multiple copies with a constant displacement, the function can be iterated multiple times with the returned table as the next `element` parameter.
-
 To perform a rotational copy, copy with a `distance` of `{0,0,0}` and rotate the returned table with [rotate_element](pytha.rotate_element)
 
 ### See also:
