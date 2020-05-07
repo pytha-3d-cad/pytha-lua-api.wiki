@@ -15,7 +15,6 @@ Parameter | Type | Description
 `segment_i.orientation` | `"cw"` or `"ccw"` | For radius specification: clockwise or counter-clockwise orientation
 `segment_i.select_arc` | `"small"`, `"large"` | For radius specification: selection of the small or large arc with that radius and orientation
 `segment.bulge` | `number` | Maximum distance between the secant and the arc, positive for counter-clockwise arcs
-
 `origin` | `{x,y,z}` | Optional: offset of the whole polyline
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
