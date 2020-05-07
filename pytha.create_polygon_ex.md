@@ -3,12 +3,11 @@ Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)
 Similar to the `Faces -> Polygon` function in the PYTHA user interface.
 
 ```lua
-pytha.create_polygon_ex(loops [, origin [,options]]]]) 
+pytha.create_polygon_ex({loop_points_1, loop_segments_1 [,loop_points_2, loop_segments_2 [,...]]}, [,origin [,options]]]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
-`loops` | `{loop_points_1, loop_segments_1 [,loop_points_2, loop_segments_2 [,...]]}` | Alternating hole-coordinates and hole-segments, similar to `loop_points` and `loop_segments`
 `loop_points_*` | `{{u,v [,w]}, ...}` | Coordinates of the loop points
 `loop_segments_*` | `{segment_1, segment_2, ...}` | Optional specification of the segments, where each segment may be a table to indicate the following options:
 `segment_*.angle` | `number` | Angle of the arc, positive for counter-clockwise arcs
