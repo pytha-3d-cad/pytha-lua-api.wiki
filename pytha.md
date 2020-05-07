@@ -15,4 +15,4 @@ You max also want to read about the following important concepts
 
 ## See also:
 
-[[pyui]]
+[pyio](pyio), [pyui](pyui)
