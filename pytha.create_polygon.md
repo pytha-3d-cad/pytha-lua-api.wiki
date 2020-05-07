@@ -29,4 +29,5 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
+
