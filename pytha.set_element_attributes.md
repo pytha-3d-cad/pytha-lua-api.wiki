@@ -3,7 +3,7 @@ Assigns a table of attributes to a single element or a table of elements.
 Similar to the `Attributes -> Attribute Dialog` function in the PYTHA user interface.
 
 ```lua
-pytha.set_elements_attributes(element, attributes) 
+pytha.set_element_attributes(element, attributes) 
 ```
 
 Parameter | Type | Description
