@@ -12,7 +12,7 @@ Parameter | Type | Description
 ---|---|---
 `type` | `string` | `"open"` or `"closed"` indicates whether the polyline is closed
 `points` | `{{u,v [,w]}, ...}` | Coordinates of the points
-`origin` | {x,y,z} | Offset for the whole polyline
+`origin` | {x,y,z} | Optional: offset for the whole polyline
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the plane
