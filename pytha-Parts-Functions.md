@@ -8,3 +8,7 @@ Sphere | [`create_sphere`](pytha.create_sphere)
 Cone | [`create_cylinder`](pytha.create_cylinder) (with `options.radius_top = 0`)
 Profile | [`create_profile`](pytha.create_profile)
 Sweep| [`create_sweep`](pytha.create_sweep)
+
+## See also:
+
+[Faces Functions](pytha Faces Functions), [Edges Functions](pytha Edges Functions), [Part Tools Functions](pytha Part Tools Functions), 
