@@ -1,6 +1,6 @@
 Deletes a single element or a table of elements.
 
-Similar to the `Part tools -> Delete parts` function in the PYTHA user interface.
+Similar to the `Part tools I -> Delete` function in the PYTHA user interface.
 
 ```lua
 pytha.delete_element(element) 
