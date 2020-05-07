@@ -1,6 +1,6 @@
 Copies a single element or a table of elements by a given distance.
 
-Similar to the `Part tools -> Copy` function in the PYTHA user interface.
+Similar to the `Part Tools I -> Copy` function in the PYTHA user interface.
 
 ```lua
 pytha.copy_element(element, distance [,copies]) 
