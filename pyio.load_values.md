@@ -32,8 +32,12 @@ function merge_tables(dst, src)
     local t = type(dst[k])
     if t == "nil" then
       dst[k] = v  
-    elseif t == "table" and type(v) == "table" then
-      merge_tables(dst[k], v)
+    elseif type(v) == "table" then
+      if t == "table" then
+        merge_tables(dst[k], v)
+      else
+        dst[k] = v
+      end
     end
   end
 end
