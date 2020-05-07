@@ -13,4 +13,4 @@ Many of the other functions (e.g. Rectangle rounded or Triangle) can easily be s
 
 ## See also:
 
-[Parts Functions](pytha-Parts-Functions), [Edges Functions](pytha-Edges-Functions)
+[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Edges Functions](pytha-Edges-Functions)
