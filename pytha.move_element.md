@@ -16,4 +16,4 @@ If `base_part` contains element handles to groups, all members of these group wi
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [create_block](pytha.create_block), [create_cylinder](pytha.create_cylinder), [create_sweep](pytha.create_sweep)
+[pytha](pytha), [element handles](pytha-Element-Handles), 
