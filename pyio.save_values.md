@@ -12,7 +12,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`boolean` | `true` for success, `false` for failure 
+`boolean` | `true` for success, `false` if the file cannot be opened
 
 ### Remarks:
 
