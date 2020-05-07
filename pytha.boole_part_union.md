@@ -1,1 +1,22 @@
-Boolean Union
+Creates the Boolean union of a set of parts (geometrically adding the parts). The result is a single part.
+
+Similar to the `Part tools I -> Boolean -> Union` function in the PYTHA user interface.
+
+```lua
+pytha.boole_part_union(elements) 
+```
+
+Parameter | Type | Description
+---|---|---
+`elements` | `{element_handle_1, ...}` | A table of element handles of all the parts that should be added
+
+### Return
+
+Type | Description
+---|---
+`element_handle` | The element handle of the resulting part
+
+
+### See also:
+
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles),[group_elements](pytha.group_elements)
