@@ -16,4 +16,4 @@ If `base_part` contains element handles to groups, all members of these group wi
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), 
+[pytha](pytha), [element handles](pytha-Element-Handles), [copy_element](pytha.copy_element)
