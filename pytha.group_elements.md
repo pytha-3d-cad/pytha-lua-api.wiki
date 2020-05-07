@@ -20,4 +20,4 @@ Groups may contain subgroups, but are purely restricted to a tree-like structure
 
 ### See also:
 
-[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [dissolve_groups](pytha.dissolve_groups)
+[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [dissolve_group](pytha.dissolve_group)
