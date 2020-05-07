@@ -9,4 +9,4 @@ Circle | [`create_circle`](pytha.create_circle)
 
 ## See also:
 
-[Parts Functions](pytha-Parts-Functions), [Edges Functions](pytha-Edges-Functions)
+[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Edges Functions](pytha-Edges-Functions)
