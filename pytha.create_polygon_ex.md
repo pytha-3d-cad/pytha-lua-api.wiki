@@ -3,7 +3,7 @@ Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)
 Similar to the `Faces -> Polygon` function in the PYTHA user interface.
 
 ```lua
-pytha.create_polygon_ex({loop_points_1, loop_segments_1 [,loop_points_2, loop_segments_2 [,...]]}, [,origin [,options]]]]) 
+pytha.create_polygon_ex({loop_points_1, loop_segments_1 [,loop_points_2 ,loop_segments_2 [,...]]}, [,origin [,options]]]]) 
 ```
 
 Parameter | Type | Description
