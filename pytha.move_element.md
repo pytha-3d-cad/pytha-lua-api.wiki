@@ -1,6 +1,6 @@
 Moves a single element or a table of elements by a given distance.
 
-Similar to the `Part tools -> Move parts` function in the PYTHA user interface.
+Similar to the `Part Tools I -> Move` function in the PYTHA user interface.
 
 ```lua
 pytha.move_element(element, distance) 
