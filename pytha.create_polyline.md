@@ -30,4 +30,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polyline_ex](pytha.create_polyline_ex), [create_polygon](pytha.create_polygon)
