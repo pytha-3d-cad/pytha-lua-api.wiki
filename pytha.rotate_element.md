@@ -3,7 +3,7 @@
 Similar to the `Part tools -> Rotate` function in the PYTHA user interface.
 
 ```lua
-pytha.rotate_element(element, distance) 
+pytha.rotate_element(element, origin, axis, angle) 
 ```
 
 Parameter | Type | Description
