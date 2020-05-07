@@ -16,4 +16,4 @@ If `element` contains element handles to groups, all members of these group will
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [copy_element](pytha.copy_element), [rotate_element](pytha.rotate_element), [Groups](Groups)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [copy_element](pytha.copy_element), [rotate_element](pytha.rotate_element)
