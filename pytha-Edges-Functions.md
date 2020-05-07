@@ -1,4 +1,4 @@
-Here we link to the functions equivalent to the "Faces" menu in the PYTHA user interface
+Here we link to the functions equivalent to the "Edges" menu in the PYTHA user interface
 
 | PYTHA Function | Lua Api Function |
 |----|----|
