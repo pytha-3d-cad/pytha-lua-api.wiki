@@ -1,4 +1,4 @@
-Creates the Boolean union of a set of parts (geometrically adding the parts). The result is a single part.
+Creates the Boolean union of a set of parts (geometrically merging the parts). The result is a single part.
 
 Similar to the `Part tools I -> Boolean -> Union` function in the PYTHA user interface.
 
@@ -8,7 +8,7 @@ pytha.boole_part_union(elements)
 
 Parameter | Type | Description
 ---|---|---
-`elements` | `{element_handle_1, ...}` | A table of element handles of all the parts that should be added
+`elements` | `{element_handle_1, ...}` | A table of element handles of all the parts that should be merged
 
 ### Return
 
