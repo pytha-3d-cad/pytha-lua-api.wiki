@@ -19,4 +19,4 @@ To perform a mirror copy, copy first with zero displacement and then mirror the 
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [move_element](pytha.move_element), [copy_element](pytha.copy_element), [Groups](Groups)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [move_element](pytha.move_element), [copy_element](pytha.copy_element), [Groups](pytha-Groups)
