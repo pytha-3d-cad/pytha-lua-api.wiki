@@ -23,4 +23,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_rectangle](pytha.create_rectangle), [create_polyline](pytha.create_polyline), [create_circle_edges](pytha.create_circle_edges)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_rectangle](pytha.create_rectangle), [create_polyline](pytha.create_polyline), [create_circle_edges](pytha.create_circle_edges)
