@@ -1,8 +1,12 @@
 The `pytha.*` apis contain all functions related to creating and modifying parts, groups and other elements in PYTHA.
 
-A full list can be found in the sidebar on the right. Some important samples are linked below:
+A full list can be found in the sidebar on the right. You can also browse through the overview pages, which are organized along the lines of the PYTHA user interface
 
-- [[pytha.create_block]]
+- [Parts](pytha-Parts-Functions)
+- [Faces](pytha-Faces-Functions)
+- [Edges](pytha-Edges-Functions)
+- [Part Tools I and II](pytha-Part-Tools-Functions)
+
 
 ## See also:
 
