@@ -5,8 +5,11 @@ Here we link to the functions equivalent to the "Faces" menu in the PYTHA user i
 Line| [`create_polyline`](pytha.create_polyline)
 Polyline | [`create_polyline`](pytha.create_polyline) and [`create_polyline_ex`](pytha.create_polyline_ex)
 Rectangle | [`create_rectangle_edges`](pytha.create_rectangle_edges)
-Rectangle rounded | [`create_polyline_ex`](pytha.create_polyline_ex)
 Circle | [`create_circle_edges`](pytha.create_circle_edges)
+
+Note:
+
+Many of the other functions (e.g. Rectangle rounded or Triangle) can easily be simulated with [`create_polyline`](pytha.create_polyline) or [`create_polyline_ex`](pytha.create_polyline_ex).
 
 ## See also:
 
