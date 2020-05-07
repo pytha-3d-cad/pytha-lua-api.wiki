@@ -19,7 +19,7 @@ Type | Description
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be moved as well and the structural hierarchy of the groups will be preserved. 
 
-To perform multiple copies with a constant displacement, the function can be iterated multiple times with the returned table as the next `element` argument.
+To perform multiple copies with a constant displacement, the function can be iterated multiple times with the returned table as the next `element` parameter.
 
 ### See also:
 
