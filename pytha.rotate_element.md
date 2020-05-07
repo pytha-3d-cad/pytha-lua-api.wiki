@@ -1,4 +1,4 @@
-Rotates a single element or a table of elements.
+[Rotates](https://en.wikipedia.org/wiki/Rotation_(mathematics)) a single element or a table of elements.
 
 Similar to the `Part tools -> Rotate` function in the PYTHA user interface.
 
@@ -10,17 +10,13 @@ Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `origin` | `{x,y,z}` | Coordinates of the center of rotation
-`axis` | `{x,y,z}` | Axis of the rotation.
-
-### Return value
-Type | Description
----|---
-`{element_handle, ...}` | A table containing the element handles of the newly created parts. 
+`axis` | `{x,y,z}` | Axis of the rotation
+`angle` | `number` | Rotational angle
 
 ### Additional information
-If `element` contains element handles to groups, all members of these group will be moved as well and the structural hierarchy of the groups will be preserved. 
+If `element` contains element handles to groups, all members of these group will be rotated as well.
 
-To perform multiple copies with a constant displacement, the function can be iterated multiple times with the returned table as the next `element` parameter.
+The `angle` is measured counter-clockwise around the `axis` of rotation. 
 
 
 Axes and directions
