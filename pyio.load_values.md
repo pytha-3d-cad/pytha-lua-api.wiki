@@ -14,6 +14,20 @@ Type | Description
 ---|---
 `{...}` or `nil` | A table of values if successful, otherwise `nil`
 
-### See also:
+### Remarks:
+
+For loading user values, you can use the following syntax 
+
+```lua 
+local default = {...}
+local values = pyio.load_values("my_values") or {}
+for k, v in default do
+    values[k] = values[k] or default[k]
+end
+```
+
+
+
+## See also:
 
 [pyio](pyio), [save_values](pyio.save_values)
