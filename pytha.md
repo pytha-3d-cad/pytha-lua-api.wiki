@@ -8,7 +8,7 @@ A full list can be found in the sidebar on the right. You can also browse throug
 - [Part Tools I and II](pytha-Part-Tools-Functions)
 - [Attributes](pytha-Attributes-Functions)
 
-You max also want to read about the following important concepts
+You may also want to read about the following important concepts
 
 - [Element Handles](pytha-Element-Handles)
 - [Groups](pytha-Groups)
