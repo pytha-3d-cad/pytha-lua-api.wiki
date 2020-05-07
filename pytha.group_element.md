@@ -16,7 +16,7 @@ Type | Description
 `element` | `element_handle` to the newly created group
 
 ### Additional information
-If `element` contains element handles to groups, all members of these group will be moved as well.
+Groups may contain subgroups, but are purely restricted to a tree-like structure.
 
 ### See also:
 
