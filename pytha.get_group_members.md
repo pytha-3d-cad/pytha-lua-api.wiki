@@ -1,8 +1,8 @@
-Gets all members of a group.
+Gets all members of a group, both parts and groups.
 
 
 ```lua
-pytha.copy_element(element, distance [,copies]) 
+pytha.get_group_members(element) 
 ```
 
 Parameter | Type | Description
