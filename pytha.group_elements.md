@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `name` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `options` | `{...}` | Optional: a table that may contain the following option:
-`options.name` | `string` | Name of the newly created group
+`options.name` | `string` | Name of the group to create
 
 ### Return value
 Type | Description
