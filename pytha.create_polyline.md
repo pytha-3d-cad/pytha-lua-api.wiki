@@ -3,17 +3,18 @@ Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)
 Similar to the `Faces -> Polygon` function in the PYTHA user interface.
 
 ```lua
-pytha.create_polygon(loop_points [,loop_segments [,holes [,options]]]) 
+pytha.create_polyline(type, points [,segments, [,origin [,options]]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
-`loop_points` | `{{x,y,z}, ...}` | Coordinates of the loop points
-`loop_segments` | `{segment, ...}` | Optional specification of the segments, where each segment may be a table to indicate the following options:
+`type` | `string` | `"open"` or `"closed"` indicates whether the polyline is closed
+`points` | `{{u,v [,w]}, ...}` | Coordinates of the points
+`segments` | `{segment_1, segment_2, ...}` | Optional: specification of the segments, where each segment may be a table to indicate the following parameters:
 `segment.angle` | `number` | Angle of the arc, positive for counter-clockwise arcs
-`segment.radius` | `number` | Radius of the arc  
-`segment.orientation` | `"cw"` or `"ccw"` | For radius specification: clockwise or counter-clockwise orientation
-`segment.select_arc` | `"small"`, `"large"` | For radius specification: selection of the small or large arc with that radius and orientation
+`segment.radius` | `number` | Radius of the arc (if the radius is given, `orientation` and `select_arc` should be used to specify the arc uniquely)
+`segment.orientation` | `"cw"` or `"ccw"` | When `radius` is specified: clockwise or counter-clockwise orientation
+`segment.select_arc` | `"small"`, `"large"` | When `radius` is specified: selection of the small or large arc with that radius and orientation
 `segment.bulge` | `number` | Maximum distance between the secant and the arc, positive for counter-clockwise arcs
 `holes` | `{hole_points, hole_segments, ...}` | Alternating hole-coordinates and hole-segments, similar to `loop_points` and `loop_segments`
 `options` | `{...}` | Optional: a table that may contain the following options:
