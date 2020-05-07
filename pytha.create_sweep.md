@@ -27,7 +27,6 @@ Type | Description
 
 ### Additional information
 The `base_part` is not deleted.
-If `base_part` contains multiple faces, profiles over all faces will be created.
 
 ### See also:
 
