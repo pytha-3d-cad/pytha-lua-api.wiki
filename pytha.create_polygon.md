@@ -2,7 +2,7 @@ Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)
 
 Similar to the `Faces -> Polygon` function in the PYTHA user interface. 
 
-Note: If the polygon contains holes or if the outline contains arcs, use the [`create_polygon`](pytha.create_polygon_ex) function instead.
+Note: If the polygon contains holes or if the outline contains arcs, use the [`create_polygon_ex`](pytha.create_polygon_ex) function instead.
 
 ```lua
 pytha.create_polygon(points [,origin [,options]]]]) 
