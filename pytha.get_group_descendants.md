@@ -2,7 +2,7 @@ Gets all descendants of a group, both parts and groups.
 
 
 ```lua
-pytha.get_group_descendants(element) 
+pytha.get_group_descendants(group) 
 ```
 
 Parameter | Type | Description
