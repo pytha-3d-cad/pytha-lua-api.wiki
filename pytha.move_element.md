@@ -1,25 +1,18 @@
 Moves a single element or a table of elements by a given distance.
 
-Similar to the `Parts -> Profile` function in the PYTHA user interface.
+Similar to the `Part tools -> Move parts` function in the PYTHA user interface.
 
 ```lua
-pytha.create_profile(base_part, distance) 
+pytha.move_element(base_part, distance) 
 ```
 
 Parameter | Type | Description
 ---|---|---
-`base_part` | `element_handle` | The face (or faces) in the base part is used as the cross section of the profile
-`distance` | `{x,y,z}` | Displacement: center point of the sphere
-
-### Return value
-Type | Description
----|---
-`{element_handle, ...}` | A table containing the element handles of the newly created parts (Often it is just one). 
-
+`base_part` | `element_handle` or `{...}` | A single element handle or a table of element handles
+`distance` | `{x,y,z}` | Displacement in x,y,z
 
 ### Additional information
-The `base_part` is not deleted.
-If `base_part` contains multiple faces, profiles over all faces will be created.
+If `base_part` contains element handles to groups, all members of these group will be moved as well.
 
 ### See also:
 
