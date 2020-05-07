@@ -15,7 +15,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`{element_handle, ...}` | A table containing the element handles of the newly created parts. 
+`{element_handle, ...}` | A table containing the element handles of the newly created elements
 
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be copied as well and the structural hierarchy of the groups will be preserved. 
