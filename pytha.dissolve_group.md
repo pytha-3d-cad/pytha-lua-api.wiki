@@ -15,4 +15,4 @@ If `group` itself is a member of a parent group, all members of `group` will bec
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [dissolve_group](pytha.dissolve_group)
+[pytha](pytha), [Groups](Groups), [element handles](pytha-Element-Handles), [dissolve_group](pytha.dissolve_group)
