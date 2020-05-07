@@ -20,4 +20,4 @@ The `angle` is measured counter-clockwise around the `axis` of rotation.
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [move_element](pytha.move_element), [copy_element](pytha.copy_element), [Groups](pytha-Groups)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [move_element](pytha.move_element), [copy_element](pytha.copy_element)
