@@ -7,7 +7,8 @@ Move | [`move_element`](pytha.move_element)
 Copy | [`copy_element`](pytha.copy_element)
 Rotate | [`rotate_element`](pytha.rotate_element)
 Mirror | [`mirror_element`](pytha.mirror_element)
-
+Boolean Union | [`boole_part_union`](pytha.boole_part_union)
+Boolean Difference | [`boole_part_difference`](pytha.boole_part_difference)
 
 
 ## See also:
