@@ -21,8 +21,21 @@ For loading user values, you can use the following syntax
 ```lua 
 local default = {...}
 local values = pyio.load_values("my_values") or {}
-for k, v in default do
-    values[k] = values[k] or default[k]
+merge_tables(values, default)
+```
+
+where `merge_tables` is
+
+```lua
+function merge_tables(dst, src)
+  for k, v, in src do
+    local t = type(dst[k])
+    if t == "nil" then
+      dst[k] = v  
+    elseif t == "table" and type(v) == "table" then
+      merge_tables(dst[k], v)
+    end
+  end
 end
 ```
 
