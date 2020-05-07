@@ -8,8 +8,8 @@ pytha.create_rectangle(length, width [,origin [,options]]])
 
 Parameter | Type | Description
 ---|---|---
-`length` | `number` | Length (in `u` direction) of the rectangle
-`width` | `number` | Width (in `v` direction) of the rectangle
+`length` | `number` | Length of the rectangle (in `u` direction)
+`width` | `number` | Width of the rectangle (in `v` direction)
 `origin` | {x,y,z} | Optional: lower left corner of the rectangle
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
