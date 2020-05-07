@@ -26,6 +26,10 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
+### Remarks:
+
+When polygon-segments are indicated, then `segment_i` denotes the span from point `i` to point `i+1`.
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
