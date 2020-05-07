@@ -1,6 +1,6 @@
 Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
 
-Similar to the `Faces -> Polygon` function in the PYTHA user interface.
+Similar to the `Edges -> Polygon` function in the PYTHA user interface.
 
 Note: If the polyline contains arcs, use the [`create_polyline_ex`](pytha.create_polyline_ex) function instead.
 
