@@ -11,4 +11,4 @@ Sweep| [`create_sweep`](pytha.create_sweep)
 
 ## See also:
 
-[Faces Functions](pytha-Faces-Functions), [Edges Functions](pytha-Edges-Functions), [Part Tools Functions](pytha-Part-Tools-Functions)
+[pytha](pytha), [Faces Functions](pytha-Faces-Functions), [Edges Functions](pytha-Edges-Functions), [Part Tools Functions](pytha-Part-Tools-Functions)
