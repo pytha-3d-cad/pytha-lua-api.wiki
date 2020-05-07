@@ -8,12 +8,12 @@ pytha.create_polygon_ex({loop_points_1, loop_segments_1 [,loop_points_2, loop_se
 
 Parameter | Type | Description
 ---|---|---
-`loop_points_*` | `{{u,v [,w]}, ...}` | Coordinates of the loop points
-`loop_segments_*` | `{segment_1, segment_2, ...}` | Optional specification of the segments, where each segment may be a table to indicate the following options:
-`segment_*.angle` | `number` | Angle of the arc, positive for counter-clockwise arcs
-`segment_*.radius` | `number` | Radius of the arc  
-`segment_*.orientation` | `"cw"` or `"ccw"` | For radius specification: clockwise or counter-clockwise orientation
-`segment_*.select_arc` | `"small"`, `"large"` | For radius specification: selection of the small or large arc with that radius and orientation
+`loop_points_i` | `{{u,v [,w]}, ...}` | Coordinates of the loop points
+`loop_segments_i` | `{segment_1, segment_2, ...}` | Optional specification of the segments, where each segment may be a table to indicate the following options:
+`segment_i.angle` | `number` | Angle of the arc, positive for counter-clockwise arcs
+`segment_i.radius` | `number` | Radius of the arc  
+`segment_i.orientation` | `"cw"` or `"ccw"` | For radius specification: clockwise or counter-clockwise orientation
+`segment_i.select_arc` | `"small"`, `"large"` | For radius specification: selection of the small or large arc with that radius and orientation
 `segment.bulge` | `number` | Maximum distance between the secant and the arc, positive for counter-clockwise arcs
 
 `origin` | `{x,y,z}` | Optional: offset of the whole polyline
