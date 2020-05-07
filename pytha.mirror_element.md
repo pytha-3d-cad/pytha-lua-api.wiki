@@ -18,7 +18,7 @@ Parameter | Type | Description
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be rotated as well.
 
-Pytha will mirror at the plane defined by the `plane.u_axis` and `plane.v_axis`. Alternatively, the `plane.w_axis` axis can be speecified, giving the direction which will be inverted with respect to the origin. So `{u_axis = 'y', v_axis = 'z'}` is equivalent to `{w_axis = 'x'}`, both defining the 'yz'-plane as the mirror plane. 
+Pytha will mirror at the plane defined by the `plane.u_axis` and `plane.v_axis`. Alternatively, the `plane.w_axis` axis can be speecified, giving the normal direction on this plane which will be inverted with respect to the origin. So `{u_axis = 'y', v_axis = 'z'}` is equivalent to `{w_axis = 'x'}`, both defining the 'yz'-plane as the mirror plane. 
 
 To perform a mirror copy, copy first with zero displacement and then mirror the returned table of elements.
 
