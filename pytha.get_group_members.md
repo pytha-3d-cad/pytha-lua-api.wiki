@@ -2,7 +2,7 @@ Gets all members of a group, both parts and groups.
 
 
 ```lua
-pytha.get_group_members(element) 
+pytha.get_group_members(group) 
 ```
 
 Parameter | Type | Description
