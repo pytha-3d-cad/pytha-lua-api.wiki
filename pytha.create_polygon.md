@@ -1,6 +1,8 @@
 Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
 
-Similar to the `Faces -> Polygon` function in the PYTHA user interface.
+Similar to the `Faces -> Polygon` function in the PYTHA user interface. 
+
+Note: If the polygon contains holes or if the outline contains arcs, use the [`create_polygon`](pytha.create_polygon_ex) function instead.
 
 ```lua
 pytha.create_polygon(points [,origin [,options]]]]) 
@@ -22,5 +24,5 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polyline](pytha.create_polyline), [create_polygon_ex](pytha.create_polygon_ex)
 
