@@ -12,7 +12,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`{...}` or `nil` | A table of values if successful
+`{...}` or `nil` | A table of values if successful, otherwise `nil`
 
 ### See also:
 
