@@ -25,4 +25,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_block](pytha.create_block), [create_cylinder](pytha.create_cylinder)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_block](pytha.create_block), [create_cylinder](pytha.create_cylinder)
