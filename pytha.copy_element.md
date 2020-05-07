@@ -21,6 +21,8 @@ If `element` contains element handles to groups, all members of these group will
 
 To perform multiple copies with a constant displacement, the function can be iterated multiple times with the returned table as the next `element` parameter.
 
+To perform a rotational copy, copy with a displacement of `{0,0,0}` and rotate the returned table with [rotate_element](pytha.rotate_element)
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [move_element](pytha.move_element), [rotate_element](pytha.rotate_element), [Groups](Groups)
