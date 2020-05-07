@@ -28,7 +28,7 @@ Type | Description
 
 ### Remarks:
 
-When polygon-segments are indicated, `segment_i` denotes the span between point `i` and `i+1`.
+When polygon-segments are indicated, the `i`-th entry in the segment table describes the polyline-segment between point `i` and `i+1`.
 
 ### See also:
 
