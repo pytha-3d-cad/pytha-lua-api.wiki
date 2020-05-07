@@ -1,4 +1,4 @@
-Puts a single element or a table of elements into a layer. 
+Assigns a name to a single element or a table of elements.
 
 Similar to the `Attributes -> Name` function in the PYTHA user interface.
 
