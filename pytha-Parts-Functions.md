@@ -3,3 +3,6 @@ Here we link to the functions equivalent to the "Parts" in the PYTHA user interf
 | PYTHA Function | Lua Api Function |
 |----|----|
 Block | [`create_block`](pytha.create_block)
+Cylinder | [`create_cylinder`](pytha.create_cylinder)
+Sphere | [`create_sphere`](pytha.create_sphere)
+Cone | [`create_cylinder`](pytha.create_cylinder) (with `options.radius_top = 0`)
