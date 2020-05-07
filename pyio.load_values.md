@@ -1,1 +1,19 @@
-Loads a table from a settings file. Can be used to initialize dialog default values
+Loads a lua table from PYTHA's local storage. The values must have been saved by [`save_values`](pyio.save_values). If there are no values with the specified name, it returns `nil`.
+
+```lua
+pytha.load_values(name) 
+```
+
+Parameter | Type | Description
+---|---|---
+`name` | `string` | Name under which the values have been stored
+
+
+### Return value
+Type | Description
+---|---
+`{...}` | A table of values
+
+### See also:
+
+[pyio](pyio), [save_values](pyio.save_values)
