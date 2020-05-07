@@ -3,7 +3,7 @@ Puts a single element or a table of elements into a layer.
 Similar to the `Attributes -> Layer` function in the PYTHA user interface.
 
 ```lua
-pytha.set_elements_layer(element, layer) 
+pytha.set_element_layer(element, layer) 
 ```
 
 Parameter | Type | Description
