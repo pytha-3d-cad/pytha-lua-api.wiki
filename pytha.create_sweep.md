@@ -16,7 +16,7 @@ Parameter | Type | Description
 `cross_section.radius` | `number` | For circles: Radius
 `cross_section.segments` | `number` | For circles: Optional: Number of segments 
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.keep_vertical` | `number` | If set to 1, the cross section will remain upright 
+`options.keep_vertical` | `number` | If set to true, the cross section will remain upright 
 
 
 ### Return value
