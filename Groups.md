@@ -1,0 +1,1 @@
+Groups in PYTHA allow the structural organization of parts. 
