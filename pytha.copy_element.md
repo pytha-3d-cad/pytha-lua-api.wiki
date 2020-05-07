@@ -24,4 +24,4 @@ To perform a rotational copy, copy with a `distance` of `{0,0,0}` and rotate the
 
 ### See also:
 
-[pytha](pytha), [Tools Functions](pytha-Tools-Functions), [element handles](pytha-Element-Handles), [move_element](pytha.move_element), [rotate_element](pytha.rotate_element), [Groups](Groups)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [element handles](pytha-Element-Handles), [move_element](pytha.move_element), [rotate_element](pytha.rotate_element), [Groups](Groups)
