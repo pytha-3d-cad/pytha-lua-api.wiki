@@ -1,4 +1,4 @@
-Creates a [circle](https://en.wikipedia.org/wiki/Circle) in PYTHA as new part.
+Creates a [circle](https://en.wikipedia.org/wiki/Circle) face in PYTHA as new part.
 
 Similar to the `Faces -> Circle` function in the PYTHA user interface. 
 
