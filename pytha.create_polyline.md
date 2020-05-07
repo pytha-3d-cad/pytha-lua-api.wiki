@@ -2,6 +2,8 @@ Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)
 
 Similar to the `Faces -> Polygon` function in the PYTHA user interface.
 
+Note: If the polyline contains arcs, use the [`create_polyline_ex`](pytha.create_polyline_ex) function instead.
+
 ```lua
 pytha.create_polyline(type, points [,segments, [,origin [,options]]]) 
 ```
