@@ -8,4 +8,4 @@ Delete | [`delete_element`](pytha.delete_element)
 
 ## See also:
 
-[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha Groups)
+[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha-Groups)
