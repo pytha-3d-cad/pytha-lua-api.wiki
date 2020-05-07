@@ -9,7 +9,7 @@ pytha.create_polygon(points [,origin [,options]]]])
 Parameter | Type | Description
 ---|---|---
 `points` | `{{u,v [,w]}, ...}` | Coordinates of the loop points
-`origin` | `{x,y,z}` | Optional: offset of the whole polyline
+`origin` | `{x,y,z}` | Optional: offset of the whole polygon
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the plane
