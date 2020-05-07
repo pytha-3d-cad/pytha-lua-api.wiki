@@ -15,4 +15,4 @@ If `element` contains a group-element-handle, all members of the group will be d
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [dissolve_group](pytha.dissolve_group), [Groups](Groups)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Groups],(Groups)[dissolve_group](pytha.dissolve_group)
