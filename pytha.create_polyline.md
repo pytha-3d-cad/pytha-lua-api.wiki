@@ -16,7 +16,6 @@ Parameter | Type | Description
 `segment.orientation` | `"cw"` or `"ccw"` | When `radius` is specified: clockwise or counter-clockwise orientation
 `segment.select_arc` | `"small"`, `"large"` | When `radius` is specified: selection of the small or large arc with that radius and orientation
 `segment.bulge` | `number` | Maximum distance between the secant and the arc, positive for counter-clockwise arcs
-`holes` | `{hole_points, hole_segments, ...}` | Alternating hole-coordinates and hole-segments, similar to `loop_points` and `loop_segments`
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the plane
