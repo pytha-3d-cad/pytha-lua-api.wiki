@@ -28,7 +28,7 @@ where `merge_tables` is
 
 ```lua
 function merge_tables(dst, src)
-  for k, v, in src do
+  for k, v, in pairs(src) do
     local t = type(dst[k])
     if t == "nil" then
       dst[k] = v  
