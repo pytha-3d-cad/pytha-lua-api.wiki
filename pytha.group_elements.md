@@ -3,12 +3,15 @@ Creates a new group and puts a single element or a table of elements into this g
 Similar to the `Attributes -> Group` function in the PYTHA user interface.
 
 ```lua
-pytha.group_elements(element) 
+pytha.group_elements(element [,options]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
+`name` | `element_handle` or `{...}` | A single element handle or a table of element handles
+`options` | `{...}` | Optional: a table that may contain the following option:
+`options.name` | `string` | Name of the newly created group
 
 ### Return value
 Type | Description
