@@ -18,9 +18,6 @@ If `element` contains element handles to groups, all members of these group will
 
 The `angle` is measured counter-clockwise around the `axis` of rotation. 
 
-
-Axes and directions
-
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [move_element](pytha.move_element), [copy_element](pytha.copy_element), [Groups](Groups)
