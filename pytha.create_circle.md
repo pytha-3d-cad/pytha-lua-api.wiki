@@ -1,4 +1,4 @@
-Creates a [circle](https://en.wikipedia.org/wiki/Circle) face in PYTHA as new part.
+Creates a face [circle](https://en.wikipedia.org/wiki/Circle) in PYTHA as new part.
 
 Similar to the `Faces -> Circle` function in the PYTHA user interface. 
 
@@ -14,7 +14,7 @@ Parameter | Type | Description
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the circle
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the circle
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the circle
-`options.segments` | `integer` | Segments of the circle
+`options.segments` | `{x,y,z}` | Segments of the circle
 
 
 ### Return value
