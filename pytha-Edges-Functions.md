@@ -7,7 +7,7 @@ Polyline | [`create_polyline`](pytha.create_polyline) and [`create_polyline_ex`]
 Rectangle | [`create_rectangle_edges`](pytha.create_rectangle_edges)
 Circle | [`create_circle_edges`](pytha.create_circle_edges)
 
-Note:
+### Note:
 
 Many of the other functions (e.g. Rectangle rounded or Triangle) can easily be simulated with [`create_polyline`](pytha.create_polyline) or [`create_polyline_ex`](pytha.create_polyline_ex).
 
