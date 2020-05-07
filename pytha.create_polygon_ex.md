@@ -33,5 +33,5 @@ When polygon-segments are indicated, the `i`-th entry in the segment table descr
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
 
