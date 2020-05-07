@@ -1,4 +1,4 @@
-Assigns a table of attributes to a single element or a table of elements
+Assigns a table of attributes to a single element or a table of elements.
 
 Similar to the `Attributes -> Attribute Dialog` function in the PYTHA user interface.
 
