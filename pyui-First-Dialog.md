@@ -56,7 +56,7 @@ Now we connect the control handlers. We react interactively to changes in the us
     end)
 ```
 
-And thet was it for the dialog initialization function.
+And that was it for the dialog initialization function.
 
 ```lua
 end
