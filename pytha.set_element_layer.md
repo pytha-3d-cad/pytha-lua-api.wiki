@@ -9,7 +9,7 @@ pytha.set_element_layer(element, layer)
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`layer` | `number` | Layer number. Must be between 1 and 256
+`layer` | `integer` | Layer number. Must be between 1 and 256
 
 As groups do not have a layer property, the function will assign all parts descending from that group to the given layer.
 
