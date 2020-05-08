@@ -1,4 +1,4 @@
-Creates a [cylinder](https://en.wikipedia.org/wiki/Sphere) in PYTHA as new part.
+Creates a [sphere](https://en.wikipedia.org/wiki/Sphere) in PYTHA as new part.
 
 Similar to the `Parts -> Sphere` function in the PYTHA user interface. 
 
