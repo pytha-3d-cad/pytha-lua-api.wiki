@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `string` | The translated string. If no translation is found in the current language, then `translatable_string` is returned directly.
 
-Note that the parameter of pyloc must be a literal string. So the following would NOT work in practice
+Note that the parameter of pyloc must be a **literal string**, i.e. a string written with quotation marks in the source file. So the following would NOT work in practice
 
 ```lua
 function test()
@@ -28,7 +28,7 @@ end
 pyloc(test())
 ```
 
-because the string will NOT appear in the translation base file. You should instead write:
+because the parameter of pyloc is a function call and not a literal string. In this case, the string will NOT appear in the translation base file. You should instead write:
 
 ```lua
 function test()
@@ -36,6 +36,8 @@ function test()
 end
 test()
 ```
+
+### Advanced Syntax
 
 If you have to change the original text and do not want to break existing translations, then use one of the following syntax variations:
 
