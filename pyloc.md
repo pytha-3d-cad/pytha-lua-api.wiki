@@ -12,7 +12,7 @@ pyloc "This string can be translated!"
 
 Parameter | Type | Description
 ---|---|---
-`translatable_string` | `literal string` | String that might need translation
+`translatable_string` | `literal_string` | String that might need translation
 
 ### Return value
 Type | Description
