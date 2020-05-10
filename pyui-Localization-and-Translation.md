@@ -42,7 +42,7 @@ pyloc("Newly worded text", "Original text")
 You can also avoid the hash-calculation altogether, by providing unique integer ids for each translatable text
 
 ```lua
-pyloc("This text can be translated", unique_integer) 
+pyloc("This text can be translated", 12345) 
 ```
 
 ## See also
