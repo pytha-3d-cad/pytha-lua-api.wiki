@@ -37,7 +37,7 @@ end
 test()
 ```
 
-If you have to change the original text and do not want to break existing translations, then use own of the following syntax variations:
+If you have to change the original text and do not want to break existing translations, then use one of the following syntax variations:
 
 ```lua
 pyloc(translatable_string, original_string)
