@@ -49,7 +49,7 @@ Parameter | Type | Description
 ---|---|---
 `translatable_string` | `string` | Newest version of the string that needs to be translated
 `original_string` | `string` | Original version of the string to be translated (the hash of this string is used as the id in the xliff file)
-`translation_id` | `integer` | Explicit unique id to be used in the xliff file (recommended only for experienced programmers)
+`translation_id` | `integer` | Explicit unique `unit@id` to be used in the xliff file (recommended only for experienced programmers)
 
 
 
