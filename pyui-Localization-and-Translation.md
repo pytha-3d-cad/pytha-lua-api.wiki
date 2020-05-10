@@ -12,6 +12,6 @@ dialog:create_label(1, pyloc "Label Caption in my primary language")
 
 ### What happens next?
 
-Whenever PYTHA executes your plugin, it collects all translatable strings from your source code and creates a translation base file 
+Whenever PYTHA executes your plugin, it collects all `pyloc` strings from your source code and creates a translation base file named `plugin-name.base.xlf`.
 
 ## See also
