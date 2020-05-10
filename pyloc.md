@@ -45,7 +45,7 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [Localization and Translation](pyui-Localization-and-Translation)
+[pyui](pyui), [Localization and Translation](pyui-Localization-and-Translation)
 
 
 
