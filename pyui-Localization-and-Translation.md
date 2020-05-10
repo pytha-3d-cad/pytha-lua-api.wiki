@@ -2,14 +2,9 @@ The PYTHA software is available in many languages and the Lua Api makes it easy 
 
 ### First Steps for Translation
 
-If you are a developer, the most important take-away is the following: All strings that will appear in the user interface (i.e. all strings that might be translated) should be written as
+If you are a developer, the most important take-away is the following: All strings that will appear in the user interface (i.e. all strings that might be translated) should be written as `pyloc "This text can be translated" ` or (equivalently) `pyloc("This text can be translated as well") `.
 
-```lua
-pyloc "This text can be translated" 
-pyloc("This text can be translated as well")  -- equivalent syntax
-```
-
-e.g. for creating labels in a dialog, use
+So when you create a label in a dialog, you should always write the text as
 
 ```lua
 dialog:create_label(1, pyloc "Label Caption in my primary language")
@@ -17,6 +12,6 @@ dialog:create_label(1, pyloc "Label Caption in my primary language")
 
 ### What happens next?
 
-Whenever PYTHA executes your plugin, 
+Whenever PYTHA executes your plugin, it collects all translatable strings from your source code and creates a translation base file 
 
 ## See also
