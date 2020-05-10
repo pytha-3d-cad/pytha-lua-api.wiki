@@ -1,4 +1,4 @@
-The PYTHA software is available in many languages and the Lua Api makes it easy for you to translate your plugins as well.
+The PYTHA software is available in many languages and the Lua api makes it easy for you to translate your plugins as well.
 
 ### First Steps for Translation
 
