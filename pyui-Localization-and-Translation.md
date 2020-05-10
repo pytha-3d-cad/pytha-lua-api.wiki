@@ -27,7 +27,7 @@ Whenever PYTHA executes your plugin, it collects all `pyloc` strings from your s
 
 If you want to add a new language for your plugin (say, e.g., Chinese), copy the base file (we suggest that you name the copy according to the target language, e.g. `*plugin-name.cz.xlf`). And then add translations to that new file. 
 
-Every professional translator should  know how to handle xliff files, but if you have to do it yourself, we suggest, you use a tool like [Poedit](https://poedit.net/) (open source, install offline) or [Weblate](https://weblate.org/en/) (free plan available, cloud-based) for the task. *Note that many other tools for this task exist and this is not a formal endorsement of any particular software, but just a suggestion based on our own habits.*
+Every professional translator should  know how to handle xliff files, but if you have to do it yourself, we suggest, you use a tool like [Poedit](https://poedit.net/) (open source, install offline) or [Weblate](https://weblate.org/en/) (free plan available, cloud-based) for the task. *Note that many other tools for this task exist and this is not a formal endorsement of any particular software, but just a suggestion based on our own experience of use.*
 
 ### Finally...
 
