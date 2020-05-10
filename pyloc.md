@@ -23,5 +23,29 @@ end
 test()
 ```
 
+If you have to change the original text and do not want to break existing translations, then use own of the following syntax variations:
+
+```lua
+pyloc(translatable_string, original_string)
+pyloc(translatable_string, translation_id)
+```
+
+
+Parameter | Type | Description
+---|---|---
+`translatable_string` | `string` | Newest version of the string that needs to be translated
+`original_string` | `string` | Original version of the string to be translated (the hash of this string is used as the id in the xliff file)
+`translation_id` | `integer` | Explicit unique id to be used in the xliff file (recommended only for experienced programmers)
+
+
+### Return value
+Type | Description
+---|---
+`string` | The translated string. If no translation is available, `translatable_string` is returned in the base language.
+
+### See also:
+
+[pytha](pytha), [Localization and Translation](pyui-Localization-and-Translation)
+
 
 
