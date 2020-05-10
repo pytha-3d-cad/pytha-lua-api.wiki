@@ -1,9 +1,23 @@
 Mark a string as translatable / fetch the translated string. Please read [this tutorial](pyui-Localization-and-Translation) to understand the workings of the translation mechanism.
 
 ```lua
-pyloc "This string can be translated"
-pyloc(This string can be translated as well")
+pyloc(translatable_string)
 ```
+
+often written as 
+
+```lua
+pyloc "This string can be translated!"
+```
+
+Parameter | Type | Description
+---|---|---
+`translatable_string` | `literal string` | String that might need translation
+
+### Return value
+Type | Description
+---|---
+`string` | The translated string. If no translation is available, `translatable_string` is returned in the base language.
 
 Note that the parameter of pyloc must be a literal string. So the following would NOT work in practice
 
@@ -38,10 +52,6 @@ Parameter | Type | Description
 `translation_id` | `integer` | Explicit unique id to be used in the xliff file (recommended only for experienced programmers)
 
 
-### Return value
-Type | Description
----|---
-`string` | The translated string. If no translation is available, `translatable_string` is returned in the base language.
 
 ### See also:
 
