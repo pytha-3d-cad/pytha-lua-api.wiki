@@ -32,7 +32,7 @@ because the string will NOT appear in the translation base file. You should inst
 
 ```lua
 function test()
-   return pyloc("This string can be translated!")
+   return pyloc "This string can be translated!"
 end
 test()
 ```
