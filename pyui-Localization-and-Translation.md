@@ -6,12 +6,13 @@ If you are a developer, the most important take-away is the following: All strin
 
 ```lua
 pyloc "This text can be translated"
+pyloc("This text can be translated as well")
 ```
 
-or
+e.g. for creating labels in a dialog, use
 
 ```lua
-pyloc("This text can be translated")
+dialog:create_label(1, pyloc "This text can be translated")
 ```
 
 
