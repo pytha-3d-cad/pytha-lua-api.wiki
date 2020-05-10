@@ -5,8 +5,8 @@ The PYTHA software is available in many languages and the Lua Api makes it easy 
 If you are a developer, the most important take-away is the following: All strings that will appear in the user interface (i.e. all strings that might be translated) should be written as
 
 ```lua
-pyloc "This text can be translated"
-pyloc("This text can be translated as well")
+pyloc "This text can be translated" 
+pyloc("This text can be translated as well")  -- equivalent syntax
 ```
 
 e.g. for creating labels in a dialog, use
@@ -15,5 +15,8 @@ e.g. for creating labels in a dialog, use
 dialog:create_label(1, pyloc "Label Caption in my primary language")
 ```
 
+### What happens next?
+
+Whenever PYTHA executes your plugin, 
 
 ## See also
