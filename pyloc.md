@@ -17,7 +17,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`string` | The translated string. If no translation is available, `translatable_string` is returned in the base language.
+`string` | The translated string. If no translation is found in the current language, then `translatable_string` is returned directly.
 
 Note that the parameter of pyloc must be a literal string. So the following would NOT work in practice
 
