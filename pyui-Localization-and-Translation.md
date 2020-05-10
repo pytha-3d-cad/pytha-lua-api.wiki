@@ -12,7 +12,7 @@ pyloc("This text can be translated as well")
 e.g. for creating labels in a dialog, use
 
 ```lua
-dialog:create_label(1, pyloc "This text can be translated")
+dialog:create_label(1, pyloc "Label Caption in my primary language")
 ```
 
 
