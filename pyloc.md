@@ -1,4 +1,4 @@
-Mark a string as translatable / fetch the translated string. Please read [this tutorial](pyui-Localization-and-Translation) to understand the workings of the translation mechanism.
+Mark a string as translatable / fetch the translated string. Please read [this tutorial](pyui-Localization-and-Translation) to understand how to translate your plugin.
 
 ```lua
 pyloc(translatable_string)
