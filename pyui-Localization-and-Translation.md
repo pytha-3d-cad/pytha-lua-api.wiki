@@ -35,7 +35,7 @@ If you have placed the translated `.xlf` file into the plugin-folder, then, as s
 
 ### For experienced programmers:
 
-The PYTHA Lua api uses a hash of the original text as the `unit -> id` in the xliff-translation file. If you adjust the wording of a text in the original language, its hash changes and the existing translations of the original text would disappear. To preserve the translations, use a second parameter: 
+The PYTHA Lua api uses a hash of the original text as the `unit@id` in the xliff-translation file. If you adjust the wording of a text in the original language, its hash changes and the existing translations of the original text would disappear. To preserve the translations, use a second parameter: 
 
 ```lua
 pyloc("Newly worded text", "Original text") 
