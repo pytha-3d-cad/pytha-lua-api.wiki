@@ -16,7 +16,7 @@ Api Call | Control | Picture
 [`create_drop_list()`](pyui.create_drop_list) | Drop-Down List to select one of several options |
 [`create_combo_box()`](pyui.create_combo_box) | Combo-Box, where the user can either select a pre-defined option or enter a custom text |
 
-Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization](pyui-Localization-and-Translation)!
+Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization/ translation](pyui-Localization-and-Translation)!
 
 ## See also
 [First Dialog](pyui-first-dialog), [Dialog Layout](pyui-dialog-layout), [Localization](pyui-Localization-and-Translation), [pyui](pyui)
