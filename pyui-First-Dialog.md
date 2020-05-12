@@ -28,7 +28,7 @@ function cube_dialog(dialog, data)
 ```
 Usually, you want to set a custom window title.
 
-Now we create the [controls](pyui-Control-Gallery).
+Now we create the [controls](pyui-Control-Gallery):
 ```lua
     local label1 = dialog:create_label_left(1, pyloc "Size")
     local size = dialog:create_text_box(2, pyui.format_length(data.size))
