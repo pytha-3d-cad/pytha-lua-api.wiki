@@ -40,7 +40,7 @@ Now we create the [controls](pyui-Control-Gallery).
 
 Note that we prefix all strings that will appear in the user interface with `pyloc` so that the plugin may be [translated](pyui-Localization-and-Translation) later on.
 
-The resulting layout looks like this...
+The resulting [dialog layout](pyui-Dialog-Layout) looks like this...
 
 ![Screenshot of the dialog](images/cube-sample.png)
 
