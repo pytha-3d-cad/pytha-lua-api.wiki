@@ -19,4 +19,4 @@ Api Call | Control | Picture
 Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization](pyui-Localization-and-Translation)!
 
 ## See also
-[First Dialog](pyui-first-dialog), [Dialog Layout](pyui-dialog-layout), [pyui](pyui)
+[First Dialog](pyui-first-dialog), [Dialog Layout](pyui-dialog-layout), [Localization](pyui-Localization-and-Translation), [pyui](pyui)
