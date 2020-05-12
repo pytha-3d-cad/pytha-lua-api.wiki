@@ -30,13 +30,15 @@ Usually, you want to set a custom window title.
 
 Now we create the controls.
 ```lua
-    local label1 = dialog:create_label_left(1, "Size")
+    local label1 = dialog:create_label_left(1, pyloc "Size")
     local size = dialog:create_text_box(2, pyui.format_length(data.size))
-    local label2 = dialog:create_label_top({1,2}, "Name")
+    local label2 = dialog:create_label_top({1,2}, pyloc "Name")
     local name = dialog:create_text_box({1,2}, data.name)
     local ok = dialog:create_ok_button(1)
     local cancel = dialog:create_cancel_button(2)
 ```
+
+Note that we prefix all strings that will appear in the user interface with `pyloc` so that the plugin may be translated later on.
 
 The resulting layout looks like this...
 
