@@ -18,8 +18,8 @@ Parameter | Type | Description
 Depending on `options.type`, either one or two tables with the resulting element handles will be returned.
 Type | Description
 ---|---
-`{element_handle, ...}` | A table containing the element handles to all elements in the positive hemisphere of the cutting plane (for `"keep_both"` and `"keep_front"`)
-`{element_handle, ...}` | A table containing the element handles to all elements in the negative hemisphere of the cutting plane (for `"keep_both"` and `"keep_back"`)
+`{element_handle, ...}` | A table containing the element handles to all elements in the `positive` hemisphere of the cutting plane (for `"keep_both"` and `"keep_front"`)
+`{element_handle, ...}` | A table containing the element handles to all elements in the `negative` hemisphere of the cutting plane (for `"keep_both"` and `"keep_back"`)
 
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be cut as well.
