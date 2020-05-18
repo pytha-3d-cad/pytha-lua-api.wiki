@@ -1,16 +1,21 @@
-Highlights a single element or a table of elements. 
+Allows the user to select one or multiple parts in the scene. 
 
 ```lua
-pyux.highlight_coordinate(coordinate [,options]) 
+pyux.select_part(allow_multi_selection [,options]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
-`coordinate` | `{x,y,z}` | Element handle to the element of question
+`allow_multi_selection` | `boolean` | `False`: only one part can be selected. `True`: multiple parts can be selected
 `options` | `{...}` | Optional: reserved for future use
 
-To remove the highlight use [pyux.clear_highlights](pyux.clear_highlights)
+### Return value
+Type | Description
+---|---
+`{element_handle, ...}` | A table containing the element handles of the selected parts. 
+
+
 
 ## See also:
 
-[pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.select_part](pyux.select_part)
+[pytha](pytha), [pyux](pyux), [pyux.highlight_element](pyux.highlight_element), [pyux.clear_highlights](pyux.clear_highlights)
