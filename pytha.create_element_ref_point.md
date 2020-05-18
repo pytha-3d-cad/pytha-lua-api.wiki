@@ -17,4 +17,4 @@ Type | Description
 `number` | The number of reference the last element in the list has assigned.
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes)
+[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [get_element_ref_point_coordinates](pytha.get_element_ref_point_coordinates) 
