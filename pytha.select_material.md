@@ -1,7 +1,7 @@
 Opens the material selector and returns a handle to a material.
 
 ```lua
-pytha.select_material([old_material]) 
+pyux.select_material([old_material]) 
 ```
 
 Parameter | Type | Description
@@ -17,4 +17,4 @@ By passing `old_material` to the function, the material picker will open the mat
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_material](pytha.set_element_material)
+[pyux](pyux), [element handles](pytha-Element-Handles), [set_element_material](pytha.set_element_material)
