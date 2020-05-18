@@ -12,7 +12,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`{element_handle, ...}` | A table containing the element handles of the selected parts. 
+`{element_handle, ...}` | A table containing the element handles of the selected parts.  `nil` if operation was cancelled.
 
 
 
