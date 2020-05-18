@@ -6,7 +6,7 @@ pyux.select_part(allow_multi_selection [,options])
 
 Parameter | Type | Description
 ---|---|---
-`allow_multi_selection` | `boolean` | `False`: only one part can be selected. `True`: multiple parts can be selected
+`allow_multi_selection` | `boolean` | `False`: a single part can be selected. `True`: multiple parts can be selected
 `options` | `{...}` | Optional: reserved for future use
 
 ### Return value
