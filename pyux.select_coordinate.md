@@ -11,7 +11,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`coordinate` | `{x,y,z}` | Coordinate of the picked point. `nil` if operation was cancelled.
+`{x,y,z}` | Coordinate of the picked point. `nil` if operation was cancelled.
 
 ## See also:
 
