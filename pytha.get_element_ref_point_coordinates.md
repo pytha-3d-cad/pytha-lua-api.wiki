@@ -18,4 +18,4 @@ THe function will return a list of all reference points of `element`. It is reco
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes)
+[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [create_element_ref_point](pytha.create_element_ref_point)
