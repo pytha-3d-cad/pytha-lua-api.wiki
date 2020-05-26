@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `material` | `material_handle` | Handle to a material.
 
-The `material` handle has to be retreived via [select_material](pytha.select_material).
+The `material` handle has to be retreived via [select_material](pyux.select_material).
 
 ### See also:
 
