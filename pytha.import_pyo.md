@@ -23,7 +23,7 @@ The `file` handle has to be retreived via [select_pyo](pyux.select_pyo).
 The axes specified in `options` define the orientation of `file`, relative to the coordinate origin. If not specified or an empty table is passed the imported parts will keep their original orientation. Any non-orthonormal axes will be orthogonalized and normalized.
 
 The keys of the `parametrics ` table must be matching the names of the parametric dimensions in `file`, otherwise the key-value pair is ignored. 
-If `file` contains no parametrics, the `parametrics` table is ignored. 
+If `file` contains no parametrics, the `parametrics` table is ignored. If `file` contains parametrics not matching any key in the `parametrics` table, PYTHA will prompt a user input for this value.
 
 
 ### Return value
