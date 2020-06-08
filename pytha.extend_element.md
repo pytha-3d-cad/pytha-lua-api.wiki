@@ -1,9 +1,9 @@
-Stretches a single element or a table of elements to a given size.
+Extends a single element or a table of elements to a given size.
 
 Similar to the `Part tools -> Extend` function in the PYTHA user interface.
 
 ```lua
-pytha.stretch_element(element, dimentsions [,options]) 
+pytha.extend_element(element, dimentsions [,options]) 
 ```
 
 Parameter | Type | Description
@@ -26,4 +26,4 @@ For example, `orientation={"mid","mid","low"}` will stretch an element preservin
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [zoom_element](pytha.zoom_element)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [zoom_element](pytha.extend_element)
