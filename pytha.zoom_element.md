@@ -1,4 +1,4 @@
-Scales a single element or a table of elements to a given size.
+[Scales](https://en.wikipedia.org/wiki/Scaling_(geometry)) a single element or a table of elements to a given size.
 
 Similar to the `Part tools -> Zoom` function in the PYTHA user interface.
 
