@@ -27,4 +27,4 @@ For example, `orientation={"mid","mid","low"}` will scale an element around the 
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [stretch_element](pytha.stretch_element)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [extend_element](pytha.extend_element)
