@@ -11,18 +11,18 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `dimensions` | `{l_u,l_v,l_w}` | Table giving the new dimensions 
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the stretching
-`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the stretching
-`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the stretching
+`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the extension
+`options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the extension
+`options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the extension
 `options.orientation` | `{...}` | Table giving the orientation of the resting point. The values can be `"mid"` (default), `"low"` or `"high"`.  
 
 ### Additional information
-If `element` contains element handles to groups, all members of these group will be zoomed as well.
+If `element` contains element handles to groups, all members of these group will be extended as well.
 
 Setting one value in `dimensions` to `0` will preserve the length of the object along this axis. 
 
 By specifying `options.orientation` the resting point of the stretching operation can be defined relative to the bounding box of the object. Hereby, `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. 
-For example, `orientation={"mid","mid","low"}` will stretch an element preserving the position of the center of its base.
+For example, `orientation={"mid","mid","low"}` will extend an element preserving the position of the center of its base.
 
 ### See also:
 
