@@ -9,7 +9,7 @@ pytha.zoom_element(element, dimentsions [,options])
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`dimensions` | `{l<sub>u</sub>,l<sub>v</sub>,l<sub>w</sub>}` | Table giving the new dimensions 
+`dimensions` | `{l <sub>u</sub> ,l<sub>v</sub>,l<sub>w</sub>}` | Table giving the new dimensions 
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.type` | `string` | `"keep_both"` (default), `"keep_front"`, `"keep_back"`
 
