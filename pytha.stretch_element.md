@@ -14,7 +14,7 @@ Parameter | Type | Description
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the zooming
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the zooming
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the zooming
-`options.orientation` | `{...}` | Table giving the orientation of the resting point. The values can be `"mid"` (default), `"low"`, `"high"` or absolute coordinates. 
+`options.pivot` | `{...}` | Table giving the orientation of the pivot point. The values can be `"mid"` (default), `"low"`, `"high"` or absolute coordinates. 
 
 
 ### Additional information
@@ -22,7 +22,7 @@ If `element` contains element handles to groups, all members of these group will
 
 Setting one value in `dimensions` to `0` will preserve the length of the object along this axis. 
 
-By specifying `options.orientation` the resting point of the scaling operation can be defined. For each axis this can be set individually either relative to the `uvw`-bounding box of the object: `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. Or it can be given numerically in absolute coordinates.
+By specifying `options.pivot` the resting point of the scaling operation can be defined. For each axis this can be set individually either relative to the `uvw`-bounding box of the object: `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. Or it can be given numerically in absolute coordinates.
 For example, `orientation={0,0,"low"}` will stretch an element around `0,0,w_min`. 
 
 ### See also:
