@@ -22,4 +22,4 @@ Type | Description
 There are no group-related events.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [end_group_box](pyui.end_group_box), [set_control_text](pyui.set_control_text), [create_group_box](pyui.create_foldable_group_box)
+[Control Gallery](pyui-control-gallery), [end_group_box](pyui.end_group_box), [set_control_text](pyui.set_control_text), [create_group_box](pyui.create_group_box)
