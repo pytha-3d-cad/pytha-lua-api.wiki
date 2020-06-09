@@ -23,7 +23,7 @@ If `element` contains element handles to groups, all members of these group will
 Setting one value in `dimensions` to `0` will preserve the length of the object along this axis. 
 
 By specifying `options.orientation` the resting point of the scaling operation can be defined. For each axis this can be set individually either relative to the `uvw`-bounding box of the object: `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. Or it can be given numerically in absolute coordinates.
-For example, `orientation={0,0,"low"}` will zoom an element around `0,0,z_min`. 
+For example, `orientation={0,0,"low"}` will stretch an element around `0,0,w_min`. 
 
 ### See also:
 
