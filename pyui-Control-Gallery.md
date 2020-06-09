@@ -5,6 +5,8 @@ Api Call | Control | Picture
 [`create_label()`](pyui.create_label) | Label or Static Text |
 [`create_label_left()`](pyui.create_label_left) | Same as label, but automatically related to the control on its right hand side |
 [`create_label_top()`](pyui.create_label_top) | Same as label, but automatically related to the next control below |
+[`create_group_box()`](pyui.create_group_box) | Group box |
+[`create_foldable_group_box()`](pyui.create_foldable_group_box) | Group box that the user can unfold/collapse |
 [`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
 [`create_button()`](pyui.create_button) | A button that the user can press |
