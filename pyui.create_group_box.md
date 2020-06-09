@@ -1,0 +1,25 @@
+Create a group box to present related controls under a common caption. Every group box must be closed with a call to `end_group_box`. All controls created between `create_group_box` and `end_group_box` are placed inside the group.
+ 
+```lua
+pyui.create_group_box(dialog, col_spec [,text])
+dialog:create_group_box(col_spec, text)
+```
+### Parameters
+
+|| Type | Description |
+|---|---|---|
+`dialog` | `dialog_handle` | Dialog where the control is created
+`col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
+`text` | `string` | Initial text-content of the control
+
+### Return value
+Type | Description
+---|---
+`control_handle` | A handle to the newly created control
+
+## Events
+
+There are no group-related events.
+
+## See also
+[Control Gallery](pyui-control-gallery), [end_group_box](pyui.end_group_box), [set_control_text](pyui.set_control_text), [create_foldable_group_box](pyui.create_foldable_group_box)
