@@ -1,9 +1,9 @@
-[Scales](https://en.wikipedia.org/wiki/Scaling_(geometry)) a single element or a table of elements to a given size.
+Stretches a single element or a table of elements to a given size.
 
-Similar to the `Part tools -> Zoom` function in the PYTHA user interface.
+Similar to the `Part tools -> Stretch` function in the PYTHA user interface.
 
 ```lua
-pytha.zoom_element(element, dimentsions [,options]) 
+pytha.stretch_element(element, dimentsions [,options]) 
 ```
 
 Parameter | Type | Description
@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `dimensions` | `{l_u,l_v,l_w}` | Table giving the new dimensions 
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the zooming
+`options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the stretching
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the zooming
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the zooming
 `options.orientation` | `{...}` | Table giving the orientation of the resting point. The values can be `"mid"` (default), `"low"` or `"high"`. 
