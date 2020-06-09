@@ -14,7 +14,7 @@ Parameter | Type | Description
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the zooming
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the zooming
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the zooming
-`options.orientation` | `{...}` | Table giving the orientation of the resting point. The values can be `"mid"` (default), `"low"`, `"high"` or absolute coordinates. 
+`options.pivot` | `{...}` | Table giving the orientation of the pivot point. The values can be `"mid"` (default), `"low"`, `"high"` or absolute coordinates. 
 
 
 ### Additional information
