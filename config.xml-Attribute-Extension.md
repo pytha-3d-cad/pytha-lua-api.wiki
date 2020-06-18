@@ -6,8 +6,15 @@ Declaration of an attribute extension in the `config.xml`:
 <extension type="attribute">
     <id>attribute-id</id>
     <entry-point>eval</entry-point>
+    <caption>Attribute-Name</caption>
+    <description>A short description of the attribute</description>
 </extension>
 ```
+
+- `id` - The extension-id of the attribute is used by PYTHA in conjunction with the guid of the plugin to uniquely identify the attribute
+- `entry-point` - (Optional) The lua function that is invoked to calculate the attribute. If no entry point is provided, then the attribute is a plain data-store.
+- `caption` - The name by which the user can select the attribute. This text can be localized by the .xlif file.
+- `description` - A description of the attribute. This text can be localized by the .xlif file.
 
 The function defined as `entry-point` will be invoked with one parameter
 
