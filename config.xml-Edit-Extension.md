@@ -19,6 +19,8 @@ Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` | Element handle of the element that contains the history information.
 
+To get the history information for the element, use [`pytha.get_element_history`](pytha.get_element_history).
+
 ### See also:
 
 [config.xml](config.xml), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation), [Element Handles](pytha-Element-Handles)
