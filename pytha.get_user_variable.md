@@ -17,4 +17,4 @@ The result `value` may be a string or a number. If the variable does not exist o
 
 ### See also:
 
-[pytha](pytha), [get_user_variable](pytha.get_user_variable), [set_element_attributes](pytha.set_element_attributes)
+[pytha](pytha), [set_user_variable](pytha.set_user_variable), [set_element_attributes](pytha.set_element_attributes)
