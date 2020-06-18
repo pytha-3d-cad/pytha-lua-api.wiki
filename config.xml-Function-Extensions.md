@@ -5,7 +5,7 @@ Declaration of a function extension in the `config.xml`:
 ```xml
 <extension type="function">
     <entry-point>main</entry-point>
-    <caption>aaa</caption>
+    <caption>Text of the Button</caption>
     <description>A short description of the function goes here.</description>
     <help-file>help.html</help-file>
 </extension>
