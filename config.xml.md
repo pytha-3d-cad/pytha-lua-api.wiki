@@ -30,4 +30,4 @@ it contains a header section followed by one or more extension definitions.
 ## Header
 
 The header contains
-- `guid` - A "globally unique identifier"
+- `guid` - A [globally-unique-identifier](https://de.wikipedia.org/wiki/Globally_Unique_Identifier) that PYTHA uses to distinguish different plugins. When you start programming a new plugin, create a new guid for your plugin. There are many websites that create GUIDs for you (e.g. [this one](https://www.guidgenerator.com))
