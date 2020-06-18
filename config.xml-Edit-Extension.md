@@ -11,15 +11,14 @@ Declaration of as edit extension in the `config.xml`:
 
 The function defined as `entry-point` will be invoked with one parameter
 
-`function edit(element)`
+```lua
+edit(element)
+```
 
-
-The following information can be supplied:
-- `entry-point` - (Mandatory) Name of the lua function that is invoked when the user presses the button.
-- `caption` - (Mandatory) The text that is displayed on the button. This text is translatable in the .xlif file.
-- `description` - A short descriptive text that is displayed when the user hovers over the button with the mouse. This text is translatable in the .xlif file.
-- `help-file` - The name of a help file (should be .html or .pdf or .txt). This file is opened when the user right-clicks on the button and invokes help. This name of the file is translatable in the .xlif file if separate help files are supplied for different languages.
+Parameter | Type | Description
+---|---|---
+`element` | `element_handle` | Element handle of the element that contains the history information.
 
 ### See also:
 
-[config.xml](config.xml), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
+[config.xml](config.xml), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation), [Element Handles](Element-Handles)
