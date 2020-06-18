@@ -16,3 +16,7 @@ The following information can be supplied:
 - `caption` - (Mandatory) The text that is displayed on the button. This text is translatable in the .xlif file.
 - `description` - A short descriptive text that is displayed when the user hovers over the button with the mouse. This text is translatable in the .xlif file.
 - `help-file` - The name of a help file (should be .html or .pdf or .txt). This file is opened when the user right-clicks on the button and invokes help. This name of the file is translatable in the .xlif file if separate help files are supplied for different languages.
+
+### See also:
+
+[config.xml](config.xml), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Localization and Translation](pyui-Localization-and-Translation)
