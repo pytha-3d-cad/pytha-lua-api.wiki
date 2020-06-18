@@ -34,5 +34,7 @@ The header contains
 - `version` - Version of the plugin. When multiple versions of the same plugin (as per its GUID) are installed, PYTHA will load the newest version.
 - `pytha-version` - Minimum version of PYTHA required to run the plugin. PYTHA will not load the plugin if it does not satisfy the minimum version.
 - `name` - A human-readable name to identify the plugin. The name will be localized through the .xlif files.
+- `description` - A longer description of the plugin. The description will be localized through the .xlif files.
+- `licensing` - A place to write information about your licensing conditions. Note that this is human-readable information only and the user is responsible for honoring the licensing condition (e.g. redistribution and such). PYTHA will not try to enforce these conditions.
 
 
