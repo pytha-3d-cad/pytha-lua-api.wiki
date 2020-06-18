@@ -39,6 +39,8 @@ The header contains
 
 ## Extension
 
-Different types of extensions can be defined and their function is described separately:
+Different types of extensions can be defined and their functionality is described separately:
 
-- `type="function"` - [Function Extensions](config.xml-Function-Extensions)
+- `type="function"` - [Function Extension](config.xml-Function-Extension)
+- `type="edit"` - [Edit Extension](config.xml-Edit-Extension)
+- `type="attribute"` - [Attribute Extension](config.xml-Attribute-Extension)
