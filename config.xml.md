@@ -48,4 +48,4 @@ Different types of extensions can be defined and their functionality is describe
 
 ### See also:
 
-[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Localization and Translation](pyui-Localization-and-Translation)
+[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
