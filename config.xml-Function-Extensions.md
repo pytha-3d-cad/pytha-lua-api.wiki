@@ -8,5 +8,5 @@ Declaration of a function extension in the `config.xml`:
     <caption>aaa</caption>
     <description>A short description of the function goes here.</description>
     <help-file>help.html</help-file>
-  </extension>
+</extension>
 ```
