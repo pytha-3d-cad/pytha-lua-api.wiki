@@ -41,4 +41,4 @@ The header contains
 
 Different types of extensions can be defined and their function is described separately:
 
-- `type="function"` - [Function Extensions](config.xml Function Extensions)
+- `type="function"` - [Function Extensions](config.xml-Function-Extensions)
