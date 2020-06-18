@@ -19,7 +19,7 @@ These are the source files of the plugin. PYTHA initially loads all files with a
 
 ### *.xliff
 
-(Optional) Translation tables related to the pyui.getstring function.
+(Optional) Translation tables related to the [pyloc](pyloc) function.
 
 
 
