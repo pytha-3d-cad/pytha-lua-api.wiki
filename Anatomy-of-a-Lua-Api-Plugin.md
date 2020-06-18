@@ -8,13 +8,14 @@ A PYTHA-plugin is represented by a folder. The name of that folder is the displa
 
 Inside the plugin-folder, you can typically find the following files:
 
+### [config.xml](config.xml)
+
+A configuration file that describes the functionality supplied by the plugin. If this file is not present, PYTHA will automatically generate a bare-bones configuration file. A detailed description of the configuration options can be found [here](config.xml).
+
 ### *.lua
 
 These are the source files of the plugin. PYTHA initially loads all files with a *.lua extension that it can find in the plugin folder (sub-folders are not taken into account, the names of the lua files do not matter). When the plugin is invoked, PYTHA executes the `function main()` (see below).
 
-### config.xml
-
-(Optional) A configuration file for the plugin. 
 
 ### *.xliff
 
