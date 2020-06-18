@@ -37,4 +37,8 @@ The header contains
 - `description` - A longer description of the plugin. The description will be localized through the .xlif files.
 - `licensing` - A place to write information about your licensing conditions. Note that this is human-readable information only and the user is responsible for honoring the licensing condition (e.g. regarding redistribution and such). PYTHA will not try to enforce these conditions.
 
+## Extension
 
+Different types of extensions can be defined and their function is described separately:
+
+- `type="function"` - [Function Extensions](config.xml Function Extensions)
