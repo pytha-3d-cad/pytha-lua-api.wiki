@@ -25,6 +25,6 @@ These are the source files of the plugin. PYTHA initially loads all files with a
 
 ## Execution
 
-When the plugin is invoked by the user, PYTHA tries to call the `function main()`. If no such function is defined, an error will be displayed for the user. If there are multiple `function main()` then any one of them will be executed.
+When the plugin is invoked by the user, PYTHA tries to call the entry point described the the configuration file. By default, the entry-point is called `function main()`. If no such function is defined, an error will be displayed for the user. 
 
 **Note:** when PYTHA "loads" the lua files, it actually reads the files and executes the lua code at file-scope. At this point in time, the Lua-Api entry points (e.g. `pytha.*` and `pyui.*`) are not available yet! So only place functions and initialization code at file-scope. Also, the order in which PYTHA loads the different files is undefined and may change from run to run. So structure your initialization code to be independent of the order in which files are executed!
