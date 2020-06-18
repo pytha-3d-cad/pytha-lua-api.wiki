@@ -14,7 +14,7 @@ Parameter | Type | Description
 `axis.v_axis` | `{x,y,z}` | v-axis of the local coordinate system
 `axis.w_axis` | `{x,y,z}` | w-axis of the local coordinate system
 
-Each local coordinate system has to be disabled by `pytha.pop_local_coordinates`.
+Each local coordinate system has to be deactivated by `pytha.pop_local_coordinates`.
 
 Multiple local coordinate systems can be nested. `origin` and `axis` always refer to the currently active coordinate system.
 
