@@ -24,7 +24,7 @@ eval(element)
 
 Parameter | Type | Description
 ---|---|---
-`element` | `element_handle` | Element handle of the element that contains the history information.
+`element` | `element_handle` | Element handle of the element for which the attribute should be evaluated
 
 
 ### See also:
