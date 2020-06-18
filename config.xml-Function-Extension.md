@@ -20,7 +20,7 @@ The following information can be supplied:
 The entry-point is invoked without any arguments
 
 ```lua
-    main()
+main()
 ```
 
 ### See also:
