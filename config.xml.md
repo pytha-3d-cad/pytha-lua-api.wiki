@@ -1,0 +1,1 @@
+A `config.xml` file is a necessary part of any PYTHA plugin. If a plugin folder does not contain a `config.xml` file, PYTHA will generate a bare-bones config file for you (this is the recommended way to create this file for your plugin).
