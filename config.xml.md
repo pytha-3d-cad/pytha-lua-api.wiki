@@ -3,6 +3,7 @@ A `config.xml` file is a necessary part of any PYTHA plugin. If a plugin folder 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <plugin xmlns="http://xmlns.pytha.com/plugin_config/1.0">
+
   <header>
     <guid>XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX</guid>
     <version>1.0</version>
@@ -11,11 +12,13 @@ A `config.xml` file is a necessary part of any PYTHA plugin. If a plugin folder 
     <description>The description of your plugin goes here.</description>
     <licensing>Information about the licensing terms goes here.</licensing>
   </header>
+
   <extension type="function">
     <entry-point>main</entry-point>
     <caption>Button Caption</caption>
     <description>A short description of the function goes here.</description>
     <help-file>help.html</help-file>
   </extension>
+
 </plugin>
 ```
