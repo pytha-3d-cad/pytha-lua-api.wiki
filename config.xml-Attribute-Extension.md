@@ -16,7 +16,7 @@ Declaration of an attribute extension in the `config.xml`:
 - `caption` - The name by which the user can select the attribute. This text can be localized by the .xlif file.
 - `description` - A description of the attribute. This text can be localized by the .xlif file.
 
-The function defined as `entry-point` will be invoked with one parameter
+The function defined as `entry-point` will be invoked with one parameter:
 
 ```lua
 eval(element)
