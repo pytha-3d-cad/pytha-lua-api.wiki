@@ -24,3 +24,10 @@ A simple `config.xml` file might look like this:
 
 </plugin>
 ```
+
+it contains a header section followed by one or more extension definitions.
+
+## Header
+
+The header contains
+- `guid` - A "globally unique identifier"
