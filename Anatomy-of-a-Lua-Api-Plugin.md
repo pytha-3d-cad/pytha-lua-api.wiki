@@ -14,7 +14,7 @@ A configuration file that describes the functionality supplied by the plugin. If
 
 ### *.lua
 
-These are the source files of the plugin. PYTHA initially loads all files with a *.lua extension that it can find in the plugin folder (sub-folders are not taken into account, the names of the lua files do not matter). When the plugin is invoked, PYTHA executes the `function main()` (see below).
+These are the source files of the plugin. PYTHA initially loads all files with a *.lua extension that it can find in the plugin folder (sub-folders are not taken into account, the names of the lua files do not matter). When the plugin is invoked, PYTHA executes the respective entry-point (often called `function main()`, see below).
 
 
 ### *.xliff
