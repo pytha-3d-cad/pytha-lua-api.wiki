@@ -30,4 +30,9 @@ it contains a header section followed by one or more extension definitions.
 ## Header
 
 The header contains
-- `guid` - A [globally-unique-identifier](https://de.wikipedia.org/wiki/Globally_Unique_Identifier) that PYTHA uses to distinguish different plugins. When you start programming a new plugin, create a new guid for your plugin. There are many websites that create GUIDs for you (e.g. [this one](https://www.guidgenerator.com)). When PYTHA automatically creates a bare-bones config file, it will create a new GUID.
+- `guid` - A [globally-unique-identifier](https://de.wikipedia.org/wiki/Globally_Unique_Identifier) that PYTHA uses to distinguish different plugins. When you start programming a new plugin, create a new guid for your plugin. There are many websites that create GUIDs for you (e.g. [this one](https://www.guidgenerator.com)). When PYTHA automatically creates a bare-bones config file, it will create a new GUID for it.
+- `version` - Version of the plugin. When multiple versions of the same plugin (as per its GUID) are installed, PYTHA will load the newest version.
+- `pytha-version` - Minimum version of PYTHA required to run the plugin. PYTHA will not load the plugin if it does not satisfy the minimum version.
+- `name` - A human-readable name to identify the plugin. The name will be localized through the .xlif files.
+
+
