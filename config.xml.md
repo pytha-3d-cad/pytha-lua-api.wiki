@@ -44,3 +44,8 @@ Different types of extensions can be defined and their functionality is describe
 - `type="function"` - [Function Extension](config.xml-Function-Extension)
 - `type="edit"` - [Edit Extension](config.xml-Edit-Extension)
 - `type="attribute"` - [Attribute Extension](config.xml-Attribute-Extension)
+
+
+### See also:
+
+[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Localization and Translation](pyui-Localization-and-Translation)
