@@ -31,7 +31,7 @@ There is no return value.
 
 ### Note
 
-A useful pattern is to enumerate all parts:
+A useful pattern is to [enumerate all parts](pytha.enumerate_parts):
 
 ```lua
 for part in pytha.enumerate_parts() do
