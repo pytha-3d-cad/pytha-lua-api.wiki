@@ -27,6 +27,8 @@ Parameter | Type | Description
 
 To modify the selection, change the content of the selection table.
 
+There is no return value
+
 ### See also:
 
 [config.xml](config.xml), [Function Extension](config.xml-Edit-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Element Handles](pytha-Element-Handles), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
