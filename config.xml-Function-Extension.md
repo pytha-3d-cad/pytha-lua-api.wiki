@@ -1,6 +1,6 @@
 A Function extension supplies a button in the PYTHA user interface. The user can invoke the function by pressing that button.
 
-Declaration of a function extension in the `config.xml`:
+Declaration of a function extension in the [`config.xml`](config.xml):
 
 ```xml
 <extension type="function">
