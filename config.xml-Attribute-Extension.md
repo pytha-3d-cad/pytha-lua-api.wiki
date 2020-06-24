@@ -1,6 +1,6 @@
 An attribute extension is invoked when PYTHA calculates an attribute for an element. This may occur in the parts list, in the attributes dialog, etc.
 
-Declaration of an attribute extension in the `config.xml`:
+Declaration of an attribute extension in the [`config.xml`](config.xml):
 
 ```xml
 <extension type="attribute">
