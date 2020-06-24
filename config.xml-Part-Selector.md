@@ -41,6 +41,15 @@ for part in pytha.enumerate_parts() do
 end
 ```
 
+Or to remove parts from the selection
+
+```lua
+for key, part in selection do
+   if ... then  -- add some condition on the part here
+       selection[key] = nil -- remove the part from the selection
+   end
+end
+```
 ### See also:
 
 [config.xml](config.xml), [Function Extension](config.xml-Edit-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Element Handles](pytha-Element-Handles), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
