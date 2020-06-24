@@ -3,7 +3,7 @@ Creates a new group and puts a single element or a table of elements into this g
 Similar to the `Attributes -> Group` function in the PYTHA user interface.
 
 ```lua
-pytha.group_elements(element [,options]) 
+pytha.create_group(element [,options]) 
 ```
 
 Parameter | Type | Description
