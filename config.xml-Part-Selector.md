@@ -46,7 +46,7 @@ Or to remove parts from the selection
 ```lua
 for key, part in selection do
    if ... then  -- add some condition on the part here
-       selection[key] = nil -- remove the part from the selection
+       table.remove(selection, key)
    end
 end
 ```
