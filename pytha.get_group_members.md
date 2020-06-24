@@ -19,4 +19,4 @@ Only direct members of the group will be returned, not members of subgroups. For
 
 ### See also:
 
-[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [get_group_descendants](pytha.get_group_descendants), [group_elements](pytha.group_elements)
+[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [get_group_descendants](pytha.get_group_descendants), [create_group](pytha.create_group)
