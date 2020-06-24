@@ -27,7 +27,7 @@ Parameter | Type | Description
 
 To modify the selection, change the content of the selection table.
 
-There is no return value
+There is no return value.
 
 ### See also:
 
