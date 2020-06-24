@@ -21,6 +21,12 @@ The entry-point is invoked with one argument
 change_selection(selection)
 ```
 
+Parameter | Type | Description
+---|---|---
+`selection` | `table` | A table of element handles of the selected parts. 
+
+To modify the selection, change the content of the selection table.
+
 ### See also:
 
 [config.xml](config.xml), [Function Extension](config.xml-Edit-Extension), [Edit Extension](config.xml-Edit-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Element Handles](pytha-Element-Handles), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
