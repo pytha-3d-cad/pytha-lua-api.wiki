@@ -19,4 +19,4 @@ The full list of descendants will be returned. For a list restricted to direct m
 
 ### See also:
 
-[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [get_group_members](pytha.get_group_members), [group_elements](pytha.group_elements)
+[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [get_group_members](pytha.get_group_members), [create_group](pytha.create_group)
