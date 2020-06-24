@@ -29,7 +29,7 @@ To modify the selection, change the content of the selection table.
 
 There is no return value.
 
-## Note
+### Note
 
 A useful pattern is to [enumerate all parts](pytha.enumerate_parts):
 
