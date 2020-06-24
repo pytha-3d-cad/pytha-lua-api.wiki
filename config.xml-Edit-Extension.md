@@ -1,6 +1,6 @@
 An edit extension is invoked when the user right-clicks on a part and selected "Edit". In order for the an edit extension to be invoked, the part (or one of its parent groups) must have a history that has been set by the same plugin with a call to [`pytha.set_element_history`](pytha.set_element_history). The `id` parameter to this function must match the `id` of the edit extension (see below).
 
-Declaration of an edit extension in the `config.xml`:
+Declaration of an edit extension in the [`config.xml`](config.xml):
 
 ```xml
 <extension type="edit">
