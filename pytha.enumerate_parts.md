@@ -1,4 +1,4 @@
-Especially for [part selector]() extensions, it is necessary to enumerate all parts:
+Especially for [part selector](config.xml-Part-Selector) extensions, it is necessary to enumerate all parts:
 
 ```lua
 pytha.enumerate_parts()
@@ -12,4 +12,4 @@ for part in pytha.enumerate_parts() do
 end
 ```
 
-where `part` is an [`element handle`]().
+where `part` is an [`element handle`](pytha-Element-Handle).
