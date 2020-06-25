@@ -9,6 +9,8 @@ Rotate | [`rotate_element`](pytha.rotate_element)
 Mirror | [`mirror_element`](pytha.mirror_element)
 Boolean Union | [`boole_part_union`](pytha.boole_part_union)
 Boolean Difference | [`boole_part_difference`](pytha.boole_part_difference)
+Cutting Plane | [`cut_element`](pytha.cut_element)
+Faces to Part | [`merge_parts`](pytha.merge_parts)
 
 
 ## See also:
