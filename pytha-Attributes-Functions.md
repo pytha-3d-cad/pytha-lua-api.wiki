@@ -2,7 +2,20 @@ Here we link to the functions equivalent to the "Attributes" menu in the PYTHA u
 
 | PYTHA Function | Lua Api Function |
 |----|----|
-Delete | [`delete_element`](pytha.delete_element)
+Set Attributes | [`set_element_attributes`](pytha.set_element_attributes)
+Get Attributes | [`get_element_attribute`](pytha.get_element_attribute)
+Set Name | [`set_element_name`](pytha.set_element_name)
+Set Layer | [`set_element_layer`](pytha.set_element_layer)
+Set Pen | [`set_element_pen`](pytha.set_element_pen)
+Set Linetype | [`set_element_linetype`](pytha.set_element_linetype)
+Set Material | [`set_element_material`](pytha.set_element_material)
+Set History | [`set_element_history`](pytha.set_element_history)
+Get History | [`get_element_history`](pytha.get_element_history)
+Get User Variable | [`get_user_variable`](pytha.get_user_variable)
+Set User Variable | [`set_user_variable`](pytha.set_user_variable)
+Create Reference Point | [`create_element_ref_point`](pytha.create_element_ref_point)
+Get Reference Point Coordinates | [`get_element_ref_point_coordinates`](pytha.get_element_ref_point_coordinates)
+Get Bounding Box | [`get_element_bounding_box`](pytha.get_element_bounding_box)
 
 
 
