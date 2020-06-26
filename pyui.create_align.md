@@ -1,0 +1,1 @@
+Aligns all following dialog items
