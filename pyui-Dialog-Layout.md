@@ -55,4 +55,4 @@ In case a control is not placed into its expected position (like the text box in
 - [[dialog:create_align({1,4})|pyui.create_align]] to ensure that the subsequent controls from column 1 to and including column 4 now come to rest on the same row.
 
 ## See also:
-[[pyui: Library of Controls]]
+[[pyui]]
