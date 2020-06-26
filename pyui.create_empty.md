@@ -9,7 +9,7 @@ dialog:create_empty(col_spec)
 || Type | Description |
 |---|---|---|
 `dialog` | `dialog_handle` | Dialog where the control is created
-`col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the empty control is placed.
+`col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the empty control is placed
 
 ### Return value
 Type | Description
