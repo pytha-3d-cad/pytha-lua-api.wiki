@@ -9,7 +9,7 @@ pytha.set_element_attributes(element, attributes)
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`attributes` | `{...}` | Table of attributes with the `key` as the [attribute specifier](pytha Attributes) and the `value` as the attribute value
+`attributes` | `{...}` | Table of attributes with the `key` as the [attribute specifier](pytha-Attributes) and the `value` as the attribute value
 
 
 
