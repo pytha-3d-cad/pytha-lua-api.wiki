@@ -21,4 +21,4 @@ The history table is saved recursively (including sub-tables). All table-entries
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
+[pytha](pytha), [get_element_history](pytha.get_element_history), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
