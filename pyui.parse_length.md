@@ -12,7 +12,7 @@ pyui.parse_length(string)
 ### Return value
 Type | Description
 ---|---
-`number1 [,number2, ...] | The parsed numbers
+`number1 [,number2, ...]` | The parsed numbers
 
 ## Note
 `pyui.parse_length` will parse length units and convert them into the working unit properly (e.g. `1m` will be converted to `1000` when working in `mm`). 
