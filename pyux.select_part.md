@@ -15,6 +15,8 @@ Type | Description
 `{element_handle, ...}` | A table containing the element handles of the selected parts 
 `nil` | If operation was cancelled
 
+The function will open the part selection menu in the vertical menu. The script execution will be suspended until the user finished the selection.
+
 
 ## See also:
 
