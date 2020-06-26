@@ -9,6 +9,7 @@ Api Call | Control | Picture
 [`create_foldable_group_box()`](pyui.create_foldable_group_box) | Group box that the user can unfold/collapse |
 [`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
+[`create_text_spin()`](pyui.create_text_spin) | Text box with a spin button control |
 [`create_button()`](pyui.create_button) | A button that the user can press |
 [`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
 [`create_cancel_button()`](pyui.create_cancel_button) | Cancel button to abort the action and end the plugin |
