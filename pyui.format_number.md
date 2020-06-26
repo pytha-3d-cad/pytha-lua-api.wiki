@@ -16,6 +16,7 @@ Type | Description
 `string` | The formatted string
 
 ## Note
+To format a length value use [pyui.format_length]
 A `` ` `` behind the formatted number indicates that digits are not being displayed. As long as this number is not modified, PYTHA will use the exact recall of the original number. For further information please check the general PYTHA documentation. 
 
 
