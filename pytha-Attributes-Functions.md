@@ -2,8 +2,8 @@ Here we link to the functions equivalent to the "Attributes" menu in the PYTHA u
 
 | PYTHA Function | Lua Api Function |
 |----|----|
-Set Attributes | [`set_element_attributes`](pytha.set_element_attributes)
-Get Attributes | [`get_element_attribute`](pytha.get_element_attribute)
+Set Attributes | [`set_element_attributes`](pytha.set_element_attributes). Will work on any attribute by providing the [Attribute ID](pytha-Attributes)
+Get Attributes | [`get_element_attribute`](pytha.get_element_attribute). Will work on any attribute by providing the [Attribute ID](pytha-Attributes)
 Set Name | [`set_element_name`](pytha.set_element_name)
 Set Layer | [`set_element_layer`](pytha.set_element_layer)
 Set Pen | [`set_element_pen`](pytha.set_element_pen)
@@ -21,4 +21,4 @@ Get Bounding Box | [`get_element_bounding_box`](pytha.get_element_bounding_box)
 
 ## See also:
 
-[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha-Groups)
+[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha-Groups), [Attribute ID](pytha-Attributes)
