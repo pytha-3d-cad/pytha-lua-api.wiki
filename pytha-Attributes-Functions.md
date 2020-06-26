@@ -21,4 +21,4 @@ Get Bounding Box | [`get_element_bounding_box`](pytha.get_element_bounding_box)
 
 ## See also:
 
-[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha-Groups), [Attribute ID](pytha-Attributes)
+[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Groups](pytha-Groups), [Attributes](pytha-Attributes)
