@@ -19,7 +19,9 @@ ID | Description
 `core_material` | Core material of an element, e.g. of a coated board
 `smoothness_angle` | Critical angle below which segments will be smoothed in the graphics. 
 `layer` | Layer of an element. Equivalent to [set_element_layer](pytha.set_element_layer) 
-`plugin guid/attribute-id` | A plugin [attribute extension](config.xml-Attribute-Extension) ID
+`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID.
+
+To access a plugin attribute defined in the same plugin the plugin guid can be omitted.
 
 
 
