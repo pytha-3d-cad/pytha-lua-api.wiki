@@ -22,4 +22,4 @@ Type | Description
 
 
 
-[pytha](pytha), [set_element_history](pytha.set_element_history), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
+[pytha](pytha), [set_element_history](pytha.set_element_history), [Edit Extensions](config.xml-Edit-Extension), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
