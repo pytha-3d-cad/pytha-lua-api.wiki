@@ -9,10 +9,10 @@ pytha.set_element_attributes(element, attributes)
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`attributes` | `{...}` | Table of attributes with the `key` as the [attribute specifier](pytha-Attributes) and the `value` as the attribute value
+`attributes` | `{...}` | Table of attributes with the `key` as the [attribute ID](pytha-Attributes) and the `value` as the attribute value
 
 
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
+[pytha](pytha), [Attribute ID](pytha-Attributes), [element handles](pytha-Element-Handles), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
