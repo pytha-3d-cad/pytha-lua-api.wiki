@@ -1,4 +1,4 @@
-Gets the history information from an element. The history information must have been set with [`get_element_history`](pytha.get_element_history).
+Gets the history information from an element. The history information must have been set with [`set_element_history`](pytha.set_element_history).
 
 ```lua
 pytha.get_element_history(element) 
