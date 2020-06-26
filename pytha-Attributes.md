@@ -21,7 +21,7 @@ ID | Description
 `layer` | Layer of an element. Equivalent to [set_element_layer](pytha.set_element_layer) 
 `plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID.
 
-To access a plugin attribute defined in the same plugin the plugin guid can be omitted.
+To access a plugin [attribute](config.xml-Attribute-Extension) defined in the same plugin the plugin guid can be omitted.
 
 
 
