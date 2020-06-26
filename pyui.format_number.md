@@ -7,7 +7,7 @@ pyui.format_number(number [,decimals])
 
 || Type | Description |
 |---|---|---|
-`number` | `number` | Numerica value to be formatted
+`number` | `number` | Numeric value to be formatted
 `decimals` | `integer` | Optional: Number of decimals to be displayed
 
 ### Return value
