@@ -1,0 +1,1 @@
+Creates an empty dialog item.
