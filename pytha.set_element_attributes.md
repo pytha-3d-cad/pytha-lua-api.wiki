@@ -15,4 +15,4 @@ Parameter | Type | Description
 
 ### See also:
 
-[pytha](pytha), [Attribute ID](pytha-Attributes), [element handles](pytha-Element-Handles), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
+[pytha](pytha), [Attribute ID](pytha-Attributes), [element handles](pytha-Element-Handles), [get_element_attribute](pytha.get_element_attribute), [set_element_name](pytha.set_element_name), [set_element_material](pytha.set_element_material), [set_element_layer](pytha.set_element_layer) 
