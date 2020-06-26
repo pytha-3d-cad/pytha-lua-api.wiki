@@ -12,10 +12,10 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`{element_handle, ...}` | A table containing the element handles of the selected parts.  `nil` if operation was cancelled.
-
+`{element_handle, ...}` | A table containing the element handles of the selected parts 
+`nil` | If operation was cancelled
 
 
 ## See also:
 
-[pytha](pytha), [pyux](pyux), [pyux.highlight_element](pyux.highlight_element), [pyux.clear_highlights](pyux.clear_highlights)
+[pytha](pytha), [pyux](pyux), [pyux.highlight_element](pyux.highlight_element), [pyux.clear_highlights](pyux.clear_highlights), [select_coordinate](pyux.select_coordinate)
