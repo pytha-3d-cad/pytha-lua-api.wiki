@@ -10,10 +10,13 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 
 ### Return values
+
+The function returns two values:
+
 Type | Description
 ---|---
 `{...}` | Table containing the history information
-`string` | `id` supplied to `get_element_history`
+`string` | `id` supplied to `get_element_history` or nil if the id is empty
 
 ### See also:
 
