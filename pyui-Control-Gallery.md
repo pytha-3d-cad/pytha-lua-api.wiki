@@ -19,6 +19,14 @@ Api Call | Control | Picture
 [`create_drop_list()`](pyui.create_drop_list) | Drop-Down List to select one of several options |
 [`create_combo_box()`](pyui.create_combo_box) | Combo-Box, where the user can either select a pre-defined option or enter a custom text |
 
+## Event handlers
+
+When the user interacts with the controls, an event handler may be invoked. See the description of each control, which type of handler it supports.
+
+See also the pages for the [`on_change_handler`](pyui.set_on_change_handler) and the [`on_click_handler`](pyui.set_on_click_handler).
+
+## Localization
+
 Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization/ translation](pyui-Localization-and-Translation)!
 
 ## See also
