@@ -18,6 +18,17 @@ control:set_on_change_handler(func)
 
 ## Note
 
+The parameters to the `on_change` handler differ slightly depending on the control on which it is used
+
+```lua
+function on_change_handler(text [, index])
+```
+
+|| Type | Description |
+|---|---|---|
+`text ` | `string` | The new content text
+`index` | `integer` | The newly selected item index if applicable
+
 A useful pattern is to write the handler function inline
 
 ```lua
@@ -28,4 +39,4 @@ end)
 ```
 
 ## See also
-[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_radio_button](pyui.create_radio_button), [create_combo_box](pyui.create_combo_box)
+[Control Gallery](pyui-control-gallery), [set_on_click_handler](pyui.set_on_click_handler), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [create_drop_list](pyui.create_drop_list)
