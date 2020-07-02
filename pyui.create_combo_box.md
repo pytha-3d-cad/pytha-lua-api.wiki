@@ -19,7 +19,7 @@ Type | Description
 
 ## Events
 
-When the user types text or changes the selected option in the drop list, the [on_change handler](pyui.set_on_change_handler) is called `on_change_handler(text, new_index)` with one string argument of the current text and one integer argument for the index of the currently selected option (0 if the text does not match any option).
+When the user types text or changes the selected option in the drop list, the [on_change handler](pyui.set_on_change_handler) is called `on_change_handler(text, new_index)` with one string argument of the current text and one integer argument for the index of the currently selected option (`nil` if the text does not match any option).
 
 ## See also
 [Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_text_box](pyui.create_text_box), [create_drop_list](pyui.create_drop_list)
