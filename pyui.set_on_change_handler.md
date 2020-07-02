@@ -1,4 +1,4 @@
-Sets the `on_change` handler for controls that support it. The change event is usually invoked when the user changes the (text-) content of a control.
+Sets the `on_change` handler for controls that support it. The change event is usually invoked when the user changes the (text-) content of a control. The handler is not invoked if the content is changed by the lua script.
  
 ```lua
 pyui.set_on_change_handler(control, func)
