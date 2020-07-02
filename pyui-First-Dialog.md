@@ -30,9 +30,9 @@ Usually, you want to set a custom window title.
 
 Now we create the [controls](pyui-Control-Gallery):
 ```lua
-    local label1 = dialog:create_label_left(1, pyloc "Size")
+    local label1 = dialog:create_label(1, pyloc "Size")
     local size = dialog:create_text_box(2, pyui.format_length(data.size))
-    local label2 = dialog:create_label_top({1,2}, pyloc "Name")
+    local label2 = dialog:create_label({1,2}, pyloc "Name")
     local name = dialog:create_text_box({1,2}, data.name)
     local ok = dialog:create_ok_button(1)
     local cancel = dialog:create_cancel_button(2)
