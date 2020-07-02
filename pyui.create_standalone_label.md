@@ -1,4 +1,4 @@
-Create a label or static text that is not related to the next control. This function will result in a slightly different control layout than `create_label` as the latter assumes that the label is related to the next control if they are next to each other.
+Create a label or static text that is not related to the next control. This function will result in a slightly different control layout than [`create_label`](pyui.create_label) as the latter assumes that the label is related to the next control if they are next to each other.
 
 ```lua
 pyui.create_standalone_label(dialog, col_spec [,text [, options]])
