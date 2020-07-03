@@ -1,6 +1,6 @@
-Deactivates a local coordinate system previously set by [`push_local_coordinates`](pytha.push_local_coordinates).
+Deactivates the currently active local coordinate system. This must have been set previously by [`push_local_coordinates`](pytha.push_local_coordinates). 
 
-Similar to unchecking `Environment -> Local coo system` in the PYTHA user interface.
+Similar to unchecking `Environment -> Local coo system` in the PYTHA user interface. But note that this function does not deactivate the user-specified local coordinate system in PYTHA.
 
 ```lua
 pytha.pop_local_coordinates()
