@@ -31,7 +31,7 @@ The following example creates a rotated block
 
 ```lua
 local origin = {1000, 500, 0}
-pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = "z"}) 
+pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, w_axis = "z"}) 
 ```
 
 
