@@ -26,6 +26,9 @@ The basis vectors for the axes are automatically normalized. I.e. they do not ne
 Specifying two basis vectors is enough, because the given basis vectors are always corrected to a right-handed orthonormal set before they are used as a coordinate system.
 
 ### Example
+
+The following example creates a rotated block
+
 ```lua
 local origin = {1000, 500, 0}
 pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = "z"}) 
