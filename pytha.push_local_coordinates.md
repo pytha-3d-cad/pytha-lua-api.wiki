@@ -1,4 +1,4 @@
-Activates a coordinate transformation to a local coordinate system `{x,y,z} -> {u,v,w}`.
+Replaces the active coordinate system with a new local coordinate frame. This is especially useful when creating many parts with a given placement (i.e. the situation of a generator).
 
 Similar to the `Environment -> Local coo system` function in the PYTHA user interface.
 
@@ -14,9 +14,11 @@ Parameter | Type | Description
 `axis.v_axis` | `{x,y,z}` | v-axis of the local coordinate system
 `axis.w_axis` | `{x,y,z}` | w-axis of the local coordinate system
 
-Each local coordinate system has to be deactivated by `pytha.pop_local_coordinates`.
+### Note:
 
-Multiple local coordinate systems can be nested. `origin` and `axis` always refer to the currently active coordinate system.
+Each local coordinate system has to be deactivated explicitly by [`pop_local_coordinates`](pytha.pop_local_coordinates).
+
+Multiple local coordinate systems can be nested. `origin` and `axis` always refer to the currently active parent-coordinate system.
 
 ### See also:
 
