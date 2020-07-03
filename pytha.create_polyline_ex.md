@@ -1,4 +1,4 @@
-Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
+Creates a polyline or a chain of edges.
 
 Similar to the `Edges -> Polyline` function in the PYTHA user interface.
 
