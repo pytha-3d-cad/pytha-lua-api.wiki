@@ -11,4 +11,4 @@ Each `pytha.pop_local_coordinates` call will remove one level of nested local co
 
 ### See also:
 
-[pytha](pytha), [Axes and directions](Axes-and-directions), [push_local_coordinates](pytha.push_local_coordinates)
+[pytha](pytha), [Axes and directions](pytha-Axes-and-directions), [push_local_coordinates](pytha.push_local_coordinates)
