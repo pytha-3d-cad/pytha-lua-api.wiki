@@ -36,7 +36,7 @@ pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, w_axis = "z
 
 ## Local Coordinates
 
-Especially in situations, where a number of parts need to be created in an certain placement (e.g. a cabinet generator), local coordinate systems come in handy. By pushing a local coordinate system ([`push_local_coordinates`](pytha.push_local_coordinates)), you can replace the active coordinate system with one that is better adapted to the situation at hand. Do not forget to [`pop_local_coordinates`](pytha.pop_local_coordinates), when finished. 
+Especially in situations, where several parts need to be created with a given placement (e.g. in a cabinet generator), local coordinate systems come in handy. By pushing a local coordinate system ([`push_local_coordinates`](pytha.push_local_coordinates)), you can replace the active coordinate system with one that is better adapted to the situation at hand. 
 
 Let's expand the sample above and create two blocks next to each other. Instead of some possibly tricky calculations to obtain the origin of the second block, we can use local coordinates:
 
@@ -51,9 +51,9 @@ pytha.create_block(length, width, 2 * height, {length, 0, 0})
 pytha.pop_local_coordinates() 
 ```
 
+Local coordinate systems are remembered until they are explicitly popped again. So, do not forget to [`pop_local_coordinates`](pytha.pop_local_coordinates), when finished. 
 
-
-
+In more complex situations, it can be handy to nest several local coordinate systems. This is possible as they are managed on a first-in-last-out stack.
 
 ## See also
 [create_block](pytha.create_block), [push_local_coordinates](pytha.push_local_coordinates), [pop_local_coordinates](pytha.pop_local_coordinates), [create_block](pytha.create_block)
