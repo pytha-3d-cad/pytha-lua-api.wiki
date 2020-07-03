@@ -33,5 +33,5 @@ For the polygon-segments, entry `loop_segments[n]` in the segment table describe
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polygon](pytha.create_polygon), [create_polygon_ex](pytha.create_polygon_ex)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polygon](pytha.create_polygon), [create_polyline_ex](pytha.create_polyline_ex)
 
