@@ -1,4 +1,4 @@
-Deactivates a local coordinate system previously set by `pytha.push_local_coordinates`.
+Deactivates a local coordinate system previously set by [`push_local_coordinates`](pytha.push_local_coordinates).
 
 Similar to unchecking `Environment -> Local coo system` in the PYTHA user interface.
 
@@ -6,7 +6,7 @@ Similar to unchecking `Environment -> Local coo system` in the PYTHA user interf
 pytha.pop_local_coordinates()
 ```
 
-Each `pytha.pop_local_coordinates`call will remove one level of local coordinates.
+Each `pytha.pop_local_coordinates` call will remove one level of nested local coordinate systems in a first-in-last-out manner.
 
 
 ### See also:
