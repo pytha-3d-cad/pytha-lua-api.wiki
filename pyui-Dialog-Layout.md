@@ -61,4 +61,4 @@ Dialog layout is automatic, so there is only limited options to adjust the width
 
 
 ## See also:
-[[pyui]]
+[pyui](pyui), [Dialog Layout](pyui-Dialog-Layout)
