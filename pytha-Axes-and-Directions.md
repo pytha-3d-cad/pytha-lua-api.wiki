@@ -34,7 +34,7 @@ local origin = {1000, 500, 0}
 pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, w_axis = "z"}) 
 ```
 
-## Specifying coordinate systems / axes
+## Local Coordinates
 
 Especially in situations, where a number of parts need to be created in an certain placement (e.g. a cabinet generator), local coordinate systems come in handy. By pushing a local coordinate system ([`push_local_coordinates`](pytha.push_local_coordinates)), you can replace the active coordinate system with one that is better adapted to the situation at hand. Do not forget to [`pop_local_coordinates`](pytha.pop_local_coordinates), when finished. 
 
