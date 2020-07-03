@@ -27,7 +27,7 @@ Specifying two basis vectors is enough, because the given basis vectors are alwa
 
 ### Example
 
-The following example creates a rotated block
+The following example creates a rotated [block](pytha.create_block)
 
 ```lua
 local origin = {1000, 500, 0}
@@ -36,4 +36,4 @@ pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, w_axis = "z
 
 
 ### See also
-[pytha.create_block](pytha.create_block)
+[create_block](pytha.create_block), [push_local_coordinates](pytha.push_local_coordinates), [pop_local_coordinates](pytha.pop_local_coordinates), [create_block](pytha.create_block)
