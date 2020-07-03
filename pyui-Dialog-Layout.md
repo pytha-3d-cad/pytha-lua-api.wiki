@@ -54,5 +54,11 @@ In case a control is not placed into its expected position (like the text box in
 - [[dialog:create_empty(2)|pyui.create_empty]] to create an empty placeholder. In the example, the placeholder would occupy space in column 2, row 3. So the subsequent text box would now be placed in row 4 - next to the label.
 - [[dialog:create_align({1,4})|pyui.create_align]] to ensure that the subsequent controls from column 1 to and including column 4 now come to rest on the same row.
 
+## Adjusting the widths
+
+Dialog layout is automatic, so there is only limited options to adjust the width and height of controls. Sometimes, however, it is desirable that related controls or layout-columns have equal widths (e.g. for the Ok and Cancel buttons). In this case, you can use [`equalize_column_widths`](pyui.equalize_column_widths). In some cases, columns are stretched too much. In this case, you can intervene with [`set_column_stretch`](pyui.set_column_stretch).
+
+
+
 ## See also:
 [[pyui]]
