@@ -53,7 +53,7 @@ pytha.pop_local_coordinates()
 
 Local coordinate systems are remembered until they are explicitly popped again. So, do not forget to [`pop_local_coordinates`](pytha.pop_local_coordinates), when finished. 
 
-In more complex situations, it can be handy to nest several local coordinate systems. This is possible as they are managed on a first-in-last-out stack.
+In more complex situations, it can be handy to nest local coordinate systems. The nested coordinates are always specified with respect to their direct ancestor. The pop operation removes the innermost nested coordinate system in a first-in-last-out stack.
 
 ## See also
 [create_block](pytha.create_block), [push_local_coordinates](pytha.push_local_coordinates), [pop_local_coordinates](pytha.pop_local_coordinates), [create_block](pytha.create_block)
