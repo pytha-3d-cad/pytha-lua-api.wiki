@@ -11,7 +11,7 @@ Parameter | Type | Description
 `token` | `integer` | Optional: The token returned by the matching `push_local_coordinates` call. Alternatively the number of nested local coordinate systems to be popped, default: 1
 
 
-Each `pytha.pop_local_coordinates` call will remove one level of nested local coordinate systems in a first-in-last-out manner.
+Each `pop_local_coordinates` call will remove one (or more) levels of nested local coordinate systems in a first-in-last-out manner.
 
 
 ### See also:
