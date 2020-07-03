@@ -25,9 +25,9 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
-### Remarks:
+### Note:
 
-When polygon-segments are indicated, the `i`-th entry in the segment table describes the polyline-segment between point `i` and `i+1`.
+For the polygon-segments, entry `loop_segments[n]` in the segment table describes the polyline-segment between point `loop_points[n]` and `loop_points[n+1]`.
 
 ### See also:
 
