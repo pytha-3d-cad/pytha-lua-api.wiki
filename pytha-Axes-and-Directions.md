@@ -2,19 +2,33 @@ By default, PYTHA uses the currently active coordinate system, i.e. either globa
 
 ## Specifying coordinate systems / axes
 
-The optional parameter  has to be given as a table.
+The origin is often an own parameter and has to be given as a table of three numbers `{x, y, z}`. 
 
-Key/Value | Allowed input | Description
+The axes are usually specified in a (options-) table.
+
+Field | Type | Description
 ---|---|---
-`Key` | `u_axis`, `v_axis`, `w_axis` | Specifying the axes with a string key
-`Value` | `"x"`, `"y"`, `"z"`, `"-x"`, `"-y"`, `"-z"`, | Corresponding to unit vectors in the according direction
-`Value` | `{x,y,z}` | Any directional vector
+`u_axis` | `{x, y, z}` or `string` | Direction of the u-axis (i.e. the local coordinate system x-axes) specified in terms of the currently active coordinate system
+`v_axis` | `{x, y, z}` or `string` | Direction of the v-axis (i.e. the local coordinate system y-axes) specified in terms of the currently active coordinate system
+`w_axis` | `{x, y, z}` or `string` | Direction of the w-axis (i.e. the local coordinate system z-axes) specified in terms of the currently active coordinate system
 
-All vectors will be converted into a right-handed orthonormal coordinate system. Therefore, specifying two vectors results in a well defined orientation and the following example is a valid coordinate system.
+The axes may also be specified as special string constants:
+
+- `"x"` equivalent to `{1, 0, 0}`
+- `"y"` equivalent to `{0, 1, 0}`
+- `"z"` equivalent to `{0, 0, 1}`
+- `"-x"` equivalent to `{-1, 0, 0}`
+- `"-y"` equivalent to `{0, -1, 0}`
+- `"-z"` equivalent to `{0, 0, -1}`
+
+The basis vectors for the axes are automatically normalized. I.e. they do not need to be unit vectors. And they cannot be used for stretching parts.
+
+Specifying two basis vectors is enough, because the given basis vectors are always corrected to a right-handed orthonormal set before they are used as a coordinate system.
 
 ### Example
 ```lua
-pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = 'z'}) 
+local origin = {1000, 500, 0}
+pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, v_axis = "z"}) 
 ```
 
 
