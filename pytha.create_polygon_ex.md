@@ -1,5 +1,3 @@
-Creates a block (mathematically a [cuboid](https://en.wikipedia.org/wiki/Cuboid)) in PYTHA as new part.
-
 Similar to the `Faces -> Polygon` function in the PYTHA user interface.
 
 ```lua
