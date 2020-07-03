@@ -8,7 +8,7 @@ pytha.pop_local_coordinates([token])
 
 Parameter | Type | Description
 ---|---|---
-`token` | `integer` | Optional: The token returned by the matching `push_local_coordinates` call. Or the number of coordinate systems to be popped, default: 1
+`token` | `integer` | Optional: The token returned by the matching `push_local_coordinates` call. Alternatively the number of nested local coordinate systems to be popped, default: 1
 
 
 Each `pytha.pop_local_coordinates` call will remove one level of nested local coordinate systems in a first-in-last-out manner.
