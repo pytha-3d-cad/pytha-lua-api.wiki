@@ -3,8 +3,13 @@ Deactivates the currently active local coordinate system. This must have been se
 Similar to unchecking `Environment -> Local coo system` in the PYTHA user interface. But note that this function does not deactivate the user-specified local coordinate system in PYTHA.
 
 ```lua
-pytha.pop_local_coordinates()
+pytha.pop_local_coordinates([token])
 ```
+
+Parameter | Type | Description
+---|---|---
+`token` | `integer` | Optional: The token returned by the matching `push_local_coordinates` call. Or the number of coordinate systems to be popped, default: 1
+
 
 Each `pytha.pop_local_coordinates` call will remove one level of nested local coordinate systems in a first-in-last-out manner.
 
