@@ -14,6 +14,11 @@ Parameter | Type | Description
 `axis.v_axis` | `{x,y,z}` | v-axis of the local coordinate system
 `axis.w_axis` | `{x,y,z}` | w-axis of the local coordinate system
 
+### Return Value:
+Type | Description
+---|---
+`integer` | Token that can be passed to `pop_local_coordinates` to ensure that the correct coordinate system is popped
+
 ### Note:
 
 Each local coordinate system has to be deactivated explicitly by [`pop_local_coordinates`](pytha.pop_local_coordinates).
