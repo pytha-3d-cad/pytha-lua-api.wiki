@@ -1,4 +1,7 @@
 By default, PYTHA uses the currently active coordinate system, i.e. either global XYZ coordinates or a user-defined local coordinate system. Some functions provide an optional parameter specifying u/v/w axes. These axes overwrite the active coordinate system in the function scope and allow for arbitrary positioning in space.
+
+## Specifying coordinate systems / axes
+
 The optional parameter  has to be given as a table.
 
 Key/Value | Allowed input | Description
