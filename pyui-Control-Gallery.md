@@ -24,6 +24,12 @@ When the user interacts with the controls, an event handler may be invoked. See 
 
 See also the pages for the [`on_change_handler`](pyui.set_on_change_handler) and the [`on_click_handler`](pyui.set_on_click_handler).
 
+## Hiding and Disabling Controls
+
+To show/hide a control (i.e. to change its visibility), use [`show_control`](pyui.show_control). Note: a hidden control still takes space in the dialog layout. 
+
+To activate/deactivate a control (display it greyed out), use [`enable_control`](pyui.enable_control).
+
 ## Localization
 
 Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization/ translation](pyui-Localization-and-Translation)!
