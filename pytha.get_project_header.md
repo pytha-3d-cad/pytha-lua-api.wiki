@@ -17,4 +17,4 @@ Type | Description
 
 ## See also:
 
-[pytha](pytha), [pytha Attributes Functions](pytha-Attributes-Functions)
+[pytha](pytha), [pytha Attributes Functions](pytha-Attributes-Functions), [set_project_header](pytha.set_project_header)
