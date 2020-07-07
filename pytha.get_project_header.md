@@ -12,7 +12,7 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`string, string` | The name and the value of the project header line
+`string`, `string` | The name and the value of the project header line
 
 
 ## See also:
