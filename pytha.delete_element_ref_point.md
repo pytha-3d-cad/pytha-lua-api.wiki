@@ -9,7 +9,7 @@ pytha.delete_element_ref_point(element [,index])
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`index` | `integer` | Optional: Index of the reference point
+`index` | `integer` | Optional: Index of the reference point to delete
 
 ### Additional information
 If `index` is not specified or set to `-1`, all reference points of `element` will be deleted.
