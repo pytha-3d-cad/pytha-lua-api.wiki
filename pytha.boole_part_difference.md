@@ -9,7 +9,7 @@ pytha.boole_part_difference(base_element, subtract_elements)
 Parameter | Type | Description
 ---|---|---
 `base_element` | `element_handle` | The part from which others are subtracted
-`subtract_elements` | `{element_handle_1, ...}` | A table of element handles of all the parts that should be merged
+`subtract_elements` | `{element_handle_1, ...}` | A table of element handles of all the parts that should be subtracted
 
 ### Return
 
