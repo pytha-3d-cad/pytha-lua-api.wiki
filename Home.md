@@ -9,3 +9,4 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 - [pytha](pytha) for PYTHA modelling functionality
 - [pyui](pyui) for creating user interfaces like dialog boxes
 - [pyio](pyio) for persisting values in local storage
+- [pyux](pyux) for user interactions with the scene 
