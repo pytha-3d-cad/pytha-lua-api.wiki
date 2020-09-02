@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `linetype` | `number` | Linetype number. Must be between 0 and 10
 
-Setting the linetype to `0` will assignthe currently active linetype.
+Setting the linetype to `0` will assign the currently active linetype.
 As groups do not have a linetype property, the function will assign the linetype to all parts descending from that group.
 
 
