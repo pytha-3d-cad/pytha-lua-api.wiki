@@ -3,15 +3,17 @@ Assigns a linetype to a single element or a table of elements
 Similar to the `Lines -> Assign linetype` function in the PYTHA user interface.
 
 ```lua
-pytha.set_element_pen(element, pen) 
+pytha.set_element_linetype(element, pen) 
 ```
 
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`linetype` | `number` | Linetype number. Must be between 1 and 10
+`linetype` | `number` | Linetype number. Must be between 0 and 10
 
+Setting the linetype to `0` will assignthe currently active linetype.
 As groups do not have a linetype property, the function will assign the linetype to all parts descending from that group.
+
 
 
 ### See also:
