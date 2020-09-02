@@ -2,7 +2,7 @@ Gets the persistent identifier of an element.
 
 ```lua
 pytha.get_element_type(element) 
-element:get_element_pid()
+element:get_element_type()
 ```
 
 Parameter | Type | Description
