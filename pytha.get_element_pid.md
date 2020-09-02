@@ -16,7 +16,6 @@ Type | Description
 `number` | The persistent identifier of the element
 
 The persistent identifier is unique for elements of the same type. Elements of different type can carry the same persistend identifier. 
-To compare if two element handles refer to the same element compare both their persistent identifier and thier [type](pytha.get_element_type).
 
 ## See also:
 
