@@ -1,12 +1,13 @@
 Allows the user to select one or multiple parts in the scene. 
 
 ```lua
-pyux.select_part(allow_multi_selection [,options]) 
+pyux.select_part(allow_multi_selection [,text [,options]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
 `allow_multi_selection` | `boolean` | `false`: a single part can be selected. `true`: multiple parts can be selected
+`text ` | `string` | Text that will be displayed in the input prompt during the selection
 `options` | `{...}` | Optional: reserved for future use
 
 ### Return value
