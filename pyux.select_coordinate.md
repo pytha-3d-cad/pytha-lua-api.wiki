@@ -6,7 +6,7 @@ pyux.select_coordinate([points_only [,text [,options]]])
 
 Parameter | Type | Description
 ---|---|---
-`points_only` | `boolean` | `true`: function only returns when an object point was picked. `false`: any coordinate can be picked 
+`points_only` | `boolean` | `true`: function only returns when an object point was picked. `false`: any coordinate can be picked (default)
 `text` | `string` | Text that will be displayed in the input prompt during the selection
 `options` | `{...}` | Optional: reserved for future use
 
