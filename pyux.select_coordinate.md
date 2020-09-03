@@ -1,11 +1,12 @@
 Pick a coordinate in the scene. 
 
 ```lua
-pyux.select_coordinate([options]) 
+pyux.select_coordinate([text [,options]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
+`text ` | `string` | Text that will be displayed in the input prompt during the selection
 `options` | `{...}` | Optional: reserved for future use
 
 ### Return value
