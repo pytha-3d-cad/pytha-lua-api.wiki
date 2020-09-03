@@ -1,12 +1,13 @@
 Pick a coordinate in the scene. 
 
 ```lua
-pyux.select_coordinate([text [,options]]) 
+pyux.select_coordinate([points_only [,text [,options]]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
-`text ` | `string` | Text that will be displayed in the input prompt during the selection
+`points_only` | `boolean` | `true`: function only returns when an object point was picked. `false`: any coordinate can be picked 
+`text` | `string` | Text that will be displayed in the input prompt during the selection
 `options` | `{...}` | Optional: reserved for future use
 
 ### Return value
