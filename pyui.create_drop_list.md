@@ -1,4 +1,4 @@
-Create a drop-down list for the user to select one of multiple options. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options. Call [`set_control_selection`](pyui.set_control_selection) to initialize the selection status.
+Create a drop-down list for the user to select one of multiple options. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options and [`reset_content`](pyui.reset_content) to clear the drop list. Call [`set_control_selection`](pyui.set_control_selection) to initialize the selection status.
 
 Note that radio buttons are another way to present multiple options to the user. They require more space but are also more easily accessible.
  
@@ -23,4 +23,4 @@ Type | Description
 When the user changes the selected option of a drop list, the [on_change handler](pyui.set_on_change_handler) is called `on_change_handler(text, new_index)` with one string argument of the selected text and one integer argument for the index of the newly selected option.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_radio_button](pyui.create_radio_button), [create_combo_box](pyui.create_combo_box)
+[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_radio_button](pyui.create_radio_button), [create_combo_box](pyui.create_combo_box), [reset_content](pyui.reset_content)
