@@ -1,4 +1,4 @@
-Create a combo box where the user can either select a predefined option from a list or enter a custom text. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options. Call [`set_control_selection`](pyui.set_control_selection) or [`set_control_text`](pyui.set_control_text) to initialize the text that is displayed in the control.
+Create a combo box where the user can either select a predefined option from a list or enter a custom text. Use [`insert_control_item`](pyui.insert_control_item) to populate the drop list with options and [`reset_content`](pyui.reset_content) to clear the drop list. Call [`set_control_selection`](pyui.set_control_selection) or [`set_control_text`](pyui.set_control_text) to initialize the text that is displayed in the control.
  
 ```lua
 pyui.create_combo_box(dialog, col_spec)
