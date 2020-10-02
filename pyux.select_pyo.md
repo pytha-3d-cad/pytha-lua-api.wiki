@@ -17,4 +17,4 @@ By passing `old_file` to the function, the file explorer will open the directory
 
 ### See also:
 
-[pyux](pyux), [import_pyo](pytha.import_pyo)
+[pyux](pyux), [import_pyo](pytha.import_pyo), [list_pyos](pyux.list_pyos)
