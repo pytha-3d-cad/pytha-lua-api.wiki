@@ -33,4 +33,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [Axes and directions](Axes-and-directions), [select_pyo](pyux.select_pyo)
+[pytha](pytha), [Axes and directions](Axes-and-directions), [select_pyo](pyux.select_pyo), [list_pyos](pyux.list_pyos)
