@@ -7,6 +7,7 @@ The `pyux.*` api functions allow the interaction of the user with objects in the
 - [`pyux.select_pyo`](pyux.select_pyo)
 - [`pyux.select_coordinate`](pyux.select_coordinate)
 - [`pyux.select_part`](pyux.select_part)
+- [`pyux.list_pyos`](pyux.list_pyos)
 
 ## See also:
 [pytha](pytha), [pyui](pyui)
