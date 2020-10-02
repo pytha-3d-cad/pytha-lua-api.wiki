@@ -1,0 +1,20 @@
+Opens the file selector and returns a handle to a `.pyo` file.
+
+```lua
+pyux.list_pyos([folder]) 
+```
+
+Parameter | Type | Description
+---|---|---
+`folder` | `file_handle` | Optional: handle to a directory or file
+
+### Return value
+Type | Description
+---|---
+`{file_handle, ...}` | Table containing file handles to all `.pyo` files in the selected folder. `nil` if selection was cancelled.
+
+By passing `folder` to the function, the file explorer will list all `.pyo` files in `folder`. Otherwise, the folder selection dialog will open.
+
+### See also:
+
+[pyux](pyux), [import_pyo](pytha.import_pyo), [select_pyo](pyux.select_pyo)
