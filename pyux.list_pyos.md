@@ -1,13 +1,13 @@
 Opens the file selector and returns a handle to a `.pyo` file.
 
 ```lua
-pyux.list_pyos([folder]) 
+pyux.list_pyos([folder [,rebrowse]]) 
 ```
 
 Parameter | Type | Description
 ---|---|---
 `folder` | `file_handle` | Optional: handle to a directory or file
-
+`rebrowse` | `boolean` | Optional: open the folder selection dialog also when `folder` is specified
 ### Return value
 Type | Description
 ---|---
