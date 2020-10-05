@@ -13,7 +13,7 @@ Parameter | Type | Description
 `in_or_out` | `string` | `"inside"` or `"outside"` 
 
 `in_or_out` defines whether the areas inside or outside of the `template_elements` will remain.
-The element handles of `base_elements` remain valid. `template_elements` will bee deleted from the data structure.
+The element handles of `base_elements` remain valid.
 
 
 ### See also:
