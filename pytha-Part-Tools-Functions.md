@@ -12,6 +12,7 @@ Stretch | [`mirror_element`](pytha.stretch_element)
 Extend | [`extend_element`](pytha.extend_element)
 Boolean Union | [`boole_part_union`](pytha.boole_part_union)
 Boolean Difference | [`boole_part_difference`](pytha.boole_part_difference)
+Boolean Template| [`boole_part_template`](pytha.boole_part_template)
 Cutting Plane | [`cut_element`](pytha.cut_element)
 Faces to Part | [`merge_parts`](pytha.merge_parts)
 
