@@ -16,14 +16,16 @@ The following information can be supplied:
 The function defined as `entry-point` will be invoked with one parameter
 
 ```lua
-edit(element)
+edit(element, selected_element)
 ```
 
 Parameter | Type | Description
 ---|---|---
-`element` | `element_handle` | Element handle of the element that contains the history information.
+`element` | `element_handle` | Element handle of the element that contains the history information
+`selected_element` | `element_handle` | Element handle of the element that was selected in the scene
 
 To get the history information for the element, use [`pytha.get_element_history`](pytha.get_element_history).
+`selected_element` may be different from `element`, e.g. when a part was selected of which the parent group contains the history information.
 
 ### See also:
 
