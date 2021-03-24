@@ -16,6 +16,7 @@ Parameter | Type | Description
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the plane
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the plane
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the plane-normal
+`options.clean_face` | `string` |  `"clean"` (default), `"dont_clean"`; eliminates self-intersections from polygon
 
 ### Return value
 Type | Description
