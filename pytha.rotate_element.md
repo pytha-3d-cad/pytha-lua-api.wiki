@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `origin` | `{x,y,z}` | Coordinates of the center of rotation
 `axis` | `{x,y,z}` | Axis of the rotation
-`angle` | `number` | Rotational angle
+`angle` | `number` | Rotational angle (degree)
 
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be rotated as well.
