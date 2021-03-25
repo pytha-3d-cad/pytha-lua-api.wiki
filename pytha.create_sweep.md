@@ -16,8 +16,7 @@ Parameter | Type | Description
 `cross_section.radius` | `number` | For circles: Radius
 `cross_section.segments` | `number` | For circles: Optional: Number of segments 
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.orientation` | `string` | `"natural_twist"` (default), `"keep_vertical"`, `"keep_leveled"`
-`options.twist_angle` | `number` | Additional twist along the sweep (only if `orientation` is not `"natural_twist"`)
+`options.keep_vertical` | `number` | `0` (default), `1`: Keeps the cross section upright (relative to the z-axis)
 
 
 ### Return value
