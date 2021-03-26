@@ -14,7 +14,7 @@ Function | Description
 `SQRT(x)` | Returns `math.sqrt(x)`.
 `ABS(x)` | Returns `math.abs(x)`.
 `PI` | Returns `math.pi`.
-`PYTHAGORAS(x, y, ...)` | Returns the square root of `(x^2 + y^2 + ...)`, i.e. the [Euclidian distance](https://en.wikipedia.org/wiki/Euclidean_distance) for arbitrary dimensions. 
+`PYTHAGORAS(x [,y[, ...]])` | Returns the square root of `(x^2 [+y^2 +...])`, i.e. the [Euclidian distance](https://en.wikipedia.org/wiki/Euclidean_distance) for arbitrary dimensions. 
 
 ### Remarks:
 Upper case, lower case as well as camel case notations are allowed (e.g. `SIN(x)`, `sin(x)`, `Sin(x)`).
