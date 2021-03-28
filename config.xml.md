@@ -45,8 +45,8 @@ Different types of extensions can be defined and their functionality is describe
 - `type="edit"` - [Edit Extension](config.xml-Edit-Extension)
 - `type="update"` - [Update Extension](config.xml-Update-Extension)
 - `type="attribute"` - [Attribute Extension](config.xml-Attribute-Extension)
-- `type="part-selector"` - [Part Selector Extension](config.xml-Part-Selector-Extension)
+- `type="part-selector"` - [Part Selector Extension](config.xml-Part-Selector)
 
 ### See also:
 
-[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Update Extension](config.xml-Update-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Part Selector Extension](config.xml-Part-Selector-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
+[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Update Extension](config.xml-Update-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Part Selector Extension](config.xml-Part-Selector), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
