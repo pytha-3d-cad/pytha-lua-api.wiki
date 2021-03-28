@@ -13,7 +13,7 @@ The following information can be supplied:
 - `id` - (Optional) An identifier string to distinguish several edit extensions. When a user invokes edit in the PYTHA user interface, the edit extension is selected by its id-value to match the `id` supplied in `set_element_history`.
 - `entry-point` - (Mandatory) Name of the lua function that is invoked when the user presses the button.
 
-The function defined as `entry-point` will be invoked with one parameter
+The function defined as `entry-point` will be invoked with two parameters
 
 ```lua
 edit(element, selected_element)
