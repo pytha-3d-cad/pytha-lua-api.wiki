@@ -17,7 +17,7 @@ Type | Description
 ---|---
 `control_handle` | A handle to the newly created control
 
-## Note
+## Remark:
 
 There is no on_click handler for the Cancel-button!
 
