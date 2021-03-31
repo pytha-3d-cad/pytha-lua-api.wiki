@@ -14,4 +14,4 @@ Parameter | Type | Description
 
 ### See also:
 
-[[pytha]], [[element handles|pytha: Element Handles]]
+[[pytha]], [[element handles|pytha Element Handles]], [[pyui.run_modal_subdialog]]
