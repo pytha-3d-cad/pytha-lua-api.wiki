@@ -17,6 +17,9 @@ Api Call | Control | Picture
 [`create_linked_radio_button()`](pyui.create_linked_radio_button) | Defines further options (the first option in the set must be a standard radio button) |
 [`create_drop_list()`](pyui.create_drop_list) | Drop-Down List to select one of several options |
 [`create_combo_box()`](pyui.create_combo_box) | Combo-Box, where the user can either select a pre-defined option or enter a custom text |
+[`create_pen_list()`](pyui.create_pen_list) | Drop-Down List to select a pen |
+[`create_linetype_list()`](pyui.create_linetype_list) | Drop-Down List to select a linetype |
+[`create_layer_list()`](pyui.create_layer_list) | Drop-Down List to select a layer |
 
 ## Event handlers
 
