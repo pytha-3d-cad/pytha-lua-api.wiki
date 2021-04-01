@@ -17,7 +17,7 @@ Type | Description
 
 ### Remarks:
 
-The list values can contain comments separated by a semicolon `;`. These comments are not intended to be assigned as attribute values, please trim before assignment.
+The list values can contain comments separated by a semicolon `;`. These comments are not part of the attribute suggestions, e.g. `Attribute Value 1; this is a comment` should be trimmed to `Attribute Value 1` prior to assignment to an element.
 
 ### See also:
 
