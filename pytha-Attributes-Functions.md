@@ -4,6 +4,7 @@ Here we link to the functions equivalent to the "Attributes" menu in the PYTHA u
 |----|----|
 Set Attributes | [`set_element_attributes`](pytha.set_element_attributes). Works for any [Attribute](pytha-Attributes)
 Get Attributes | [`get_element_attribute`](pytha.get_element_attribute). Works for any [Attribute](pytha-Attributes)
+Get Attribute List Values | [`get_attribute_list_values`](pytha.get_attribute_list_values)
 Set Name | [`set_element_name`](pytha.set_element_name)
 Set Layer | [`set_element_layer`](pytha.set_element_layer)
 Set Pen | [`set_element_pen`](pytha.set_element_pen)
