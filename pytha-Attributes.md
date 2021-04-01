@@ -5,6 +5,8 @@ ID | Description
 `name` | Element name. Equivalent to [set_element_name](pytha.set_element_name)
 `article_no` | Article number
 `description` | Arbitrary description
+`pen` | Drawing pen
+`linetype` | Drawing linetype
 `price` | Unit price
 `user_attri1` | Customizable attribute
 `user_attri2` | Customizable attribute
