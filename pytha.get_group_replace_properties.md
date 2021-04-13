@@ -1,4 +1,4 @@
-Gets the replace properties for groups. 
+Gets the replace properties for a group. 
 
 Similar to the propertiers in the `Attributes -> Edit Group` dialog in the PYTHA user interface.
 
