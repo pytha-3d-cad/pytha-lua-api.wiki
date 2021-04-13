@@ -17,6 +17,8 @@ Set User Variable | [`set_user_variable`](pytha.set_user_variable)
 Create Reference Point | [`create_element_ref_point`](pytha.create_element_ref_point)
 Get Reference Point Coordinates | [`get_element_ref_point_coordinates`](pytha.get_element_ref_point_coordinates)
 Get Bounding Box | [`get_element_bounding_box`](pytha.get_element_bounding_box)
+Get Group Replace Properties | [`get_group_replace_properties`](pytha.get_group_replace_properties)
+Set Group Replace Properties | [`set_group_replace_properties`](pytha.set_group_replace_properties)
 
 
 
