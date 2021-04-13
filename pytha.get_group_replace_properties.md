@@ -14,7 +14,7 @@ Parameter | Type | Description
 A table with the following key-value pairs:
 Key | Possible Values | Description
 ---|---|---
-`origin_u` | `low`, `mid` or `high` | Orientation of the replacement origin in u-direction: `low`: left side, `mid`: center, `high`: right side
+`origin_u` | `low`, `mid` or `high` | Orientation of the replacement origin in u-direction: `low`: left, `mid`: center, `high`: right
 `origin_v` | `low`, `mid` or `high` | Orientation of the replacement origin in v-direction: `low`: front, `mid`: center, `high`: back
 `origin_w` | `low`, `mid` or `high` | Orientation of the replacement origin in u-direction: `low`: bottom, `mid`: center, `high`: top
 `zoom_u` | `boolean` | A boolean that specifies whether the group can be stretched in u-direction: `false` (default) or `true`
