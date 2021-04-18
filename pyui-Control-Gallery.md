@@ -6,6 +6,7 @@ Api Call | Control | Picture
 [`create_standalone_label()`](pyui.create_standalone_label) | Same as label, but with larger spacing to neighbouring controls |
 [`create_group_box()`](pyui.create_group_box) | Group box |
 [`create_foldable_group_box()`](pyui.create_foldable_group_box) | Group box that the user can unfold/collapse |
+[`create_scrollable_group_box()`](pyui.create_scrollable_group_box) | Group box that the user can scroll |
 [`create_text_box()`](pyui.create_text_box) | Text box where the user can enter a line of text (e.g. to enter a value) |
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
 [`create_text_spin()`](pyui.create_text_spin) | Text box with a spin button control |
