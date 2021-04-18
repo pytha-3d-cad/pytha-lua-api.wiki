@@ -1,4 +1,4 @@
-Create a scrollable group box to present related controls under a common caption. A foldable group is initially folded, i.e. the contained controls are invisible. The user can unfold the group by clicking on its caption. This type of control is useful to present advanced options that an inexperienced user might not need to see. Every foldable group box must be closed with a call to `end_group_box`. All controls created between `create_foldable_group_box` and `end_group_box` are placed inside the group.
+Create a scrollable group box to present related controls under a common caption. This type of control is useful to present a list of controls that would be too long to display on the screen. Every scrollable group box must be closed with a call to `end_group_box`. All controls created between `create_scrollable_group_box` and `end_group_box` are placed inside the group.
  
 ```lua
 pyui.create_scrollable_group_box(dialog, col_spec [,text])
