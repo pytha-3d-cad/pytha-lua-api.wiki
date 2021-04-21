@@ -17,7 +17,7 @@ ID | Description
 `position_no` | Position number for technical drawings
 `construction_type` | Construction type
 `action_string` | String defining actions of an element. Please refer to the PYTHA Manual for a full description
-`material` | Rendering material of an element. Equivalent to [set_element_material](pytha.set_element_material) 
+`material-path` | Rendering material of an element. Equivalent to [set_element_material](pytha.set_element_material) 
 `core_material` | Core material of an element, e.g. of a coated board
 `smoothness_angle` | Critical angle below which segments will be smoothed in the graphics. 
 `layer` | Layer of an element. Equivalent to [set_element_layer](pytha.set_element_layer) 
