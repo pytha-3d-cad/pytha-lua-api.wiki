@@ -1,7 +1,7 @@
 Sets the text of a control (for those controls that display text). 
 
 ```lua
-pyui.set_control_text(control ,text)
+pyui.set_control_text(control, text)
 control:set_control_text(text)
 ```
 ### Parameters
