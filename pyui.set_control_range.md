@@ -2,7 +2,7 @@ Sets the range of the [spin button](https://en.wikipedia.org/wiki/Spinner_(compu
 
 ```lua
 pyui.set_control_range(control, bound_min, bound_max)
-control:set_control_range(control, bound_min, bound_max)
+control:set_control_range(bound_min, bound_max)
 ```
 ### Parameters
 
