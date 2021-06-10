@@ -2,7 +2,7 @@ Sets the stretch factor for columns which determines how much columns expand whe
 
 ```lua
 pyui.set_column_stretch(dialog, columns, stretch)
-dialog:set_column_stretch(columns)
+dialog:set_column_stretch(columns, stretch)
 ```
 ### Parameters
 
