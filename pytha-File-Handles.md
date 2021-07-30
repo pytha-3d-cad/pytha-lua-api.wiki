@@ -8,4 +8,4 @@ The file name can be accessed by invoking the file handle metamethod `get_name`.
 
 ## See also:
 
-[Groups](pytha-Groups), [import_pyo](pytha.import_pyo), [select_material](pyux.select_material), [get_library_handle](pyux.get_library_handle)
+[Groups](pytha-Groups), [import_pyo](pytha.import_pyo), [list_pyos](pyux.list_pyos), [select_material](pyux.select_material), [get_library_handle](pyux.get_library_handle)
