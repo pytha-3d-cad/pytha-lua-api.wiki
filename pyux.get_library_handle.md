@@ -7,8 +7,8 @@ pyux.get_library_handle(lib_type [,folder [,subfolder ...]]])
 Parameter | Type | Description
 ---|---|---
 `lib_type ` | `string` | Must be 'library'. Reserved for future use.
-`folder` | `string` | Optional: Name of the folder in the PYTHA library.
-`subfolder` | `string` | Optional: Name of the subfolder in `folder`
+`folder` | `string` | Optional: Name of a folder in the PYTHA library.
+`subfolder` | `string` | Optional: Name of a subfolder in `folder`
 
 ### Return value
 Type | Description
