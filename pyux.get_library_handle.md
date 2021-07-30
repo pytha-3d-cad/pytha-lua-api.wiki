@@ -1,4 +1,4 @@
-Returns the file handle to a .pyo in the PYTHA library folder
+Returns the file handle to a `.pyo` in the PYTHA library folder
 
 ```lua
 pyux.get_library_handle(lib_type [,folder [,subfolder ...]]]) 
