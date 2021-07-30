@@ -17,4 +17,4 @@ By passing `folder` to the function, the file explorer will list all `.pyo` file
 
 ### See also:
 
-[pyux](pyux), [import_pyo](pytha.import_pyo), [select_pyo](pyux.select_pyo)
+[pyux](pyux), [import_pyo](pytha.import_pyo), [select_pyo](pyux.select_pyo), [get_library_handle](pyux.get_library_handle)
