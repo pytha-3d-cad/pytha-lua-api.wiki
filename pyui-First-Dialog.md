@@ -81,4 +81,4 @@ end
 We recommend that you take a look at some of the samples where you can find more elaborate dialogs.
 
 ## See also
-[My first PYTHA Plugin](1. My first PYTHA Plugin), [Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-dialog-layout)
+[My first PYTHA Plugin](1.-My-first-PYTHA-Plugin), [Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-dialog-layout)
