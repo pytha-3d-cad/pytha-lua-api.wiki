@@ -1,1 +1,1 @@
-Deprecated name for the function [pyui.clear_control_items].
+Deprecated name for the function [clear_control_items](pyui.clear_control_items).
