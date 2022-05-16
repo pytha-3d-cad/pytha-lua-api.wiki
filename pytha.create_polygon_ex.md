@@ -30,6 +30,7 @@ Type | Description
 ### Note:
 
 For the polygon-segments, entry `loop_segments[n]` in the segment table describes the polyline-segment between point `loop_points[n]` and `loop_points[n+1]`.
+The first loop must have a well defined orientation; it is therefore not valid to define e.g. a semicircle via two points of which one has an arc. 
 
 ### See also:
 
