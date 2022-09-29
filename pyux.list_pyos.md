@@ -1,4 +1,4 @@
-Opens the file selector and returns a handle to a `.pyo` file.
+Opens the file selector and returns a list of handles to all `.pyo` files in the given folder.
 
 ```lua
 pyux.list_pyos([folder [,rebrowse]]) 
