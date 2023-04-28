@@ -19,4 +19,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [Attribute ID](pytha-Attributes), [Element handles](pytha-Element-Handles), [pytha.set_element_attributes](pytha.pytha.set_element_attributes)
+[pytha](pytha), [Attribute ID](pytha-Attributes), [Element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes)
