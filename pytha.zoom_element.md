@@ -20,8 +20,8 @@ Parameter | Type | Description
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be zoomed as well. 
 
-By specifying `options.orientation` the resting point of the scaling operation can be defined. For each axis this can be set individually either relative to the `uvw`-bounding box of the object: `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. Or it can be given numerically in absolute coordinates.
-For example, `orientation={0,0,"low"}` will zoom an element around `0,0,w_min`. 
+By specifying `options.pivot` the resting point of the scaling operation can be defined. For each axis this can be set individually either relative to the `uvw`-bounding box of the object: `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. Or it can be given numerically in absolute coordinates.
+For example, `pivot={0,0,"low"}` will zoom an element around `0,0,w_min`. 
 
 ### See also:
 
