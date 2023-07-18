@@ -127,6 +127,8 @@ Number | ID | Description | Read/Write
 `2116`| | Edge banding, L2, price | r
 `3116`| | Edge banding, S1, price | r
 `4116`| | Edge banding, S2, price | r
+`125`| | Hyperlink URL | r/w 
+`124`| | Hyperlink label | r/w
 ||`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID. | r/w
 
 To access a plugin [attribute](config.xml-Attribute-Extension) defined in the same plugin the plugin guid can be omitted.
