@@ -46,6 +46,7 @@ Different types of extensions can be defined and their functionality is describe
 - `type="update"` - [Update Extension](config.xml-Update-Extension)
 - `type="attribute"` - [Attribute Extension](config.xml-Attribute-Extension)
 - `type="part-selector"` - [Part Selector Extension](config.xml-Part-Selector)
+- `type="cam-native-macro"` - [Native Macro (CAM)](config.xml-Native-Macro)
 
 ### See also:
 
