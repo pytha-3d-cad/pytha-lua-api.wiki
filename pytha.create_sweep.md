@@ -17,7 +17,7 @@ Parameter | Type | Description
 `cross_section.segments` | `number` | For circles: Optional: Number of segments 
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.keep_vertical` | `number` | `0` (default), `1`: Keeps the cross section upright (relative to the z-axis)
-`options.single_parts` | `number` | `0` (default), `1`: Creates separate parts for each edge of the base part
+`options.single_parts` | `number` | `0` (default), `1`: Creates separate parts for each edge of `base_part`
 
 
 ### Return value
