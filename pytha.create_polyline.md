@@ -1,4 +1,4 @@
-Creates a polygon line in PYTHA as new part.
+Creates a polyline or chain of edges in PYTHA as new part.
 
 Similar to the `Edges -> Polyline` function in the PYTHA user interface.
 
