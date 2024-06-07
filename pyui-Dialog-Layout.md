@@ -58,7 +58,8 @@ In case a control is not placed into its expected position (like the text box in
 
 Dialog layout is automatic, so there is only limited options to adjust the width and height of controls. Sometimes, however, it is desirable that related controls or layout-columns have equal widths (e.g. for the Ok and Cancel buttons). In this case, you can use [`equalize_column_widths`](pyui.equalize_column_widths). In some cases, columns are stretched too much. In this case, you can intervene with [`set_column_stretch`](pyui.set_column_stretch).
 
-
+## Updating dialog layout after initialization
+In case a control is added after initialization function invoked by [`run_modal_dialog`](pyui.run_modal_dialog), it will not appear in the dialog automatically. In this case invoke `update_dialog_layout` when the new control items are fully configured.
 
 ## See also:
 [pyui](pyui), [Control Gallery](pyui-Control-Gallery)
