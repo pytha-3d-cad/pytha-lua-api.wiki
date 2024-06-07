@@ -17,4 +17,4 @@ None
 The initial dialog Layout is calculated automatically, so there is no need to invoke this function in the `init_fun` of `run_modal_dialog`. 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-Dialog-Layout), [equalize_column_widths](pyui.equalize_column_widths), [create_label](pyui.create_label), [create_text_box](pyui.create_text_box)
+[Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-Dialog-Layout)
