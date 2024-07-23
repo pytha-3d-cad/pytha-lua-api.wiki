@@ -16,4 +16,4 @@ pytha.set_user_variable("L", "\"the variable L will contain a string\"")
 
 ### See also:
 
-[pytha](pytha), [get_user_variable](pytha.get_user_variable), [set_element_attributes](pytha.set_element_attributes)
+[pytha](pytha), [get_user_variable](pytha.get_user_variable), [list_user_variables](pytha.list_user_variables), [set_element_attributes](pytha.set_element_attributes)
