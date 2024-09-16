@@ -47,6 +47,7 @@ Different types of extensions can be defined and their functionality is describe
 - `type="attribute"` - [Attribute Extension](config.xml-Attribute-Extension)
 - `type="part-selector"` - [Part Selector Extension](config.xml-Part-Selector)
 - `type="cam-native-macro"` - [Native Macro (CAM)](config.xml-Native-Macro)
+- `type="file-import"` - [File Import Extension](config.xml-File-Import-Extension)
 
 ### See also:
 
