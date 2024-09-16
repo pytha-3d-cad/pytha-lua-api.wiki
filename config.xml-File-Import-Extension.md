@@ -30,8 +30,9 @@ Parameter | Type | Description
 
 ### Version Support:
 
----|---
+
 Feature | Minimum PYTHA Version
+---|---
 File Import Extension | V26
 
 ### See also:
