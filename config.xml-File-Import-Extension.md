@@ -26,7 +26,7 @@ import(file)
 
 Parameter | Type | Description
 ---|---|---
-`file` | (`file_handle`)[pytha-File-Handles] | Handle of the file that the user has selected for import
+`file` | (file_handle)[pytha-File-Handles] | Handle of the file that the user has selected for import
 
 ### See also:
 
