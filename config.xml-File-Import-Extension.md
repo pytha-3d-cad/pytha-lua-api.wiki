@@ -30,7 +30,7 @@ Parameter | Type | Description
 
 ### Version Support:
 
-Minimum PYTHA Version: _V26_
+Minimum PYTHA Version: **V26**
 
 
 ### See also:
