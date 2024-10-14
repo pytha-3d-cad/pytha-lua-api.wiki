@@ -31,4 +31,4 @@ function on_click_handler(info)
 In order to retreive `on_left_dragmove` and `on_left_dragend` events, the `on_left_dragstart` handler has to be set.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_right_click_handler](pyux.set_on_right_click_handler)
+[Control Gallery](pyui-control-gallery), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_right_click_handler](pyux.set_on_right_click_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)
