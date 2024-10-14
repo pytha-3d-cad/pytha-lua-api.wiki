@@ -27,4 +27,4 @@ function on_click_handler(info)
 `info.alt_key` | `boolean` | Status of the virtual ALT key.  
 
 ## See also
-[pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler) 
+[pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)
