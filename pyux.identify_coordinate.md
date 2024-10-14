@@ -12,6 +12,7 @@ pyui.identify_coordinate(coos_vp, [selection_elements,] [excluded_elements])
 `excluded_elements` | `{element_handle_1, ...}` | Optional: A table of element handles that are excluded from the selection. May be `nil`. 
 
 ### Return value
+
 |---|---|---|
 `res` | `{...}` | A table containing the following information about the snapped 3D coordinate:
 `res.coos` | `{x,y,z}` | Snapped coordinate. 
