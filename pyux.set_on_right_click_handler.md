@@ -11,4 +11,4 @@ pyui.set_on_right_click_handler(function)
 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_on_left_click_handler](pyux.set_on_left_click_handler)
+[pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler)
