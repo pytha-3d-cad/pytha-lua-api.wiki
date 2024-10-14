@@ -11,7 +11,8 @@ pyui.identify_artificial_coordinate(coos_vp, coordinate_list)
 `coordinate_list` | `{{x,y,z}, ...}` | A list of 3D coordinates.
 
 ### Return value
----|---
+Type | Description
+---|--- 
 `integer` | Index of the identified artificial coordinate from `coordinate_list`. `0` if no coordinate was identified.
 
 
