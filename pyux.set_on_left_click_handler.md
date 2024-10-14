@@ -10,5 +10,22 @@ pyui.set_on_left_click_handler(function)
 `function` | `function` | A lua function that is invoked for every mouse click. `nil` will remove the handler.
 
 
+### Callback 
+
+The parameters to the handler function are as follows:
+
+```lua
+function on_click_handler(info)
+```
+
+|| Type | Description |
+|---|---|---|
+`info` | `{...}` | A table containing the following key-value pairs:
+`info.coos_vp` | `{u, v}` | Normalized viewport coordinates of the mouse cursor.
+`info.ctrl_key` | `boolean` | Status of the virtual CTRL key. 
+`info.shift_key` | `boolean` | Status of the virtual SHIFT key.
+`info.alt_key` | `boolean` | Status of the virtual ALT key.  
+
+
 ## See also
 [Control Gallery](pyui-control-gallery), [set_on_right_click_handler](pyux.set_on_right_click_handler)
