@@ -22,4 +22,4 @@ The function will calculate the total bounding box for `element`, including the 
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles),  [create_element_ref_point](pytha.create_element_ref_point)
+[pytha](pytha), [element handles](pytha-Element-Handles), [get_element_volume](pytha.get_element_volume), [create_element_ref_point](pytha.create_element_ref_point)
