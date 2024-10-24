@@ -21,7 +21,7 @@ function on_click_handler(info)
 || Type | Description |
 |---|---|---|
 `info` | `{...}` | A table containing the following key-value pairs:
-`info.coos_vp` | `{u, v}` | Normalized viewport coordinates of the mouse cursor.
+`info.coos_vp` | `{u, v}` | Normalized viewport coordinates of the mouse cursor. Can be `nil`.
 `info.ctrl_key` | `boolean` | Status of the virtual CTRL key. 
 `info.shift_key` | `boolean` | Status of the virtual SHIFT key.
 `info.alt_key` | `boolean` | Status of the virtual ALT key.  
