@@ -24,4 +24,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_rectangle](pytha.create_rectangle), [create_cylinder](pytha.create_cylinder), [create_sphere](pytha.create_sphere)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_rectangle](pytha.create_rectangle), [create_cylinder](pytha.create_cylinder), [create_sphere](pytha.create_sphere)
