@@ -3,10 +3,10 @@ A Function extension supplies a button in the PYTHA user interface. The user can
 Declaration of a function extension in the [`config.xml`](config.xml):
 
 ```xml
-<extension type="function">
+<extension type="file-import">
     <entry-point>main</entry-point>
     <caption>Text of the Button</caption>
-    <description>A short description of the function goes here.</description>
+    <file-filter>*.txt</file-filter>
     <help-file>help.html</help-file>
 </extension>
 ```
