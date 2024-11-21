@@ -28,6 +28,8 @@ function on_click_handler(info)
 
 
 ### Note:
+This handler is specific to the current modal environment / dialog and can only be set within a dialog.
+
 In order to retreive `on_left_dragmove` and `on_left_dragend` events, the `on_left_dragstart` handler has to be set.
 
 ## See also
