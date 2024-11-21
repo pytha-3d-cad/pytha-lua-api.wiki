@@ -14,6 +14,10 @@ pyui.set_on_right_click_handler(func)
 
 The parameters to the handler function are as follows:
 
+### Note:
+This handler is specific to the current modal environment / dialog and can only be set within a dialog.
+
+
 ```lua
 function on_click_handler(info)
 ```
