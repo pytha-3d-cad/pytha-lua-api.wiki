@@ -16,7 +16,8 @@ control:set_on_click_handler(func)
 |---|---|
 `control_handle` | The `control` handle is returned again
 
-## Note
+### Note:
+This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 The parameters to the `on_click` handler differ slightly depending on the control on which it is used
 
