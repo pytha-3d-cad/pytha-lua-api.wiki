@@ -14,9 +14,6 @@ pyui.set_on_right_click_handler(func)
 
 The parameters to the handler function are as follows:
 
-### Note:
-This handler is specific to the current modal environment / dialog and can only be set within a dialog.
-
 
 ```lua
 function on_click_handler(info)
@@ -29,6 +26,11 @@ function on_click_handler(info)
 `info.ctrl_key` | `boolean` | Status of the virtual CTRL key. 
 `info.shift_key` | `boolean` | Status of the virtual SHIFT key.
 `info.alt_key` | `boolean` | Status of the virtual ALT key.  
+
+
+### Note:
+This handler is specific to the current modal environment / dialog and can only be set within a dialog.
+
 
 ## See also
 [pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)
