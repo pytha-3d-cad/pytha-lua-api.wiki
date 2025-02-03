@@ -21,7 +21,7 @@ The `pyux.*` api functions allow the interaction of the user with objects in the
 - [`pyux.identify_plane`](pyux.identify_plane)
 - [`pyux.identify_coordinate_in_area`](pyux.identify_coordinate_in_area)
 - [`pyux.identify_distance_along_direction`](pyux.identify_distance_along_direction)
-- [`pyux.identify_point_on_plane`](pyux.identify_point_on_plane)
+- [`pyux.identify_coordinate_on_plane`](pyux.identify_coordinate_on_plane)
 
 ## See also:
 [pytha](pytha), [pyui](pyui)
