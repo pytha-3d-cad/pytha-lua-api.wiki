@@ -55,7 +55,7 @@ Number | ID | Description | Read/Write
 `2064`|`layer_name` | Layer name | r
 `65`| | Fcoat, extra length | r/w
 `66`| | Dimension, extra L | r/w
-`67`| | Core hatching | r
+`67`|`core_hatching` | Core hatching | r
 `69`|`action_string` | String defining actions. Please refer to the manual for details. | r/w
 `71`| | Face area box + extra | r
 `72`| | Dimension, edge length | r
