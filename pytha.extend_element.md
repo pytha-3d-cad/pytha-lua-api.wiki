@@ -22,7 +22,7 @@ Parameter | Type | Description
 ### Additional information
 If `element` contains element handles to groups, all members of these group will be extended as well.
 
-By specifying `options.orientation` the resting point of the stretching operation can be defined relative to the bounding box of the object. Hereby, `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. 
+By specifying `options.pivot` the resting point of the stretching operation can be defined relative to the bounding box of the object. Hereby, `"low"` refers to the minimum coordinate value, `"high"` to the maximum and `"mid"` to the center. 
 For example, `orientation={"mid","mid","low"}` will extend an element preserving the position of the center of its base.
 
 `options.u_divisions`, `options.v_divisions` and `options.w_divisions` specify the corresponding absolute coordinates at which the elements are extended. If multiple coordinates are given, the displacement will be equally distributed.
