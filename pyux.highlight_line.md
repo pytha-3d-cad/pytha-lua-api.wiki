@@ -13,7 +13,13 @@ Parameter | Type | Description
 `options.arrow` | `boolean` | A boolean that specifies whether the line is drawn with an arrow at its end coordinate: `false` (default) or `true`. `options.text` | `string` | A string to be displayed above the line, intended to indicate the distance between two points. May be 'nil'.
 
 
-To remove the highlight line use [pyux.clear_highlights](pyux.clear_highlights)
+To remove the highlight line use [pyux.clear_highlights](pyux.clear_highlights).
+
+
+## Version requirements
+
+This function is available in V26 and above.
+
 
 ## See also:
 
