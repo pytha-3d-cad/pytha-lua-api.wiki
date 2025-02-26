@@ -6,7 +6,7 @@ pyux.highlight_coordinate(coordinate [,options])
 
 Parameter | Type | Description
 ---|---|---
-`coordinate` | `{x,y,z}` | Element handle to the element of question
+`coordinate` | `{x,y,z}` | 3D coordinate to be highlighted
 `options` | `{...}` | Optional: reserved for future use
 
 To remove the highlight use [pyux.clear_highlights](pyux.clear_highlights)
