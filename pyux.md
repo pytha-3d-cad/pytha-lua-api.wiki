@@ -1,5 +1,6 @@
 The `pyux.*` api functions allow the interaction of the user with objects in the scene.
 
+- [`pyux.highlight_line`](pyux.highlight_line)
 - [`pyux.highlight_coordinate`](pyux.highlight_coordinate)
 - [`pyux.highlight_element`](pyux.highlight_element)
 - [`pyux.clear_highlights`](pyux.clear_highlights)
