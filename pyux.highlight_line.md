@@ -1,4 +1,4 @@
-Highlights a line given by two 3D coordinates in the scene. 
+Highlights a line given by two 3D coordinates in the scene in the color of the decoration pens. 
 
 ```lua
 pyux.highlight_line(coordinate1, coordinate2 [,options]) 
@@ -9,7 +9,7 @@ Parameter | Type | Description
 `coordinate1` | `{x,y,z}` | 3D start coordinate of the line
 `coordinate2 ` | `{x,y,z}` | 3D end coordinate of the line
 `options` | `{...}` | Optional: a table that may contain the following options:
-`options.pen` | `integer` | The index of the giving the orientation of the pivot point. The values can be `"mid"` (default), `"low"` or `"high"`. 
+`options.pen` | `integer` | The index of the decoration pen. The values can be `1` (default), `2` or `3`. 
 `options.arrow` | `boolean` | A boolean that specifies whether the line is drawn with an arrow at its end coordinate: `false` (default) or `true`. `options.text` | `string` | A string to be displayed above the line, intended to indicate the distance between two points. May be 'nil'.
 
 
