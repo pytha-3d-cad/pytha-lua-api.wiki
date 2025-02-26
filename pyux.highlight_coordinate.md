@@ -13,5 +13,5 @@ To remove the highlight use [pyux.clear_highlights](pyux.clear_highlights)
 
 ## See also:
 
-[pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.highlight_element](pyux.highlight_element), [pyux.select_coordinate](pyux.select_coordinate)
+[pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.highlight_line](pyux.highlight_line), [pyux.highlight_element](pyux.highlight_element), [pyux.select_coordinate](pyux.select_coordinate)
 
