@@ -10,7 +10,8 @@ Parameter | Type | Description
 `coordinate2 ` | `{x,y,z}` | 3D end coordinate of the line
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.pen` | `integer` | The index of the giving the orientation of the pivot point. The values can be `"mid"` (default), `"low"` or `"high"`. 
-`options.arrow` | `boolean` | A boolean that specifies whether the line is drawn with an arrow at its end coordinate: `false` (default) or `true` `options.text` | `string` | A string to be displayed above the line, intended to indicate the distance between two points. May be 'nil'.
+`options.arrow` | `boolean` | A boolean that specifies whether the line is drawn with an arrow at its end coordinate: `false` (default) or `true`. `options.text` | `string` | A string to be displayed above the line, intended to indicate the distance between two points. May be 'nil'.
+
 
 To remove the highlight line use [pyux.clear_highlights](pyux.clear_highlights)
 
