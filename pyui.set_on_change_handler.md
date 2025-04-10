@@ -39,5 +39,11 @@ text_box:set_on_change_handler(function(text)
 end)
 ```
 
+
+## Version requirements
+
+This function is available in V26 and above.
+
+
 ## See also
 [Control Gallery](pyui-control-gallery), [set_on_click_handler](pyui.set_on_click_handler), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [create_drop_list](pyui.create_drop_list)
