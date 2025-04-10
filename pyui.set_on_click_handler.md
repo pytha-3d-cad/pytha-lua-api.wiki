@@ -38,5 +38,11 @@ text_box:set_on_change_handler(function(text)
 end)
 ```
 
+
+## Version requirements
+
+This function is available in V26 and above.
+
+
 ## See also
 [Control Gallery](pyui-control-gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_button](pyui.create_button), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)
