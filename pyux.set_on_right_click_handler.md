@@ -32,5 +32,9 @@ function on_click_handler(info)
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 
+## Version requirements
+
+This function is available in V26 and above.
+
 ## See also
 [pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)
