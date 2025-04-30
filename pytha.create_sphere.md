@@ -14,8 +14,8 @@ Parameter | Type | Description
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of the sphere
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the orientation of the sphere
 `options.w_axis` | `{x,y,z}` | Local coordinate w-axis for the orientation of the sphere
-`options.segments` | `{x,y,z}` | Longitude segments of the sphere
-`options.latitude_segments` | `{x,y,z}` | Latitude segments of the sphere
+`options.segments` | `number` | Longitude segments of the sphere
+`options.latitude_segments` | `{number` | Latitude segments of the sphere
 
 
 ### Return value
