@@ -21,6 +21,7 @@ For example, a text file with the following content
 ```txt
 Author,Poem,Year
 Lord Byron,She walks in beauty, 1814 
+
 Friedrich Schiller,"Freude, schöner Götterfunken"
 ```
 would result in the following lua tables
@@ -28,6 +29,7 @@ would result in the following lua tables
 ```lua 
 { { "Author", "Poem", "Year" },
   { "Lord Byron", "She walks in beauty", " 1814" },
+  { "" },
   { "Friedrich Schiller", "Freude, schöner Götterfunken" } }
 ```
 
