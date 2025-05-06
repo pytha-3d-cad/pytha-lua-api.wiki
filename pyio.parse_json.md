@@ -20,7 +20,7 @@ json `true`, `false`, `null` | Lua `true`, `false`, `nil`
 
 ### Example:
 
-For example, a text file with the following content
+For example, a json file with the following content
 
 ```txt
 { 
