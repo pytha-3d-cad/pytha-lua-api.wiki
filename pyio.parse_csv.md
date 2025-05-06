@@ -39,7 +39,7 @@ For line endings, Windows and Unix line endings (CR+LF and LF) are equally suppo
 
 The default field separator is the comma `,`. Quoted fields are supported. Separators (commas) and newlines are allowed in quoted fields. To include a literal quotation mark `"` in a quoted field, use two `""`. For details, see RFC4180. 
 
-Note that is some locales (e.g. Germany) some popular programs (e.g. Excel) will use semicolons instead of commas in the csv. It also uses a comma as a decimal separator in numbers, there (`3,14`). The function `parse_csv()` does not normalize these numbers. Use `string.gsub(field, ",", ".")` to normalize these fields.
+Note that is some locales (e.g. Germany) some popular programs (e.g. Excel) will use semicolons instead of commas in the csv. It also uses a comma as a decimal separator in numbers, there (`3,14`). The function `parse_csv()` does *not* normalize these numbers automatically. Use `string.gsub(field, ",", ".")` to normalize these fields.
 
 ## See also:
 
