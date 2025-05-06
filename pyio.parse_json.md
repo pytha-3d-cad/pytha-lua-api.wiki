@@ -39,13 +39,7 @@ would result in the following lua tables
 
 ### Remarks:
 
-The encoding of the text-file is automatically detected. UTF8, UTF8 with BOM, UTF16LE with BOM and ASCII are supported. If the encoding can be chosen freely, the either UTF8 with BOM or UTF16 with BOM are recommended. For UTF8 without BOM / ASCII, there's a small risk that the encoding might not be detected correctly.
-
-For line endings, Windows and Unix line endings (CR+LF and LF) are equally supported.
-
-The default field separator is the comma `,`. Quoted fields are supported. Separators (commas) and newlines are allowed in quoted fields. To include a literal quotation mark `"` in a quoted field, use two `""`. For details, see RFC4180. 
-
-Note that is some locales (e.g. Germany) some popular programs (e.g. Excel) will use semicolons instead of commas in the csv. It also uses a comma as a decimal separator in numbers, there (`3,14`). The function `parse_csv()` does *not* normalize these numbers automatically. Use `string.gsub(field, ",", ".")` to normalize these fields.
+Interestingly, json can be mapped quite easily to the data types available in Lua. Please note, however, that the json array indices `t = ["a", "b"]` would be 0-based in javascript (i.e. `t[0] = "a"; t[1] = "b";`) Whereas the equivalent table in Lua `t_lua = {"a", "b"}` has 1-based indices (i.e. `t_lua[1] = "a"; t_lua[2] = "b";`).
 
 ## See also:
 
