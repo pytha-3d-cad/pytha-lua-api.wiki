@@ -20,14 +20,14 @@ For example, a text file with the following content
 
 ```txt
 # Sample file
-Hello
-World
+Hello World
+Pi = 3.14
 ```
 
-would result in the following table
+would result in the following lua table
 
 ```lua 
-{ "# Sample file", "Hello", "World" }
+{ "# Sample file", "Hello World", "Pi = 3.14" }
 ```
 
 
