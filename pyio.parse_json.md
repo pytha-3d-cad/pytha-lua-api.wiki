@@ -32,7 +32,7 @@ would result in the following lua tables
 
 ```lua 
 { 
-  Type = Test, 
+  Type = "Test", 
   ["My Numbers"] = {1, 2, 3.5} 
 }
 ```
