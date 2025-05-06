@@ -1,10 +1,22 @@
-The `pyio.*` api functions are useful for storing and loading files and for persisting values between executions of the plugin.
+The `pyio.*` api functions are useful for persisting settings / values between executions of the plugin as well as for accessing files on the local file system.
 
+## Settings:
 - [`pyio.load_values`](pyio.load_values)
 - [`pyio.save_values`](pyio.save_values)
 
-### Remarks
+### Note
 To persistently store and load any length values it is recommended to convert these values to a standard unit when saving and to the active length unit when loading by multiplying/dividing with the unit conversion factor returned by [get_length_unit](pytha.get_length_unit). 
+
+## File Access:
+- [`pyio.parse_lines`](pyio.parse_lines)
+- [`pyio.parse_csv`](pyio.parse_csv)
+- [`pyio.parse_json`](pyio.parse_json)
+- [`pyio.parse_xml_to_tree`](pyio.parse_xml_to_tree)
+
+### Note
+Access to the file system is by design limited in the context of PYTHA plugins by design. File system paths are only made available through opaque handles ("directory handle") and even for those, only limited file management functionality is provided.
+
+
 
 
 
