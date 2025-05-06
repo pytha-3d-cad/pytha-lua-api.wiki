@@ -14,12 +14,6 @@ Type | Description
 ---|---
 `{ (string)* }` | A table of strings
 
-### Remarks:
-
-The encoding of the text-file is automatically detected. UTF8, UTF8 with BOM, UTF16LE with BOM and ASCII are supported. If the encoding can be chosen freely, the either UTF8 with BOM or UTF16 with BOM are recommended. For UTF8 without BOM / ASCII, there's a small risk that the encoding might not be detected correctly.
-
-For line endings, Windows and Unix line endings (CR+LF and LF) are equally supported.
-
 ### Example:
 
 For example, a text file with the following content
@@ -36,6 +30,14 @@ would result in the following lua table
 ```lua 
 { "# Sample file", "Hello World", "", "Pi = 3.14" }
 ```
+
+### Remarks:
+
+The encoding of the text-file is automatically detected. UTF8, UTF8 with BOM, UTF16LE with BOM and ASCII are supported. If the encoding can be chosen freely, the either UTF8 with BOM or UTF16 with BOM are recommended. For UTF8 without BOM / ASCII, there's a small risk that the encoding might not be detected correctly.
+
+For line endings, Windows and Unix line endings (CR+LF and LF) are equally supported.
+
+
 
 
 ## See also:
