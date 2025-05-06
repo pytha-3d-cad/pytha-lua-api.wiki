@@ -37,7 +37,7 @@ The encoding of the text-file is automatically detected. UTF8, UTF8 with BOM, UT
 
 For line endings, Windows and Unix line endings (CR+LF and LF) are equally supported.
 
-The default field separator is the comma. Quoted fields are supported. Separators (commas) and newlines are allowed in quoted field. To include a literal quotation mark $"$, use two $""$. For details, see RFC4180. 
+The default field separator is the comma. Quoted fields are supported. Separators (commas) and newlines are allowed in quoted field. To include a literal quotation mark $"$ in a quoted field, use two $""$. For details, see RFC4180. 
 
 ## See also:
 
