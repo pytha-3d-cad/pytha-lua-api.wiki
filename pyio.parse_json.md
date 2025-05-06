@@ -12,8 +12,8 @@ Parameter | Type | Description
 ### Return value
 json-Type | Lua equivalent
 ---|---
-json object `{...}` | Lua table with string-keys (see example)
-json array `[...]` | Lua table with integer indices starting at 1(!)
+json object `{...}` | Lua table with strings as keys (see example)
+json array `[...]` | Lua table with integer keys starting at 1(!)
 json string `"..."` | Lua string
 json number | Lua number
 json `true`, `false`, `null` | Lua `true`, `false`, `nil`
