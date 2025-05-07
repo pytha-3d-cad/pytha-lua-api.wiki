@@ -10,36 +10,28 @@ Parameter | Type | Description
 
 
 ### Return value
-json-Type | Lua equivalent
+Type | Description
 ---|---
-json object `{...}` | Lua table with strings as keys (see example)
-json array `[...]` | Lua table with integer keys starting at 1(!)
-json string `"..."` | Lua string
-json number | Lua number
-json `true`, `false`, `null` | Lua `true`, `false`, `nil`
+`{ ... }` | A lua table of type `xml_document`, see description below
 
-### Example:
+### `xml_document`:
 
-For example, a json file with the following content
+The type xml_document has the following properties
 
-```txt
-{ 
-  "Type" : "TEST", 
-  "My Numbers" : [1, 2, 3.5] 
-}
-```
-would result in the following lua tables
+Property | Type | Description
+---|---|---
+`root` | `xml_element` | A lua table of type `xml_element`, see description below
 
-```lua 
-{ 
-  Type = "Test", 
-  ["My Numbers"] = {1, 2, 3.5} 
-}
-```
+### `xml_element`:
 
-### Remarks:
+Property | Type | Description
+---|---|---
+`local_name` | `string` | The (local) name of the element tag. E.g. in `<svg:group>`, the local name is `group`
+`prefix` | `string` | The prefix of the element tag. E.g. in `<svg:group>`, the prefix is `svg`. It is an empty string if no prefix is used.
+`namespace_uri` | `string` | The namespace name in the form of a URI in which this element lives. For svg, the proper namespace_uri would be `http://www.w3.org/2000/svg`.
+`attributes` | `table` | The attributes table contains the xml attribute values. The table-keys are the associated attribute names. If attributes names have a prefix (live in a namespace), see below.
 
-Interestingly, json can be mapped quite easily to the data types available in Lua. Please note, however, that the json array indices `t = ["a", "b"]` would be 0-based when accessed in javascript (i.e. `t[0] = "a"; t[1] = "b";`). Whereas the resulting table in Lua `t_lua = {"a", "b"}` has 1-based indices (i.e. `t_lua[1] = "a"; t_lua[2] = "b";`).
+Note: Most of the time, xml-attributes don't have prefixes and therefore do not reside in a namespace. In case an attribute has a prefix in the original document, the associated key of the attributes table will be `{namespace_uri}local_name`
 
 ## See also:
 
