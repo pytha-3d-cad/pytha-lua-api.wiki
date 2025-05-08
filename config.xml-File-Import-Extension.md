@@ -20,7 +20,7 @@ The following information can be supplied:
 When the user invokes the import and has selected a file, the entry-point is invoked with the corresponding file handle as its argument
 
 ```lua
-import(file)
+function import(file)
 ```
 
 Parameter | Type | Description
