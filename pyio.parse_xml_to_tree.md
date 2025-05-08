@@ -16,13 +16,15 @@ Type | Description
 
 ### `xml_document`:
 
-The type xml_document has the following properties
+An xml document is represented as an xml_document type which is a lua table at its heart. It has the following properties:
 
 Property | Type | Description
 ---|---|---
 `root` | `xml_element` | A lua table of type `xml_element`, see description below
 
 ### `xml_element`:
+
+An xml element node is represented as an xml_element type which is a lua table internally. It has the following properties:
 
 Property | Type | Description
 ---|---|---
