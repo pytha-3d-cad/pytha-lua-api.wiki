@@ -2,6 +2,7 @@ Finds the first xml node inside an xml tree that matches the given location path
 
 ```lua
 pyio.xml_find(start_element, path) 
+start_element:xml_find(path) 
 ```
 
 Parameter | Type | Description
