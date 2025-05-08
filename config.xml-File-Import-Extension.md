@@ -17,8 +17,7 @@ The following information can be supplied:
 - `file-filter` - The file type (or file types) that the extension will handle. The extension must be written with a leading asterisk, e.g. as `*.txt` for a file with the extension "txt".
 - `help-file` - The name of a help file (should be .html or .pdf or .txt). This file is opened when the user right-clicks on the button and invokes help. This name of the file is translatable in the .xlif file if separate help files are supplied for different languages.
 
-The entry-point is invoked with a file handle as an argument
-
+When the user invokes the import and has selected a file, the entry-point is invoked with the corresponding file handle as its argument
 
 ```lua
 import(file)
