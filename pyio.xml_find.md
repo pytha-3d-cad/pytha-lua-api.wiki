@@ -1,19 +1,30 @@
 Finds the first xml node inside an xml tree that matches the given location path
 
 ```lua
-pyio.xml_find(start_element, path) 
-start_element:xml_find(path) 
+pyio.xml_find(start_element, path, namespaces) 
+start_element:xml_find(path, namespaces) 
 ```
 
 Parameter | Type | Description
 ---|---|---
 `start_element` | `xml_document` or `xml_element` | The xml node from where to navigate the path
 `path` | `string` | Relative path. The syntax allows a subset of XPath 1.0, see below
+`namespaces` | `{ prefix = namespace_uri }` | If table that matches the namespace-prefixes used in the `path` parameter to actual namespace URI names
 
 ### Return value
 Type | Description
 ---|---
 `xml_element` or `string` or `nil` | Depending which type of xml node is identified by the path, the function may return an `xml_element` or a string. If there's no match, it returns `nil`
+
+### Options for path
+
+The path syntax supports a subset of the XPath 1.0 syntax for abbreviated location paths. Individual location steps can be delimited by either one slash `/` or two slashes `//` where (broadly speaking) the former identifies child-nodes and the latter identifies any descendant.
+
+
+
+
+
+
 
 ### See also:
 
