@@ -18,8 +18,18 @@ Type | Description
 
 ### Options for path
 
-The path syntax supports a subset of the XPath 1.0 syntax for abbreviated location paths. Individual location steps can be delimited by either one slash `/` or two slashes `//` where (broadly speaking) the former identifies child-nodes and the latter identifies any descendant.
+The path syntax supports a subset of the XPath 1.0 syntax for abbreviated location paths. Individual path steps can be delimited by either one slash `/` or two slashes `//` where (broadly speaking) the former identifies child-nodes and the latter identifies any descendant.
 
+The segments of the path can use the following XPath constructs
+
+Construct | Description
+---|---
+`*` | Any xml element
+`abc` | An xml element named "abc"
+`pre:abc` | An xml element named "abc" that lives in the namespace identified by `namespaces[pre]`
+`text()` | Any text whitespace or CDATA. Returns a string if successful
+`@attr` | An xml attribute name "attr"
+`...[5]` | The fifth node that matches. Only integer index predicates are supported
 
 
 
