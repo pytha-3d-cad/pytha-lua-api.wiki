@@ -28,7 +28,7 @@ Construct | Description
 `abc` | An xml element named "abc"
 `pre:abc` | An xml element named "abc" that lives in the namespace identified by `namespaces[pre]`
 `text()` | Any text whitespace or CDATA. Returns a string if successful
-`@attr` | An xml attribute name "attr"
+`@attr` | An xml attribute name "attr". Returns the attribute value as a string if successful
 `...[5]` | The fifth node that matches. Only integer index predicates are supported
 
 
