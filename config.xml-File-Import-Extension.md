@@ -27,6 +27,9 @@ Parameter | Type | Description
 ---|---|---
 `file` | [`file_handle`](pytha-File-Handles) | Handle of the file that the user has selected for import
 
+See the file parsing functions, e.g. [`parse_csv()`](pyio.parse_csv), [`parse_xml_to_tree()`](pyio.parse_xml_to_tree) etc. for options how to access the file contents.
+
+
 ### Version Support:
 
 Minimum PYTHA Version: **V26**
