@@ -13,6 +13,10 @@ To persistently store and load any length values it is recommended to convert th
 - [`pyio.parse_json`](pyio.parse_json)
 - [`pyio.parse_xml_to_tree`](pyio.parse_xml_to_tree)
 
+## XML Utilities:
+- [`pyio.xml_find`](pyio.xml_find)
+
+
 ### Note
 Access to the file system is by design limited in the context of PYTHA plugins by design. File system paths are only made available through opaque handles ("directory handle") and even for those, only limited file management functionality is provided.
 
