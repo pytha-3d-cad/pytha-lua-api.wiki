@@ -9,7 +9,7 @@ Parameter | Type | Description
 ---|---|---
 `start_element` | `xml_document` or `xml_element` | The xml node from where to navigate the path
 `path` | `string` | Relative path. The syntax allows a subset of XPath 1.0, see below
-`namespaces` | `{ prefix = namespace_uri }` | If table that matches the namespace-prefixes used in the `path` parameter to actual namespace URI names
+`namespaces` | `{ prefix = namespace_uri, ... }` | If table that matches the namespace-prefixes used in the `path` parameter to actual namespace URI names
 
 ### Return value
 Type | Description
