@@ -4,7 +4,7 @@ Declaration of a function extension in the [`config.xml`](config.xml):
 
 ```xml
 <extension type="file-import">
-    <entry-point>main</entry-point>
+    <entry-point>import</entry-point>
     <caption>Text of the Button</caption>
     <file-filter>*.txt</file-filter>
     <help-file>help.html</help-file>
@@ -12,7 +12,7 @@ Declaration of a function extension in the [`config.xml`](config.xml):
 ```
 
 The following information can be supplied:
-- `entry-point` - (Mandatory) Name of the lua function that is invoked when the user invokes the import.
+- `entry-point` - (Mandatory) Name of the lua function that is invoked when the user invokes the import. Note that the name can be chosen freely. `import`, above, is just an example.
 - `caption` - (Mandatory) The text that is displayed in the Import menu. This text is translatable in the .xlif file.
 - `file-filter` - The file type (or file types) that the extension will handle. The extension must be written with a leading asterisk, e.g. as `*.txt` for a file with the extension "txt".
 - `help-file` - The name of a help file (should be .html or .pdf or .txt). This file is opened when the user right-clicks on the button and invokes help. This name of the file is translatable in the .xlif file if separate help files are supplied for different languages.
