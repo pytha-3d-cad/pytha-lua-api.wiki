@@ -32,12 +32,14 @@ Property | Type | Description
 `prefix` | `string` | The prefix of the element tag. E.g. in `<svg:group>`, the prefix is `svg`. It is an empty string if no prefix is used.
 `namespace_uri` | `string` | The namespace name in the form of a URI in which this element lives. For svg, the proper namespace_uri would be `http://www.w3.org/2000/svg`.
 `attributes` | `table` | The attributes table contains the xml attribute values. The table-keys are the associated attribute names. If attributes names have a prefix (live in a namespace), see below.
-`children` | `table` | A table whose array entries (index=1, 2, ...) contain the child-nodes (strings for character data and whitespace and xml_elements). 
-`parent` | `xml_element` | The parent element in which this element is nested.
+`children` | `table` | A table whose array entries (index=1, 2, ...) contain the xml child-nodes. I.e. strings for text, whitespace and CDATA as well as xml_elements. 
+`parent` | `xml_element` | The parent element in which this element is nested
 
 Note: in the current implementation, the children table is identical to the xml_element table, so children can also be accessed as `xml_element[index]`
 
 Note: Most of the time, xml-attributes don't have prefixes and therefore do not reside in a namespace. In case an attribute has a prefix in the original document, the resulting table-key in the attributes table will be `{namespace_uri}local_name`. I.e. instead of the prefix (which can be different for each document), the full namespace URL in angular brackets is used as the table key.
+
+Note: comments and processing instructions are not preserved by pyio.parse_xml_to_tree(). That is, the children table of an xml element will not contain such nodes.
 
 ## See also:
 
