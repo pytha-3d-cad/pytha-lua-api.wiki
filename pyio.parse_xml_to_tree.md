@@ -1,7 +1,7 @@
 Parses an xml file to an element tree, a lightweight Lua data structure. The functionality is inspired by the Python eTree library with some notable differences.
 
 ```lua
-pyio.parse_xml_to_tree(file) 
+pyio.parse_xml(file) 
 ```
 
 Parameter | Type | Description
@@ -39,8 +39,8 @@ Note: in the current implementation, the children table is identical to the xml_
 
 Note: Most of the time, xml-attributes don't have prefixes and therefore do not reside in a namespace. In case an attribute has a prefix in the original document, the resulting table-key in the attributes table will be `{namespace_uri}local_name`. I.e. instead of the prefix (which can be different for each document), the full namespace URL in angular brackets is used as the table key.
 
-Note: comments and processing instructions are not preserved by pyio.parse_xml_to_tree(). That is, the children table of an xml element will not contain such nodes.
+Note: comments and processing instructions are not preserved by pyio.parse_xml(). That is, the children table of an xml element will not contain such nodes.
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_xml_to_tree](pyio.parse_xml_to_tree)
+[pyio](pyio), [pyio.parse_json](pyio.parse_json), [pyio.parse_csv](pyio.parse_csv)
