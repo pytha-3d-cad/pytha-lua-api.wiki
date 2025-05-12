@@ -11,7 +11,7 @@ To persistently store and load any length values it is recommended to convert th
 - [`pyio.parse_lines`](pyio.parse_lines)
 - [`pyio.parse_csv`](pyio.parse_csv)
 - [`pyio.parse_json`](pyio.parse_json)
-- [`pyio.parse_xml_to_tree`](pyio.parse_xml_to_tree)
+- [`pyio.parse_xml`](pyio.parse_xml)
 
 ## XML Utilities:
 - [`pyio.xml_find`](pyio.xml_find)
