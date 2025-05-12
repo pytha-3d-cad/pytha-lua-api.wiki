@@ -43,4 +43,4 @@ Interestingly, json can be mapped quite easily to the data types available in Lu
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_xml_to_tree](pyio.parse_xml_to_tree)
+[pyio](pyio), [pyio.parse_xml](pyio.parse_xml)
