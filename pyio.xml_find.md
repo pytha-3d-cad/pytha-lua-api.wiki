@@ -38,4 +38,4 @@ Construct | Description
 
 ### See also:
 
-[pyio](pyio), [pyio.parse_xml_to_tree](pyio.parse_xml_to_tree)
+[pyio](pyio), [pyio.parse_xml](pyio.parse_xml)
