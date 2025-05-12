@@ -43,4 +43,4 @@ Note: comments and processing instructions are not preserved by pyio.parse_xml()
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_json](pyio.parse_json), [pyio.parse_csv](pyio.parse_csv)
+[pyio](pyio), [pyio.xml_find](pyio.xml_find), [pyio.parse_json](pyio.parse_json), [pyio.parse_csv](pyio.parse_csv)
