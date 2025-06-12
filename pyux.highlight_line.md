@@ -10,7 +10,7 @@ Parameter | Type | Description
 `coordinate2 ` | `{x,y,z}` | 3D end coordinate of the line
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.pen` | `integer` | The index of the decoration pen. The values can be `1` (default), `2` or `3`. 
-`options.arrow` | `boolean` | A boolean that specifies whether the line is drawn with an arrow at its end coordinate: `false` (default) or `true`. 
+`options.arrow` | `integer` | Specifies whether the line is drawn with an arrows at its ends: `0` no arrow (default), `1` arrow at end coordinate or `2` arrows at start and end coordinates. 
 `options.tics` | `boolean` | A boolean that specifies whether the line is drawn with tic marks similar to a ruler: `false` (default) or `true`. 
 `options.text` | `string` | A string to be displayed above the line, intended to indicate the distance between two points. May be 'nil'.
 
