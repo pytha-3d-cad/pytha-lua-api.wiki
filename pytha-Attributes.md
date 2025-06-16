@@ -132,7 +132,7 @@ ID | Name| Description | Read/Write
 `123`| | Position number path | r 
 `124`| | Hyperlink URL | r/w 
 `125`| | Hyperlink label | r/w
- |`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID. | r/w
+ ||`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID. | r/w
 
 To access a plugin [attribute](config.xml-Attribute-Extension) defined in the same plugin the plugin guid can be omitted.
 
