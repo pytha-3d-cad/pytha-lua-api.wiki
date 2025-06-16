@@ -1,7 +1,7 @@
-The PYTHA attributes can be accessed by their attribute number or ID. 
-Attribute IDs are given to the most common attributes, whilest more specific (and mostly read-only) attributes have to be accessed via their number. Please refer to the PYTHA Manual for a description of the individual attributes. 
+The PYTHA attributes can be accessed by their attribute ID or Name. 
+Attribute names are given to the most common attributes, whilest more specific (and mostly read-only) attributes have to be accessed via their ID. Please refer to the PYTHA Manual for a description of the individual attributes. 
 
-Number | ID | Description | Read/Write
+ID | Name| Description | Read/Write
 ---|---|---|---
 `2`|`article_no` | Article number | r/w
 `3`|`name` | Element name. Equivalent to [set_element_name](pytha.set_element_name) | r/w
@@ -132,7 +132,7 @@ Number | ID | Description | Read/Write
 `123`| | Position number path | r 
 `124`| | Hyperlink URL | r/w 
 `125`| | Hyperlink label | r/w
-||`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID. | r/w
+ |`plugin guid/attribute-id` | A plugin [attribute](config.xml-Attribute-Extension) ID. | r/w
 
 To access a plugin [attribute](config.xml-Attribute-Extension) defined in the same plugin the plugin guid can be omitted.
 
