@@ -1,4 +1,4 @@
-Ends a modal (sub-) dialog. Equivalent to pressing the *OK* button.
+Ends a modal (sub-) dialog. Equivalent to pressing the OK button.
 
 ```lua
 pyui.end_modal_ok() 
