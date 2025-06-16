@@ -1,4 +1,4 @@
-Cancels a modal (sub-) dialog. Equivalent to pressing the 'Cancel' button.
+Cancels a modal (sub-) dialog. Equivalent to pressing the  `Cancel` button.
 
 ```lua
 pyui.end_modal_cancel() 
