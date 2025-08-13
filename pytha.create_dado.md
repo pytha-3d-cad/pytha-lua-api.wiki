@@ -39,4 +39,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_circle_edges](pytha.create_circle_edges), [create_rectangle](pytha.create_rectangle), [create_sphere](pytha.create_sphere), [create_cylinder](pytha.create_cylinder)
+[pytha](pytha), [element handles](pytha-Element-Handles)
