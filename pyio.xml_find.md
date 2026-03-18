@@ -35,6 +35,10 @@ Construct | Description
 
 
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 
 ### See also:
 
