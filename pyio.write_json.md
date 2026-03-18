@@ -59,6 +59,11 @@ Unsupported Lua types (e.g. functions, userdata) are written as `null`.
 
 The output encoding is UTF-8.
 
+
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ## See also:
 
 [pyio](pyio), [pyio.parse_json](pyio.parse_json)
