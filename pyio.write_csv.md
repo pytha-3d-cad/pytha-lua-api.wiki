@@ -49,6 +49,12 @@ Supported encodings include UTF-8 (with or without BOM), UTF-16 (little endian a
 
 The function does not perform locale-specific conversions (e.g. decimal commas). Values are written exactly as provided.
 
+
+
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ## See also:
 
 [pyio](pyio), [pyio.parse_csv](pyio.parse_csv)
