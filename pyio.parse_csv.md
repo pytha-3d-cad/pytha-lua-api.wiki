@@ -41,6 +41,10 @@ The default field separator is the comma `,`. Quoted fields are supported. Separ
 
 Note that is some locales (e.g. Germany) some popular programs (e.g. Excel) will use semicolons instead of commas in the csv. It also uses a comma as a decimal separator in numbers, there (`3,14`). The function `parse_csv()` does *not* normalize these numbers automatically. Use `string.gsub(field, ",", ".")` to normalize these fields.
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ## See also:
 
 [pyio](pyio), [pyio.parse_lines](pyio.parse_lines)
