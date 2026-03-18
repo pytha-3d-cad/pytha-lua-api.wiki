@@ -41,6 +41,10 @@ would result in the following lua tables
 
 Interestingly, json can be mapped quite easily to the data types available in Lua. Please note, however, that the json array indices `t = ["a", "b"]` would be 0-based when accessed in javascript (i.e. `t[0] = "a"; t[1] = "b";`). Whereas the resulting table in Lua `t_lua = {"a", "b"}` has 1-based indices (i.e. `t_lua[1] = "a"; t_lua[2] = "b";`).
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ## See also:
 
 [pyio](pyio), [pyio.parse_xml](pyio.parse_xml)
