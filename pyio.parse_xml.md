@@ -41,6 +41,11 @@ Note: Most of the time, xml-attributes don't have prefixes and therefore do not 
 
 Note: comments and processing instructions are not preserved by pyio.parse_xml(). That is, the children table of an xml element will not contain such nodes.
 
+
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ## See also:
 
 [pyio](pyio), [pyio.xml_find](pyio.xml_find), [pyio.parse_json](pyio.parse_json), [pyio.parse_csv](pyio.parse_csv)
