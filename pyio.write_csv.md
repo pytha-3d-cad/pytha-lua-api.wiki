@@ -1,13 +1,13 @@
 Writes a table of rows to a CSV file.
 
 ```lua
-pyio.write_csv(path, rows [, encoding])
+pyio.write_csv(path, lines [, encoding])
 ```
 
 Parameter | Type | Description
 ---|---|---
 `path` | `string` | The file path where the CSV should be written
-`rows` | `{ { string* }* }` | A table of rows, each row is a table of strings (fields)
+`lines` | `{ { string* }* }` | A table of lines, each line is a table of strings (fields)
 `encoding` | `string` *(optional)* | Encoding of the output file (`"utf8"`, `"utf8-bom"`, `"utf16le"`, `"utf16be"`, `"ascii"`)
 
 ### Return value
