@@ -39,6 +39,10 @@ For line endings, Windows and Unix line endings (CR+LF and LF) are equally suppo
 
 
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 
 ## See also:
 
