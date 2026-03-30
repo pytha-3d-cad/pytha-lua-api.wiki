@@ -17,6 +17,8 @@ Type | Description
 
 ### `options` table
 
+The `options` table can contain one or more of the following keys:
+
 Property | Type | Description
 ---|---|---
 `size` | `{number, number}` | Width and height of the bar code on the sheet
