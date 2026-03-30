@@ -6,7 +6,7 @@ pyplot.insert_bar_code(sheet, text [, options])
 
 Parameter | Type | Description
 ---|---|---
-`sheet` | `element_handle` or `{ element_handle* }` | One or more target plot sheet handles
+`sheet` | `element_handle` or `{ element_handle* }` | Element handle to one or more plot sheets
 `text` | `string` | The text encoded in the bar code
 `options` | `table` *(optional)* | Placement and size options
 
