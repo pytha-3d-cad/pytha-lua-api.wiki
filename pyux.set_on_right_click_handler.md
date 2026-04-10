@@ -1,7 +1,7 @@
 Sets the `on_right_click` handler for mouse clicks in the graphics area.
  
 ```lua
-pyui.set_on_right_click_handler(func)
+pyux.set_on_right_click_handler(func)
 ```
 ### Parameters
 
