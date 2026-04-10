@@ -1,7 +1,7 @@
 Sets the `on_left_dragmove` handler for mouse dragging in the graphics area.
  
 ```lua
-pyui.set_on_left_dragmove_handler(function)
+pyux.set_on_left_dragmove_handler(function)
 ```
 ### Parameters
 
