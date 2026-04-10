@@ -1,7 +1,7 @@
 Sets the `on_left_click` handler for mouse clicks in the graphics area.
  
 ```lua
-pyui.set_on_left_click_handler(function)
+pyux.set_on_left_click_handler(function)
 ```
 ### Parameters
 
