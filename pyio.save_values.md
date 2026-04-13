@@ -1,7 +1,7 @@
 Saves or stores a lua table to a local storage dedicated to this plugin. The values can be loaded again by [`load_values`](pyio.load_values). 
 
 ```lua
-pytha.save_values(name, values) 
+pyio.save_values(name, values) 
 ```
 
 Parameter | Type | Description
