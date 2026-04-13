@@ -1,7 +1,7 @@
 Identifies the snapped plane at the given cursor position. 
  
 ```lua
-pyui.identify_plane(coos_vp, [selection_elements,] [excluded_elements])
+pyux.identify_plane(coos_vp, [selection_elements,] [excluded_elements])
 ```
 ### Parameters
 
