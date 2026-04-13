@@ -1,7 +1,7 @@
 Identifies the part at the given cursor position. 
  
 ```lua
-pyui.identify_part(coos_vp, [selection_elements,] [excluded_elements])
+pyux.identify_part(coos_vp, [selection_elements,] [excluded_elements])
 ```
 ### Parameters
 
