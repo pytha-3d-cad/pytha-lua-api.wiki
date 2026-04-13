@@ -1,7 +1,7 @@
 Takes a list of 3D coordinates and identifies which of these coordinates is at the given cursor position. 
  
 ```lua
-pyui.identify_artificial_coordinate(coos_vp, coordinate_list)
+pyux.identify_artificial_coordinate(coos_vp, coordinate_list)
 ```
 ### Parameters
 
