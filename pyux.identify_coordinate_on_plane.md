@@ -1,7 +1,7 @@
 Identifies the corresponding coordinate on an arbitrary plane for the given cursor position. 
  
 ```lua
-pyui.identify_coordinate_on_plane(coos_vp, coos_on_plane, normal)
+pyux.identify_coordinate_on_plane(coos_vp, coos_on_plane, normal)
 ```
 ### Parameters
 
