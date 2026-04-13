@@ -1,7 +1,7 @@
 Tests whether the cursor position is within a given area. 
  
 ```lua
-pyui.identify_coordinate_in_area(coos_vp, coordinate_list)
+pyux.identify_coordinate_in_area(coos_vp, coordinate_list)
 ```
 ### Parameters
 
