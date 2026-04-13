@@ -1,7 +1,7 @@
 Loads a lua table from PYTHA's local storage. The values must have been saved by [`save_values`](pyio.save_values). If there are no values with the specified name, it returns `nil`.
 
 ```lua
-pytha.load_values(name) 
+pyio.load_values(name) 
 ```
 
 Parameter | Type | Description
