@@ -1,7 +1,7 @@
 Identifies the snapped 3D coordinate at the given cursor position. 
  
 ```lua
-pyui.identify_coordinate(coos_vp, [selection_elements,] [excluded_elements])
+pyux.identify_coordinate(coos_vp, [selection_elements,] [excluded_elements])
 ```
 ### Parameters
 
