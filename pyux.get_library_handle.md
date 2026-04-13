@@ -13,9 +13,9 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`file_handle` | The first `.pyo` file in the specified folder. `nil` if no `.pyo` file is found at the given location.
+`file_handle` | The first `.pyo` or `.pyox` file in the specified folder. `nil` if no `.pyo` or `.pyox` file is found at the given location.
 
-The function will combine the installation path of the PYTHA library (e.g.`C:\Users\Public\PYTHA`) and the relative path given by `folder` and `subfolder` and subsequent levels to a full path (`C:\Users\Public\PYTHA\folder\subfolder`) and return the file handle to the first `.pyo` file in this folder. 
+The function will combine the installation path of the PYTHA library (e.g.`C:\Users\Public\PYTHA`) and the relative path given by `folder` and `subfolder` and subsequent levels to a full path (`C:\Users\Public\PYTHA\folder\subfolder`) and return the file handle to the first `.pyo` or `.pyox` file in this folder. 
 
 ### See also:
 
