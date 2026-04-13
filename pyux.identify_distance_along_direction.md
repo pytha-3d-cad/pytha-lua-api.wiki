@@ -1,7 +1,7 @@
 Identifies the distance of the given cursor position from a coordinate along an arbitrary axis. 
  
 ```lua
-pyui.identify_distance_along_direction(coos_vp, rel_origin, direction)
+pyux.identify_distance_along_direction(coos_vp, rel_origin, direction)
 ```
 ### Parameters
 
