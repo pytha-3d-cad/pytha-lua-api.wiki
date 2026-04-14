@@ -30,6 +30,8 @@ function on_timer_handler(info)
 
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
+Passing `nil` will remove the handler and also stop a running timer for the given id.
+
 Use [`pyux.start_timer`](pyux.start_timer) to start the timer.
 
 
