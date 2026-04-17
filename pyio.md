@@ -21,6 +21,7 @@ To persistently store and load any length values it is recommended to convert th
 
 ## XML Utilities:
 - [`pyio.xml_find`](pyio.xml_find)
+- [`pyio.xml_find_all`](pyio.xml_find_all)
 
 ### Note
 Access to the file system is by design limited in the context of PYTHA plugins. File system paths are only made available through opaque handles ("directory handle") and even for those, only limited file management functionality is provided.

@@ -42,4 +42,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pyio](pyio), [pyio.parse_xml](pyio.parse_xml)
+[pyio](pyio), [pyio.xml_find_all](pyio.xml_find_all), [pyio.parse_xml](pyio.parse_xml)
