@@ -32,7 +32,7 @@ Property | Type | Description
 `prefix` | `string` | The prefix of the element tag. E.g. in `<svg:group>`, the prefix is `svg`. It is an empty string if no prefix is used.
 `namespace_uri` | `string` | The namespace name in the form of a URI in which this element lives. For svg, the proper namespace_uri would be `http://www.w3.org/2000/svg`.
 `qualified_name` | `string` | `prefix.local_name`
-`attributes` | `table` | The attributes table contains the xml attribute values. The table-keys are the associated attribute names. If attributes names have a prefix (live in a namespace), see below.
+`attributes` | `table` | The attributes table contains the xml attribute values. The table-keys are the attribute names (for names with prefixes, see Details below), the values are the attribute values. Note: namespace declarations are listed in a separate table (`namespaces`)
 `namespaces` | `table` | All namespaces declared in this element. The table key are the associated namespace-prefixes, the values the respective namespace uris
 `children` | `table` | A table whose array entries (index=1, 2, ...) contain the xml child-nodes. I.e. strings for text, whitespace and CDATA as well as xml_elements. 
 `parent` | `xml_element` | The parent element in which this element is nested
