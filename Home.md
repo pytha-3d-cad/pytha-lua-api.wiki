@@ -12,9 +12,7 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 - [pyux](pyux) for user interactions with the scene
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
 
-### Note:
-PYTHA is using **Lua Version 5.3**.
-
 ### Notes
+- PYTHA is using **Lua Version 5.3**.
 - [[Math functions|Math-functions]] — PYTHA's global math helpers (trigonometry in degrees, `IFTHEN`, `PYTHAGORAS`, ...).
 - [[Reserved Variable Names|Reserved-Variable-Names]] — identifiers that must not be used as variable names in plugins.
