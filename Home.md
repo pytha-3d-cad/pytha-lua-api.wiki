@@ -14,3 +14,7 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 
 ### Note:
 PYTHA is using **Lua Version 5.3**.
+
+### Notes
+- [[Math functions|Math-functions]] — PYTHA's global math helpers (trigonometry in degrees, `IFTHEN`, `PYTHAGORAS`, ...).
+- [[Reserved Variable Names|Reserved-Variable-Names]] — identifiers that must not be used as variable names in plugins.
