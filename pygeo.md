@@ -1,11 +1,13 @@
 The `pygeo.*` api functions contain geometry-processing helpers for 2D polygonal data.
 
-These functions operate on geometric loop data and return cleaned polygon loops. They do not create PYTHA parts themselves.
+These functions operate on geometric loop or chain data and return cleaned or modified loops. They do not create PYTHA parts themselves.
 
 Currently available functions:
 
 - [`pygeo.clean_polygon_2d`](pygeo.clean_polygon_2d)
 - [`pygeo.clean_polygon_2d_ex`](pygeo.clean_polygon_2d_ex)
+- [`pygeo.offset_polygon`](pygeo.offset_polygon)
+- [`pygeo.offset_polygon_ex`](pygeo.offset_polygon_ex)
 
 ## Notes
 
@@ -17,10 +19,20 @@ In particular, the cleaning functions can be used to:
 - normalize outer and inner loops
 - convert arc-based polygon definitions into cleaned point loops
 
+The offset functions can be used to:
+
+- offset open or closed polyline chains by a given distance
+- control the treatment of convex corners (sharp, rounded, chamfer)
+- produce either plain point lists or chains with reconstructed arc segments
+
 The returned loop orientation follows the usual convention:
 
 - outer loops are counter-clockwise (CCW)
 - inner loops are clockwise (CW)
+
+## Version Support:
+
+Minimum PYTHA Version: **V26**
 
 ## See also:
 

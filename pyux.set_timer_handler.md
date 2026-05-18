@@ -37,7 +37,7 @@ Use [`pyux.start_timer`](pyux.start_timer) to start the timer.
 
 ## Version requirements
 
-This function is available in V26 and above.
+This function is available in **V26** and above.
 
 
 ## See also

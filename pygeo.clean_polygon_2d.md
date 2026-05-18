@@ -25,6 +25,10 @@ Type | Description
 - The result may contain more than one loop if cleanup splits the input into multiple valid loops.
 - The outer loop is returned in CCW orientation, inner loops in CW orientation.
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ### See also:
 
 [pygeo](pygeo), [pygeo.clean_polygon_2d_ex](pygeo.clean_polygon_2d_ex), [pytha.create_polygon](pytha.create_polygon), [pytha.create_polygon_ex](pytha.create_polygon_ex)

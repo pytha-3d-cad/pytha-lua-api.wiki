@@ -35,6 +35,10 @@ Type | Description
 - The result may contain multiple loops even if the input contains only one loop.
 - The outer loop is returned in CCW orientation, inner loops in CW orientation.
 
+### Version Support:
+
+Minimum PYTHA Version: **V26**
+
 ### See also:
 
 [pygeo](pygeo), [pygeo.clean_polygon_2d](pygeo.clean_polygon_2d), [pytha.create_polygon_ex](pytha.create_polygon_ex), [pytha.create_polyline_ex](pytha.create_polyline_ex)
