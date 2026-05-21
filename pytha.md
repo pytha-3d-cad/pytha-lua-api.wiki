@@ -7,6 +7,7 @@ A full list can be found in the sidebar on the right. You can also browse throug
 - [Faces](pytha-Faces-Functions)
 - [Edges](pytha-Edges-Functions)
 - [Part Tools I and II](pytha-Part-Tools-Functions)
+- [Lights](pytha-Lights-Functions)
 
 ## Structure & Organization:
 - [Groups](pytha-Groups)
