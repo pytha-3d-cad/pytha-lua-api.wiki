@@ -6,8 +6,8 @@ Currently available functions:
 
 - [`pygeo.clean_polygon_2d`](pygeo.clean_polygon_2d)
 - [`pygeo.clean_polygon_2d_ex`](pygeo.clean_polygon_2d_ex)
-- [`pygeo.offset_polygon`](pygeo.offset_polygon)
-- [`pygeo.offset_polygon_ex`](pygeo.offset_polygon_ex)
+- [`pygeo.offset_polyline`](pygeo.offset_polyline)
+- [`pygeo.offset_polyline_ex`](pygeo.offset_polyline_ex)
 
 ## Notes
 

@@ -2,10 +2,10 @@ Offsets a polyline chain by a given distance and returns the result with reconst
 
 This function is located in the `pygeo` module.
 
-The input chain may consist of line and arc segments; arcs are detected automatically from the input points using PYTHA's 2D analysis settings. The offset operation is carried out in the local plane of the chain. The returned chain has the same shape as the result of [`pytha.analyze_polyline_ex`](pytha.analyze_polyline_ex) and is therefore directly compatible with [`pytha.create_polyline_ex`](pytha.create_polyline_ex). For a plain point-only result use [`pygeo.offset_polygon`](pygeo.offset_polygon).
+The input chain may consist of line and arc segments; arcs are detected automatically from the input points using PYTHA's 2D analysis settings. The offset operation is carried out in the local plane of the chain. The returned chain has the same shape as the result of [`pytha.analyze_polyline_ex`](pytha.analyze_polyline_ex) and is therefore directly compatible with [`pytha.create_polyline_ex`](pytha.create_polyline_ex). For a plain point-only result use [`pygeo.offset_polyline`](pygeo.offset_polyline).
 
 ```lua
-pygeo.offset_polygon_ex(chain, offset [,corner_type [,corner_angle]])
+pygeo.offset_polyline_ex(chain, offset [,corner_type [,corner_angle]])
 ```
 
 Parameter | Type | Description
@@ -44,4 +44,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pygeo](pygeo), [pygeo.offset_polygon](pygeo.offset_polygon), [pytha.analyze_polyline_ex](pytha.analyze_polyline_ex), [pytha.create_polyline_ex](pytha.create_polyline_ex)
+[pygeo](pygeo), [pygeo.offset_polyline](pygeo.offset_polyline), [pytha.analyze_polyline_ex](pytha.analyze_polyline_ex), [pytha.create_polyline_ex](pytha.create_polyline_ex)
