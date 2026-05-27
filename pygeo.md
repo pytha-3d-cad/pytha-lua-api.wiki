@@ -8,6 +8,7 @@ Currently available functions:
 - [`pygeo.clean_polygon_2d_ex`](pygeo.clean_polygon_2d_ex)
 - [`pygeo.offset_polyline`](pygeo.offset_polyline)
 - [`pygeo.offset_polyline_ex`](pygeo.offset_polyline_ex)
+- [`pygeo.create_triangulation`](pygeo.create_triangulation)
 
 ## Notes
 
@@ -30,9 +31,7 @@ The returned loop orientation follows the usual convention:
 - outer loops are counter-clockwise (CCW)
 - inner loops are clockwise (CW)
 
-## Version Support:
-
-Minimum PYTHA Version: **V26**
+Refer to each function's detail page for its minimum PYTHA version.
 
 ## See also:
 
