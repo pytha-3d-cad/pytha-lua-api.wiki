@@ -32,6 +32,52 @@ Type | Description
 For the polygon-segments, entry `loop_segments[n]` in the segment table describes the polyline-segment between point `loop_points[n]` and `loop_points[n+1]`.
 The first loop must have a well defined orientation; it is therefore not valid to define e.g. a semicircle via two points of which one has an arc. 
 
+### Example:
+
+Rectangle (10 x 5) with a circular hole. The hole is built as two 180° arc segments (a single point with `angle = 360` does not define an orientation, see the note above):
+
+```lua
+local plate = pytha.create_polygon_ex({
+    -- outer loop: rectangle
+    {
+        { {0, 0}, {10, 0}, {10, 5}, {0, 5} },   -- points
+        nil,                                    -- all segments straight
+    },
+    -- inner loop: circular hole of radius 1.5 around (5, 2.5)
+    {
+        { {3.5, 2.5}, {6.5, 2.5} },             -- two points on the circle
+        {
+            { angle = 180, segments = 16 },     -- upper half
+            { angle = 180, segments = 16 },     -- lower half
+        },
+    },
+})
+```
+
+Rounded square face (single loop, 50 x 50 with 10 mm corner radii):
+
+```lua
+local rounded_square = pytha.create_polygon_ex({
+    {
+        {
+            { 0, 10}, {40, 10}, {50, 20},
+            {50, 40}, {40, 50}, {10, 50},
+            { 0, 40}, { 0, 20},
+        },
+        {
+            nil,
+            { radius = 10, orientation = "ccw", select_arc = "small" },
+            nil,
+            { radius = 10, orientation = "ccw", select_arc = "small" },
+            nil,
+            { radius = 10, orientation = "ccw", select_arc = "small" },
+            nil,
+            { radius = 10, orientation = "ccw", select_arc = "small" },
+        },
+    },
+})
+```
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polygon](pytha.create_polygon), [create_polyline_ex](pytha.create_polyline_ex)

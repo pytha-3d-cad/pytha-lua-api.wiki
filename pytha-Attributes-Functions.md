@@ -19,6 +19,8 @@ Get Reference Point Coordinates | [`get_element_ref_point_coordinates`](pytha.ge
 Get Bounding Box | [`get_element_bounding_box`](pytha.get_element_bounding_box)
 Get Group Replace Properties | [`get_group_replace_properties`](pytha.get_group_replace_properties)
 Set Group Replace Properties | [`set_group_replace_properties`](pytha.set_group_replace_properties)
+Get Group Angle | [`get_group_angle`](pytha.get_group_angle)
+Set Group Angle | [`set_group_angle`](pytha.set_group_angle)
 
 
 

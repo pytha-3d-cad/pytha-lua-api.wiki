@@ -15,6 +15,7 @@ Boolean Difference | [`boole_part_difference`](pytha.boole_part_difference)
 Boolean Template| [`boole_part_template`](pytha.boole_part_template)
 Cutting Plane | [`cut_element`](pytha.cut_element)
 Faces to Part | [`merge_parts`](pytha.merge_parts)
+Quick Action | [`run_action`](pytha.run_action)
 
 
 ## See also:

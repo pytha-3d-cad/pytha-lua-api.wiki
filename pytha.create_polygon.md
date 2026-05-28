@@ -23,6 +23,29 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
+### Example:
+
+Triangle face in the xy-plane:
+
+```lua
+local tri = pytha.create_polygon({
+    {0, 0},
+    {1, 0},
+    {0.5, 1},
+})
+```
+
+L-shaped face, lifted to `z = 100`:
+
+```lua
+local l_shape = pytha.create_polygon(
+    {
+        {0, 0}, {3, 0}, {3, 1}, {1, 1}, {1, 2}, {0, 2},
+    },
+    {0, 0, 100}
+)
+```
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polyline](pytha.create_polyline), [create_polygon_ex](pytha.create_polygon_ex)

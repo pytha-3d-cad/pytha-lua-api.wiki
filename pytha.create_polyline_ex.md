@@ -28,6 +28,53 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
+### Additional information
+
+Entry `segments[n]` describes the polyline-segment between point `points[n]` and `points[n+1]`. For a closed polyline, `segments[#points]` describes the segment from the last point back to the first. Entries may be omitted (`nil` or simply absent) for straight segments.
+
+Per segment, exactly one shape specification (`angle`, `radius` + (`orientation`, `select_arc`), or `bulge`) should be used; if multiple are present, the first one detected in the order `angle`, `radius`, `bulge` takes precedence.
+
+### Example:
+
+Closed rounded rectangle in the xy-plane, the four corners specified as 90° arcs by their bulge:
+
+```lua
+local rounded_rect = pytha.create_polyline_ex(
+    "closed",
+    {
+        {  0,  10}, { 40,  10}, { 50,  20}, { 50,  30},
+        { 40,  40}, {  0,  40}, {-10,  30}, {-10,  20},
+    },
+    {
+        nil,                                -- straight bottom
+        { bulge = 10 },                     -- bottom-right corner
+        nil,                                -- straight right
+        { bulge = 10 },                     -- top-right corner
+        nil,                                -- straight top
+        { bulge = 10 },                     -- top-left corner
+        nil,                                -- straight left
+        { bulge = 10 },                     -- bottom-left corner
+    }
+)
+```
+
+Open polyline with a single arc segment, defined by radius and arc selection:
+
+```lua
+local arc_chain = pytha.create_polyline_ex(
+    "open",
+    {
+        {0, 0},
+        {100, 0},
+        {100, 50},
+    },
+    {
+        nil,
+        { radius = 60, orientation = "ccw", select_arc = "small", segments = 16 },
+    }
+)
+```
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polyline](pytha.create_polyline), [create_polygon_ex](pytha.create_polygon_ex)

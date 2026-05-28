@@ -23,6 +23,29 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
+### Example:
+
+Open polyline (zig-zag) in the xy-plane:
+
+```lua
+local zigzag = pytha.create_polyline("open", {
+    {0, 0},
+    {1, 1},
+    {2, 0},
+    {3, 1},
+})
+```
+
+Closed triangle outline (note: the first point is not repeated):
+
+```lua
+local triangle = pytha.create_polyline("closed", {
+    {0, 0},
+    {1, 0},
+    {0.5, 1},
+})
+```
+
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [create_polyline_ex](pytha.create_polyline_ex), [create_polygon](pytha.create_polygon)
+[pytha](pytha), [element handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [create_polyline_ex](pytha.create_polyline_ex), [create_polygon](pytha.create_polygon)

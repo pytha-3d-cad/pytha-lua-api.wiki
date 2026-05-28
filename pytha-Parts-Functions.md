@@ -8,6 +8,8 @@ Sphere | [`create_sphere`](pytha.create_sphere)
 Cone | [`create_cylinder`](pytha.create_cylinder) (with `options.radius_top = 0`)
 Profile | [`create_profile`](pytha.create_profile)
 Sweep| [`create_sweep`](pytha.create_sweep)
+3D Text | [`create_text_3d`](pytha.create_text_3d)
+Text Engraving | [`create_text_engraving`](pytha.create_text_engraving)
 
 Additionally, it is possible to import a .pyo file with [`import_pyo`](pytha.import_pyo).
 
