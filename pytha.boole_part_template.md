@@ -18,4 +18,4 @@ The element handles of `base_elements` remain valid.
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [boole_part_union](pytha.boole_part_union), [boole_part_difference](pytha.boole_part_difference)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [boole_part_union](pytha.boole_part_union), [boole_part_intersection](pytha.boole_part_intersection), [boole_part_difference](pytha.boole_part_difference)

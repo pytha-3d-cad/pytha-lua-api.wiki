@@ -19,4 +19,4 @@ Type | Description
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [boole_part_union](pytha.boole_part_union), [boole_part_template](pytha.boole_part_template)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [boole_part_union](pytha.boole_part_union), [boole_part_intersection](pytha.boole_part_intersection), [boole_part_template](pytha.boole_part_template)

@@ -22,6 +22,7 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 - [pyux](pyux) for user interactions with the scene
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
 - [pygeo](pygeo) for 2D geometry processing helpers (polygon cleanup, offsetting)
+- [pyvec](pyvec) for vector, matrix and plane math (3D helpers)
 
 ### Notes
 - PYTHA is using **Lua Version 5.3**.
