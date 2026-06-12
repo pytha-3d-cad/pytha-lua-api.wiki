@@ -6,7 +6,7 @@ pyio.parse_xml(file)
 
 Parameter | Type | Description
 ---|---|---
-`file` | `file handle` | The file that should be read
+`file` | `path handle` | The file that should be read
 
 
 ### Return value

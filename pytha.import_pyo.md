@@ -8,7 +8,7 @@ pytha.import_pyo(file [,origin [,options [,parametrics]]])
 
 Parameter | Type | Description
 ---|---|---
-`file` | `file_handle` | A handle to a .pyo file
+`file` | `path_handle` | A handle to a .pyo file
 `origin` | `{x,y,z}` | Optional: origin point where part is placed
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the orientation of `file`

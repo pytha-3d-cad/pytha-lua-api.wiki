@@ -39,4 +39,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles)
+[pytha](pytha), [Workshop Functions](pytha-Workshop-Functions), [element handles](pytha-Element-Handles), [create_cam_drill](pytha.create_cam_drill), [create_cam_groove](pytha.create_cam_groove)

@@ -23,8 +23,14 @@ To persistently store and load any length values it is recommended to convert th
 - [`pyio.xml_find`](pyio.xml_find)
 - [`pyio.xml_find_all`](pyio.xml_find_all)
 
+## Path Handles:
+- [`pyio.list_directory`](pyio.list_directory)
+- [`pyio.append_path`](pyio.append_path)
+
+These are the global forms of the [path handle](pytha-Path-Handles) methods of the same name.
+
 ### Note
-Access to the file system is by design limited in the context of PYTHA plugins. File system paths are only made available through opaque handles ("directory handle") and even for those, only limited file management functionality is provided.
+Access to the file system is by design limited in the context of PYTHA plugins. File system paths are only made available through opaque handles ("path handle") and even for those, only limited file management functionality is provided.
 
 ## See also:
 [pytha](pytha), [pyui](pyui), [get_length_unit](pytha.get_length_unit)

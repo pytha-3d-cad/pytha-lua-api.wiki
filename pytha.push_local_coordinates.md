@@ -1,6 +1,6 @@
 Replaces the active coordinate system with a new local coordinate frame. This is especially useful when creating many parts with a given placement (i.e. the situation of a generator).
 
-Similar to the `Environment -> Local coo system` function in the PYTHA user interface.
+Similar to the `Environment -> Local coo system` function in the PYTHA user interface. The local coordinates pushed by the plugin, however, are only relevant to the calling active plugin. The PYTHA user will never see them.
 
 ```lua
 pytha.push_local_coordinates(origin, axis) 

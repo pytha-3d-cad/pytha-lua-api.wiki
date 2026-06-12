@@ -48,7 +48,8 @@ Different types of extensions can be defined and their functionality is describe
 - `type="part-selector"` - [Part Selector Extension](config.xml-Part-Selector)
 - `type="cam-native-macro"` - [Native Macro (CAM)](config.xml-Native-Macro)
 - `type="file-import"` - [File Import Extension](config.xml-File-Import-Extension)
+- `type="message-handler"` - [Message Handler Extension](config.xml-Message-Handler-Extension)
 
 ### See also:
 
-[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Update Extension](config.xml-Update-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Part Selector Extension](config.xml-Part-Selector), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)
+[Function Extension](config.xml-Function-Extension), [Edit Extension](config.xml-Edit-Extension), [Update Extension](config.xml-Update-Extension), [Attribute Extension](config.xml-Attribute-Extension), [Part Selector Extension](config.xml-Part-Selector), [Message Handler Extension](config.xml-Message-Handler-Extension), [Anatomy of a Lua Api Plugin](Anatomy-of-a-Lua-Api-Plugin), [Localization and Translation](pyui-Localization-and-Translation)

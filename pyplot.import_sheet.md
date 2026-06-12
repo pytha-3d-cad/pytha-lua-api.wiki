@@ -6,7 +6,7 @@ pyplot.import_sheet(file, [name])
 
 Parameter | Type | Description
 ---|---|---
-`file` | `file handle` | The plot template file that should be imported
+`file` | `path handle` | The plot template file that should be imported
 `name` | `string` *(optional)* | If specified, all imported sheets are renamed to this name
 
 ### Return value

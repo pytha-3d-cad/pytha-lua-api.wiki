@@ -21,10 +21,9 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 - [pyio](pyio) for file IO and persisting settings
 - [pyux](pyux) for user interactions with the scene
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
+- [pymsg](pymsg) for cooperation between plugins via message handlers
 - [pygeo](pygeo) for 2D geometry processing helpers (polygon cleanup, offsetting)
-- [pyvec](pyvec) for vector, matrix and plane math (3D helpers)
 
 ### Notes
 - PYTHA is using **Lua Version 5.3**.
-- [[Math functions|Math-functions]] — PYTHA's global math helpers (trigonometry in degrees, `IFTHEN`, `PYTHAGORAS`, ...).
-- [[Reserved Variable Names|Reserved-Variable-Names]] — identifiers that must not be used as variable names in plugins.
+- [[Reserved Variable Names|Reserved-Variable-Names]] � identifiers that must not be used as variable names in plugins.

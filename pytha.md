@@ -8,6 +8,8 @@ A full list can be found in the sidebar on the right. You can also browse throug
 - [Edges](pytha-Edges-Functions)
 - [Part Tools I and II](pytha-Part-Tools-Functions)
 - [Lights](pytha-Lights-Functions)
+- [Workshop (CAM)](pytha-Workshop-Functions)
+
 
 ## Structure & Organization:
 - [Groups](pytha-Groups)

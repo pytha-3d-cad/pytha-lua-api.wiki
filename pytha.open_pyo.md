@@ -8,7 +8,7 @@ pytha.import_pyo(file)
 
 Parameter | Type | Description
 ---|---|---
-`file` | `file_handle` | A handle to a .pyo file
+`file` | `path_handle` | A handle to a .pyo file
 
 The `file` handle has to be retreived via [select_pyo](pyux.select_pyo).
 

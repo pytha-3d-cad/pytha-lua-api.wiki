@@ -6,12 +6,12 @@ pyux.list_pyos([folder [,rebrowse]])
 
 Parameter | Type | Description
 ---|---|---
-`folder` | `file_handle` | Optional: handle to a directory or file
+`folder` | `path_handle` | Optional: handle to a directory or file
 `rebrowse` | `boolean` | Optional: open the folder selection dialog also when `folder` is specified
 ### Return value
 Type | Description
 ---|---
-`{file_handle, ...}` | Table containing file handles to all `.pyo` files in the selected folder. `nil` if selection was cancelled.
+`{path_handle, ...}` | Table containing path handles to all `.pyo` files in the selected folder. `nil` if selection was cancelled.
 
 By passing `folder` to the function, the file explorer will list all `.pyo` files in `folder`. Otherwise, the folder selection dialog will open.
 
