@@ -14,7 +14,7 @@ A basic understanding of the programming language **Lua** is required. Many reso
 
 If you want to create your first PYTHA-Plugin, we recommend that you start from one of the provided samples. Take a look at the tutorial [[My first PYTHA-Plugin|1. My first PYTHA-Plugin]] to get some ideas.
 
-The PYTHA Lua api is split into different namespaces which have their own documentation:
+The PYTHA Lua API is split into different namespaces which have their own documentation:
 
 - [pytha](pytha) for PYTHA modelling functionality
 - [pyui](pyui) for creating user interfaces like dialog boxes
@@ -25,5 +25,5 @@ The PYTHA Lua api is split into different namespaces which have their own docume
 - [pygeo](pygeo) for 2D geometry processing helpers (polygon cleanup, offsetting)
 
 ### Notes
-- PYTHA is using **Lua Version 5.3**.
-- [[Reserved Variable Names|Reserved-Variable-Names]] — identifiers that must not be used as variable names in plugins.
+- PYTHA uses **Lua Version 5.3**.
+- The PYTHA Lua runtime is a customized version with extensions to the Lua syntax and some restrictions regarding the standard libraries. See [Lua customizations](Lua-Customizations)

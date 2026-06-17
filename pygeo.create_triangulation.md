@@ -1,4 +1,4 @@
-Computes a 2D Delaunay triangulation of a set of input points.
+Computes a 2D Delaunay triangulation of a set of input points. 
 
 This function is located in the `pygeo` module.
 
