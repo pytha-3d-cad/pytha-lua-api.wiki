@@ -26,4 +26,4 @@ The PYTHA Lua API is split into different namespaces which have their own docume
 
 ### Notes
 - PYTHA uses **Lua Version 5.3**.
-- The PYTHA Lua runtime is a customized version with extensions to the Lua syntax and some restrictions regarding the standard libraries. See [Lua customizations](Lua-Customizations)
+- The PYTHA Lua runtime is a customized version with extensions to the Lua syntax and some restrictions regarding the standard libraries. See [Lua Runtime](Lua-Runtime)
