@@ -9,7 +9,7 @@ As a semantic convenience, PYTHA's Lua syntax is extended to support unit suffix
 
 Mixed-unit syntax is supported (e.g. `1m 30cm`). If such an expression must be used in a multiplication, use brackets, or the operator precedence would be confusing (e.g. `3 * (1m 30cm)`).
 
-For users of imperial units (inch and feet), the unit may also be indicated by double-quotes `3"` for inch or an apostrophe `1.2'` for foot. TFractional notation is also allowed: `1 3/8"` or `3' 1/2"`
+For users of imperial units (inch and feet), the unit may also be indicated by double-quotes `3"` for inch or an apostrophe `1.2'` for foot. Fraction notation is also supported: `1 3/8"` or `3' 1/2"`
 
 Unit symbols are only special when used inside these expressions. They may otherwise be used as parameter or variable names without restriction, e.g. `local m = 7`.
 
