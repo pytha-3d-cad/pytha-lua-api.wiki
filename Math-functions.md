@@ -22,3 +22,5 @@ Function | Description
 Upper case, lower case as well as camel case notations are allowed (e.g. `SIN(x)`, `sin(x)`, `Sin(x)`).
 
 For vector, matrix and plane math (`vec3`, `mat4`, `plane`), see the [pyvec](pyvec) namespace.
+
+For tensor and matrix operations on nested-array tensors (multiplication, transposition) and quaternion math, see the [pymath](pymath) namespace.

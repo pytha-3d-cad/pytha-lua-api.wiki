@@ -23,6 +23,7 @@ The PYTHA Lua API is split into different namespaces which have their own docume
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
 - [pymsg](pymsg) for cooperation between plugins via message handlers
 - [pygeo](pygeo) for 2D geometry processing helpers (polygon cleanup, offsetting)
+- [pymath](pymath) for tensor and matrix math (multiplication, transposition) and quaternions
 
 ### Notes
 - PYTHA uses **Lua Version 5.3**.
