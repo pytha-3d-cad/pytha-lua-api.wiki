@@ -21,7 +21,9 @@ These are the source files of the plugin. PYTHA initially loads all files with a
 
 (Optional) Translation tables related to the [pyloc](pyloc) function.
 
+### Sub-folder `resource`
 
+It may be useful to ship resource files with a plugin (e.g. pyo models, materials, etc.). These may be placed in the `resource` sub-folder of the plugin-folder. The function [`pyio.get_plugin_resource_path`](pyio.get_plugin_resource_path) can be used to access the files.
 
 ## Execution
 

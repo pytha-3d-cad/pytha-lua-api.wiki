@@ -22,6 +22,7 @@ Even higher tensors may be formed as arrays of lower tensors (with the lower ind
 - [`pymath.solve_linear`](pymath.solve_linear)
 - [`pymath.determinant`](pymath.determinant)
 - [`pymath.identity`](pymath.identity)
+- [`pymath.trace`](pymath.trace)
 
 ### Inplace variants
 For matrices or arrays-of-vectors, the Lua representation required a large number of tables. For enhanced performance, `*_inplace` variants are provided where applicable, that write the result back into the first parameter. 

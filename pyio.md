@@ -29,6 +29,9 @@ To persistently store and load any length values it is recommended to convert th
 
 These are the global forms of the [path handle](pytha-Path-Handles) methods of the same name.
 
+## Plugin Resources:
+- [`pyio.get_plugin_resource_path`](pyio.get_plugin_resource_path)
+
 ### Note
 Access to the file system is by design limited in the context of PYTHA plugins. File system paths are only made available through opaque handles ("path handle") and even for those, only limited file management functionality is provided.
 
