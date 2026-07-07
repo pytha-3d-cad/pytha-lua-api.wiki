@@ -1,19 +1,19 @@
 Writes a table of strings to a text file, one entry per line.
 
 ```lua
-pyio.write_lines(path, lines [, encoding])
+pyio.write_lines(file, lines [, encoding])
 ```
 
 Parameter | Type | Description
 ---|---|---
-`path` | `string` | The file path where the text should be written
+`file` | `path handle` | The file to write. The [path handle](pytha-Path-Handles) must grant write access.
 `lines` | `{ (string)* }` | A table of strings, each entry represents one line
 `encoding` | `string` *(optional)* | Encoding of the output file (`"utf8"`, `"utf8-bom"`, `"utf16le"`, `"utf16be"`, `"ascii"`)
 
 ### Return value
 Type | Description
 ---|---
-`nil` | No return value
+`boolean` | `true` on success, `false` if the file could not be written (see remarks)
 
 ### Example:
 
@@ -27,7 +27,10 @@ local lines = {
     "Pi = 3.14"
 }
 
-pyio.write_lines("sample.txt", lines)
+local folder = pyui.select_folder("full")
+if folder then
+    pyio.write_lines(folder:append_path("sample.txt"), lines)
+end
 ```
 
 will create a text file with the following content:
@@ -49,10 +52,12 @@ Supported encodings include UTF-8 (with or without BOM), UTF-16 (little endian a
 
 For UTF-16 encodings, Windows-style line endings (`CR+LF`) are written. For UTF-8 and ASCII, line endings are written as `LF`.
 
+A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_folder](pyui.select_folder) with `"full"` access. Passing a read-only handle raises an error. `false` is returned when the file cannot be opened or written.
+
 ### Version Support:
 
 Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_lines](pyio.parse_lines)
+[pyio](pyio), [pyio.parse_lines](pyio.parse_lines), [pyui.select_folder](pyui.select_folder)

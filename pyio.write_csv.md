@@ -1,19 +1,19 @@
 Writes a table of rows to a CSV file.
 
 ```lua
-pyio.write_csv(path, rows [, encoding])
+pyio.write_csv(file, rows [, encoding])
 ```
 
 Parameter | Type | Description
 ---|---|---
-`path` | `string` | The file path where the CSV should be written
+`file` | `path handle` | The file to write. The [path handle](pytha-Path-Handles) must grant write access.
 `rows` | `{ { string* }* }` | A table of rows, each line is a table of strings (fields)
 `encoding` | `string` *(optional)* | Encoding of the output file (`"utf8"`, `"utf8-bom"`, `"utf16le"`, `"utf16be"`, `"ascii"`)
 
 ### Return value
 Type | Description
 ---|---
-`nil` | No return value
+`boolean` | `true` on success, `false` if the file could not be written (see remarks)
 
 ### Example:
 
@@ -26,7 +26,10 @@ local rows = {
     { "Friedrich Schiller", "Freude, schöner Götterfunken" }
 }
 
-pyio.write_csv("sample.csv", rows)
+local folder = pyui.select_folder("full")
+if folder then
+    pyio.write_csv(folder:append_path("sample.csv"), rows)
+end
 ```
 
 will create a CSV file with the following content:
@@ -49,7 +52,7 @@ Supported encodings include UTF-8 (with or without BOM), UTF-16 (little endian a
 
 The function does not perform locale-specific conversions (e.g. decimal commas). Values are written exactly as provided.
 
-
+A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_folder](pyui.select_folder) with `"full"` access. Passing a read-only handle raises an error. `false` is returned when the file cannot be opened or written.
 
 ### Version Support:
 
@@ -57,4 +60,4 @@ Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_csv](pyio.parse_csv)
+[pyio](pyio), [pyio.parse_csv](pyio.parse_csv), [pyui.select_folder](pyui.select_folder)

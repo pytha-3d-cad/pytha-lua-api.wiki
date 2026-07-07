@@ -20,8 +20,8 @@ The following information can be supplied:
 - `file-filter` - The file type (or file types) that the extension will handle. The extension must be written with a leading asterisk, e.g. as `*.txt` for a file with the extension "txt".
 - `access` - (Optional) If and to what extent the file system is accessible to the import plugin. One of:
     - `file` (default) - Only the imported file is accessible. The entry point receives a single path handle.
-    - `directory` - The entry point additionally receives a handle to the directory the file lives in, allowing read access to sibling files as well
-    - `recursive` - As `directory`, but the handle also grants read access to the whole sub-tree below it.
+    - `folder` - The entry point additionally receives a handle to the folder the file lives in, allowing read access to sibling files as well
+    - `recursive` - As `folder`, but the handle also grants read access to the whole sub-tree below it.
 - `help-file` - The name of a help file (should be .html or .pdf or .txt). This file is opened when the user right-clicks on the button and invokes help. This name of the file is translatable in the .xlif file if separate help files are supplied for different languages.
 
 When the user invokes the import and has selected a file, the entry-point is invoked with the corresponding path handle as its argument
@@ -30,7 +30,7 @@ When the user invokes the import and has selected a file, the entry-point is inv
 function import(file)
 ```
 
-If `access` is `directory` or `recursive`, the entry-point additionally receives a handle to the directory the file lives in:
+If `access` is `folder` or `recursive`, the entry-point additionally receives a handle to the folder the file lives in:
 
 ```lua
 function import(file, directory)
@@ -39,7 +39,7 @@ function import(file, directory)
 Parameter | Type | Description
 ---|---|---
 `file` | [`path_handle`](pytha-Path-Handles) | Handle of the file that the user has selected for import. This is always a plain path handle and cannot be used to browse the directory.
-`directory` | [`path_handle`](pytha-Path-Handles) or `nil` | *(only when `access` is `directory` or `recursive`)* A path handle to the directory the file lives in, with the corresponding [access level](pytha-Path-Handles).
+`directory` | [`path_handle`](pytha-Path-Handles) or `nil` | *(only when `access` is `folder` or `recursive`)* A path handle to the folder the file lives in, with the corresponding [access level](pytha-Path-Handles).
 
 See the file parsing functions, e.g. [`parse_csv()`](pyio.parse_csv), [`parse_xml_to_tree()`](pyio.parse_xml_to_tree) etc. for options how to access the file contents.
 

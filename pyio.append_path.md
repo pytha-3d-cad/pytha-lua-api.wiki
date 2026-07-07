@@ -40,4 +40,4 @@ Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyio](pyio), [Path Handles](pytha-Path-Handles), [pyio.list_directory](pyio.list_directory), [import_pyo](pytha.import_pyo)
+[pyio](pyio), [Path Handles](pytha-Path-Handles), [pyio.list_folder](pyio.list_folder), [import_pyo](pytha.import_pyo)

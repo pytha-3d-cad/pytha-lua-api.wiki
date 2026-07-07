@@ -1,18 +1,18 @@
 Writes a Lua data structure to a JSON file.
 
 ```lua
-pyio.write_json(path, value)
+pyio.write_json(file, value)
 ```
 
 Parameter | Type | Description
 ---|---|---
-`path` | `string` | The file path where the JSON should be written
+`file` | `path handle` | The file to write. The [path handle](pytha-Path-Handles) must grant write access.
 `value` | `any` | A Lua value (typically a table) that should be serialized to JSON
 
 ### Return value
 Type | Description
 ---|---
-`nil` | No return value
+`boolean` | `true` on success, `false` if the file could not be written (see remarks)
 
 ### Example:
 
@@ -24,7 +24,10 @@ local data = {
   ["My Numbers"] = {1, 2, 3.5}
 }
 
-pyio.write_json("sample.json", data)
+local folder = pyui.select_folder("full")
+if folder then
+    pyio.write_json(folder:append_path("sample.json"), data)
+end
 ```
 
 will create a JSON file with the following content:
@@ -59,6 +62,7 @@ Unsupported Lua types (e.g. functions, userdata) are written as `null`.
 
 The output encoding is UTF-8.
 
+A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_folder](pyui.select_folder) with `"full"` access. Passing a read-only handle raises an error. `false` is returned when the file cannot be opened or written.
 
 ### Version Support:
 
@@ -66,4 +70,4 @@ Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_json](pyio.parse_json)
+[pyio](pyio), [pyio.parse_json](pyio.parse_json), [pyui.select_folder](pyui.select_folder)

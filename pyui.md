@@ -7,6 +7,7 @@ A full list of functions can be found in the sidebar on the right. Some importan
 - [pyui.run_modal_dialog](pyui.run_modal_dialog)
 - [pyui.set_window_title](pyui.set_window_title)
 - [pyui.create_label](pyui.create_label)
+- [pyui.select_folder](pyui.select_folder)
 
 ## See also
 [pytha](pytha)

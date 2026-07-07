@@ -1,18 +1,18 @@
 Writes a Lua table as an XML file.
 
 ```lua
-pyio.write_xml(path, element)
+pyio.write_xml(file, element)
 ```
 
 Parameter | Type | Description
 ---|---|---
-`path` | `string` | The file path where the XML should be written
+`file` | `path handle` | The file to write. The [path handle](pytha-Path-Handles) must grant write access.
 `element` | `table` | A Lua table describing the XML element tree
 
 ### Return value
 Type | Description
 ---|---
-`nil` | No return value
+`boolean` | `true` on success, `false` if the file could not be written (see remarks)
 
 ### Example:
 
@@ -34,7 +34,10 @@ local element = {
   }
 }
 
-pyio.write_xml("sample.xml", element)
+local folder = pyui.select_folder("full")
+if folder then
+    pyio.write_xml(folder:append_path("sample.xml"), element)
+end
 ```
 
 will create an XML file with the following content:
@@ -72,6 +75,7 @@ Comments, processing instructions, doctypes, and other non-element node types ar
 
 The output encoding is UTF-8.
 
+A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_folder](pyui.select_folder) with `"full"` access. Passing a read-only handle raises an error. `false` is returned when the file cannot be opened or written.
 
 ### Version Support:
 
@@ -79,4 +83,4 @@ Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyio](pyio), [pyio.parse_xml](pyio.parse_xml), [pyio.xml_find](pyio.xml_find)
+[pyio](pyio), [pyio.parse_xml](pyio.parse_xml), [pyio.xml_find](pyio.xml_find), [pyui.select_folder](pyui.select_folder)
