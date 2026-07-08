@@ -38,7 +38,7 @@ Property | Type | Description
 `parent` | `xml_element` | The parent element in which this element is nested
 `text` | `string` | The text between the start tag and the first child or end tag. An empty string if there is no such text.
 
-Note: in the current implementation, the children table is identical to the xml_element table, so children can also be accessed as `xml_element[index]`
+Note: the children table is identical to the xml_element table, so children can also be accessed as `xml_element[index]`
 
 Note: Most of the time, xml-attributes don't have prefixes and therefore do not reside in a namespace. In case an attribute has a prefix in the original document, the resulting table-key in the attributes table will be `{namespace_uri}local_name`. I.e. instead of the prefix (which can be different for each document), the full namespace URL in angular brackets is used as the table key.
 

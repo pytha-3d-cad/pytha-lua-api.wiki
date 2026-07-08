@@ -18,7 +18,7 @@ Type | Description
 ### Notes:
 See [pymath](pymath#quaternions) for the quaternion and vector representations.
 
-If many points need to be rotated, it's more performant to build the rotation matrix [`pymath.matrix_from_quat`](pymath.matrix_from_quat) and use matrix multiplication [`pymath.dot`](pymath.mdot).
+If many points need to be rotated, it's more performant to build the rotation matrix [`pymath.matrix_from_quat`](pymath.matrix_from_quat) and use matrix multiplication [`pymath.dot`](pymath.dot).
 
 - This is the **active** rotation of the vector, `q * v * q⁻¹`: the vector moves while the coordinate frame stays fixed. To rotate the frame instead (passive rotation), pass [`pymath.invert_quat(q)`](pymath.invert_quat).
 - For a unit quaternion this preserves the distance of `v` from the center.

@@ -6,7 +6,7 @@ The mantle faces are the strips of material that lie between the original polygo
 
 `pygeo.offset_polygon_ex` extends [`pygeo.offset_polygon`](pygeo.offset_polygon) by accepting a multi-loop input (e.g. outer boundary plus holes) and arc segment descriptions in the same format as [`pytha.create_polygon_ex`](pytha.create_polygon_ex). Arc segments are tessellated internally before the offset is computed.
 
-Internally `pygeo.offset_polygon_ex` is implemented on top of PYTHA's median-axis-based parallel-offset algorithm, so it handles short edges, self-intersection collapse and similar degeneracies cleanly.
+Like [`pygeo.offset_polygon`](pygeo.offset_polygon), it handles short edges, self-intersection collapse and similar degeneracies cleanly.
 
 ```lua
 offset_loops, mantle_faces = pygeo.offset_polygon_ex(

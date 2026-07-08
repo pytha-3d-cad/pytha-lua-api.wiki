@@ -26,7 +26,7 @@ Field | Type | Description
 
 ### Notes:
 
-- The chains are returned in the order found by the internal edge-ordering routine.
+- The order in which chains are returned is not guaranteed.
 - For a closed chain, the first point is not duplicated as the last point.
 
 ### Version Support:

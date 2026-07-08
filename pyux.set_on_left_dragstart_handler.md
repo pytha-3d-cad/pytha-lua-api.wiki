@@ -33,9 +33,9 @@ This handler is specific to the current modal environment / dialog and can only 
 In order to retreive `on_left_dragmove` and `on_left_dragend` events, the `on_left_dragstart` handler has to be set.
 
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also

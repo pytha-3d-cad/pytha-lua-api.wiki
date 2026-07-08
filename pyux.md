@@ -31,7 +31,6 @@ The `pyux.*` api functions allow the interaction of the user with objects in the
 - [`pyux.set_on_left_dragmove_handler`](pyux.set_on_left_dragmove_handler)
 - [`pyux.set_on_left_dragend_handler`](pyux.set_on_left_dragend_handler)
 
-- [`pyux.set_on_arrow_left_handler`](pyux.set_on_arrow_left_handler)
 - [`pyux.set_on_arrow_right_handler`](pyux.set_on_arrow_right_handler)
 - [`pyux.set_on_arrow_up_handler`](pyux.set_on_arrow_up_handler)
 - [`pyux.set_on_arrow_down_handler`](pyux.set_on_arrow_down_handler)

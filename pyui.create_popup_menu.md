@@ -19,9 +19,9 @@ Each popup menu `item` is represented by a table with the following options:
 `item.submenu` | `{item1, ...}` | A table containing the list of submenu items. It has the same structure as `item_table`
 `options.handler` | `function` | A lua function that is invoked when clicking the item.
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 ## See also
 [Control Gallery](pyui-control-gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list)

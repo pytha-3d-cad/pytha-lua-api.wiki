@@ -30,8 +30,8 @@ The resulting handle carries the [access level](pytha-Path-Handles) that matches
 ```lua
 local folder = pyui.select_folder("full", "recursive", "Choose an export folder")
 if folder then
-	local target = folder:append_path("export.pyo")
-	pytha.export_pyo(target, my_group)
+	local target = folder:append_path("report.txt")
+	pyio.write_lines(target, {"# Export report", "Parts exported: 3"})
 else
 	pyui.alert("No folder was selected.")
 end
@@ -43,4 +43,4 @@ Minimum PYTHA Version: **V26**
 
 ## See also:
 
-[pyui](pyui), [Path Handles](pytha-Path-Handles), [pyio.append_path](pyio.append_path), [pyio.list_folder](pyio.list_folder)
+[pyui](pyui), [Path Handles](pytha-Path-Handles), [pyio.write_lines](pyio.write_lines), [pyio.append_path](pyio.append_path), [pyio.list_folder](pyio.list_folder)

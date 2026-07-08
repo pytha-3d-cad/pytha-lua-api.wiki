@@ -18,7 +18,7 @@ Type | Description
 ### Notes:
 - `A` must be square in all of its dimensions, otherwise an error is raised.
 - Only the diagonal entries are read; the rest of the tensor is never accessed. Missing entries read as `0`.
-- The diagonal is summed with Kahan compensated summation for better accuracy on large tensors.
+- The diagonal is summed with high numerical accuracy, even for large tensors.
 
 ### Example:
 

@@ -18,9 +18,9 @@ Parameter | Type | Description
 To remove the highlight line use [pyux.clear_highlights](pyux.clear_highlights).
 
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also:

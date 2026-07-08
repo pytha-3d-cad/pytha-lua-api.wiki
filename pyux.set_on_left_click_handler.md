@@ -30,9 +30,9 @@ function on_click_handler(info)
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also

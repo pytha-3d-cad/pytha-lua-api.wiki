@@ -19,9 +19,9 @@ After this call, no more timer events will be dispatched to the timer handler un
 For backwards compatibility (deprecated): if nil is passed instead of `timer_token`, any one registered timer is stopped.
 
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also

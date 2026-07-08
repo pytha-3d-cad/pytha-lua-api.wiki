@@ -3,7 +3,7 @@ Opens a `.pyo` file as a new project.
 Similar to the `File-> Open` function in the PYTHA user interface.
 
 ```lua
-pytha.import_pyo(file) 
+pytha.open_pyo(file) 
 ```
 
 Parameter | Type | Description

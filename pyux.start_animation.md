@@ -12,9 +12,9 @@ To stop or interrupt an animation, use `pyux.stop_animation`.
 
 Animations are only valid for the current modal scope and are automatically stopped when the modal scope ends.
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also

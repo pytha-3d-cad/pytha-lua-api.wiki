@@ -42,7 +42,7 @@ The function creates a section that can be inserted on a plot page.
 
 If `elements` resolves to an empty part selection, all model parts are used.
 
-If `position` is given, the section plane is positioned through that point. Otherwise the default position prepared by the internal section logic is used.
+If `position` is given, the section plane is positioned through that point. Otherwise a default position is used.
 
 If `name` is omitted, an automatic section name is generated.
 

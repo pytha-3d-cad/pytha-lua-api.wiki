@@ -41,9 +41,9 @@ Use [`pyux.start_timer`](pyux.start_timer) to start the timer and pass the `time
 To create fluid animations in 3D space, [animations](pyux.set_animation_handler) should be preferred! Their frequency is automatically adjusted to the capabilities of the user system.
 
 
-## Version requirements
+### Version Support:
 
-This function is available in **V26** and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also

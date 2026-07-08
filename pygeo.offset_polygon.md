@@ -4,7 +4,7 @@ This function is located in the `pygeo` module.
 
 The mantle faces are the strips of material that lie between the original polygon boundary and the offset boundary, with their ends mitered along the angle bisectors of the original corners. They are useful for constructing frames, ribbed structures or any other geometry that requires the connecting material between an inset and its source.
 
-Internally `pygeo.offset_polygon` is implemented on top of PYTHA's median-axis-based parallel-offset algorithm, so it handles short edges, self-intersection collapse and similar degeneracies cleanly without the spike artefacts that a naive per-vertex bisector offset would produce.
+`pygeo.offset_polygon` handles short edges, self-intersection collapse and similar degeneracies cleanly, without spike artefacts at sharp or short-edge corners.
 
 ```lua
 offset_loops, mantle_faces = pygeo.offset_polygon(points, distance)

@@ -33,6 +33,9 @@ These are the global forms of the [path handle](pytha-Path-Handles) methods of t
 - [`pyio.get_plugin_folder_path`](pyio.get_plugin_folder_path)
 - [`pyio.get_scratch_folder_path`](pyio.get_scratch_folder_path)
 
+## Materials:
+- [`pyio.list_materials`](pyio.list_materials)
+
 ### Note
 Access to the file system is by design limited in the context of PYTHA plugins. File system paths are only made available through opaque handles ("path handle") and even for those, only limited file management functionality is provided.
 

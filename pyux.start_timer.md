@@ -23,9 +23,9 @@ Successive timer events may coalesce if the timer period is very short.
 For backwards compatibility (deprecated): if no `timer_token` is passed, any one registered timer is started.
 
 
-## Version requirements
+### Version Support:
 
-This function is available in V26 and above.
+Minimum PYTHA Version: **V26**
 
 
 ## See also
