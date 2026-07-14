@@ -87,6 +87,7 @@ The `pymath` namespace evaluates Bézier curves from their control points (scala
 
 - [`pymath.eval_bezier`](pymath.eval_bezier) — the curve point at a parameter `t`
 - [`pymath.eval_bezier_deriv`](pymath.eval_bezier_deriv) — the curve derivative (tangent) at `t`
+- [`pymath.interpolate_cubic`](pymath.interpolate_cubic) — a smooth cubic curve through a list of points, as Bézier segments
 
 
 ## See also:
