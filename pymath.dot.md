@@ -9,7 +9,7 @@ result = pymath.dot(a, b, a_axis , b_axis)
 Parameter | Type | Description
 ---|---|---
 `a` | tensor | Left vector, matrix or tensor
-`b` | tensor | Reft vector, matrix or tensor
+`b` | tensor | Right vector, matrix or tensor
 `a_axis` | `integer` | 1-based position of the index of a that is contracted (summed over). Default: normal vector / matrix multiplication (last axis)
 `b_axis` | `integer` | 1-based position of the index of a that is contracted (summed over). Default: normal vector / matrix multiplication (first axis)
 
