@@ -20,6 +20,8 @@ Even higher tensors may be formed as arrays of lower tensors (with the lower ind
 - [`pymath.transpose`](pymath.transpose)
 - [`pymath.inverse`](pymath.inverse)
 - [`pymath.solve_linear`](pymath.solve_linear)
+- [`pymath.least_squares`](pymath.least_squares)
+- [`pymath.least_squares_box_constrained`](pymath.least_squares_box_constrained)
 - [`pymath.determinant`](pymath.determinant)
 - [`pymath.identity`](pymath.identity)
 - [`pymath.trace`](pymath.trace)

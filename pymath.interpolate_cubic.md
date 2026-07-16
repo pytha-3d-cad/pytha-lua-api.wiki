@@ -1,7 +1,7 @@
 Interpolates a smooth cubic curve (B-Spline) through a list of points, returned as cubic Bézier segments.
 
 ```lua
-pymath.interpolate_cubic(type, points [, start_tangent, end_tangent])
+pymath.interpolate_cubic(type, points [, start_tangent, end_tangent, knot_spans])
 ```
 
 Parameter | Type | Description
@@ -10,6 +10,7 @@ Parameter | Type | Description
 `points` | list of points | Array of points to interpolate. Each point can be either an array of length d for d-dimensional space or a number in 1D.
 `start_tangent` | point *(optional)* | For an `"open"` curve only, the tangent direction at the first point — the same shape as a point
 `end_tangent` | point *(optional)* | For an `"open"` curve only, the tangent direction at the last point.
+`knot_spans` | list of numbers *(optional)* | The parameter interval of each segment, replacing the default chord-length spacing: `n` positive numbers for `"closed"`, `n - 1` for `"open"`. 
 
 ### Return value
 Type | Description
@@ -21,7 +22,8 @@ Type | Description
 - Each group of four consecutive control points is a cubic Bézier segment that can be passed straight to [`pymath.eval_bezier`](pymath.eval_bezier).
 - For `"closed"`, give the distinct vertices — do not repeat the first point at the end.
 - `start_tangent` / `end_tangent` are only allowed for an `"open"` curve; passing one with `"closed"` raises an error. Without them the curve leaves its endpoints with a zero derivative. Only the direction is used — the tangent's length is ignored.
-- `nil` is returned when two consecutive points coincide.
+- Without `knot_spans`, `nil` is returned when two consecutive points coincide. With `knot_spans`, coincident points are allowed (the spacing no longer comes from the point positions); `nil` is returned instead if any span is not positive.
+- Explicit knot spans are useful to construct an interpolating function from given function values f(x_i) (the spans are the differences of the consecutive x_i)
 
 ### Example:
 
@@ -40,6 +42,12 @@ local cp2 = pymath.interpolate_cubic("open", pts, {1, 0}, {0, 1})
 -- 1-D points as a flat list of numbers -> a flat list of numbers back
 local y = pymath.interpolate_cubic("open", {0, 1, 3, 4})
 -- #y == 10, y[1] == 0, y[4] == 1, y[7] == 3, y[10] == 4  (all plain numbers)
+
+-- interpolate function values y = f(x) over non-uniform x, using the x-gaps as knot spans
+local xs = {0, 1, 2, 4}          -- sample positions (may be non-uniform)
+local ys = {0, 1, 1, 0}          -- function values (repeats are fine here)
+local spans = {1, 1, 2}          -- xs[i+1] - xs[i]  (n - 1 spans for "open")
+local fy = pymath.interpolate_cubic("open", ys, nil, nil, spans)
 ```
 
 ### Version Support:
