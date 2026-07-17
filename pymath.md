@@ -15,6 +15,11 @@ with its layout as printed.
 
 Even higher tensors may be formed as arrays of lower tensors (with the lower indices to the right)
 
+### Vector Geometry
+- [`pymath.cross`](pymath.cross) — cross product of two 3-vectors
+- [`pymath.length`](pymath.length) — length of a vector, or the distance between two points
+- [`pymath.normalize`](pymath.normalize) — scale a vector to unit length
+
 ### Basic Linear Algebra
 - [`pymath.dot`](pymath.dot)
 - [`pymath.transpose`](pymath.transpose)
@@ -22,6 +27,7 @@ Even higher tensors may be formed as arrays of lower tensors (with the lower ind
 - [`pymath.identity`](pymath.identity)
 - [`pymath.trace`](pymath.trace)
 - [`pymath.inverse`](pymath.inverse)
+
 
 ### Inplace variants
 For matrices or arrays-of-vectors, the Lua representation required a large number of tables. For enhanced performance, `*_inplace` variants are provided where applicable, that write the result back into the first parameter. 
@@ -86,6 +92,12 @@ Bezier curves are a versatile tool to represent spatial splines and for interpol
 - [`pymath.eval_bezier_deriv`](pymath.eval_bezier_deriv) — the curve derivative (tangent) at `t`
 - [`pymath.interpolate_cubic`](pymath.interpolate_cubic) — a smooth cubic curve through a list of points, as Bézier segments
 
+
+## Interpolation and Clamping
+
+- [`pymath.interpolate_linear`](pymath.interpolate_linear) — linear interpolation `v + (w - v) * t` between two numbers or vectors
+- [`pymath.clamp`](pymath.clamp) — clamp a number or vector into an interval (default `[0, 1]`)
+- [`pymath.smooth_step`](pymath.smooth_step) — smooth 0-to-1 ramp over an interval (numbers only)
 
 ## See also:
 [Math functions](Math-functions)
