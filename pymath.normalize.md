@@ -1,7 +1,7 @@
 Returns the given vector scaled to unit length, or `nil` if the vector is too short to normalize reliably.
 
 ```lua
-u = pymath.normalize(v [, threshold])
+u, len = pymath.normalize(v [, threshold])
 ```
 
 Parameter | Type | Description
@@ -13,6 +13,7 @@ Parameter | Type | Description
 Type | Description
 ---|---
 `u` | A new vector `v / |v|` of the same dimension, or `nil` if the length of `v` is not above the threshold.
+`len` | The original length of `v` (only on success).
 
 ### Notes:
 - `v` is not modified.
@@ -24,8 +25,8 @@ Type | Description
 ### Example:
 
 ```lua
-local dir = pymath.normalize({3, 4})
--- dir == {0.6, 0.8}
+local dir, len = pymath.normalize({3, 4})
+-- dir == {0.6, 0.8}, len == 5.0
 
 pymath.normalize({0, 0, 0})
 -- nil                          -- the zero vector cannot be normalized
@@ -40,4 +41,4 @@ Minimum PYTHA Version: **V27**
 
 ### See also:
 
-[pymath](pymath), [pymath.length](pymath.length), [pymath.cross](pymath.cross)
+[pymath](pymath), [pymath.normalize_inplace](pymath.normalize_inplace), [pymath.length](pymath.length), [pymath.cross](pymath.cross)

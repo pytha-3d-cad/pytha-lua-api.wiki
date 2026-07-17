@@ -34,6 +34,7 @@ For matrices or arrays-of-vectors, the Lua representation required a large numbe
 
 - [`pymath.dot_inplace`](pymath.dot_inplace)
 - [`pymath.transpose_inplace`](pymath.transpose_inplace)
+- [`pymath.normalize_inplace`](pymath.normalize_inplace)
 
 ### Linear systems
 
