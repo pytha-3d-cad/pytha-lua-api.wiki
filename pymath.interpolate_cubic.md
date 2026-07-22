@@ -21,9 +21,9 @@ Type | Description
 - The curve passes through every input point: control point `3 * k + 1` equals input point `k + 1`.
 - Each group of four consecutive control points is a cubic Bézier segment that can be passed straight to [`pymath.eval_bezier`](pymath.eval_bezier).
 - For `"closed"`, give the distinct vertices — do not repeat the first point at the end.
-- `start_tangent` / `end_tangent` are only allowed for an `"open"` curve; passing one with `"closed"` raises an error. Without them the curve leaves its endpoints with a zero derivative. Only the direction is used — the tangent's length is ignored.
+- `start_tangent` / `end_tangent` are only relevant for an `"open"` curve; passing one with `"closed"` raises an error. Without them endpoints will receive a zero derivative. Without `knot_spans` only the direction is used — the tangent's length is ignored. With explicit `knot_spans` the tangent is the exact end derivative `dp/dt` and its magnitude is honored.
 - Without `knot_spans`, `nil` is returned when two consecutive points coincide. With `knot_spans`, coincident points are allowed (the spacing no longer comes from the point positions); `nil` is returned instead if any span is not positive.
-- Explicit knot spans are useful to construct an interpolating function from given function values f(x_i) (the spans are the differences of the consecutive x_i)
+- Explicit knot spans are useful to construct an interpolating function from given function values f(x_i) (the spans are the differences of the consecutive x_i). In this case, the end tangents can be used to specify explicitly f'(x_1) and f'(x_n).
 
 ### Example:
 
