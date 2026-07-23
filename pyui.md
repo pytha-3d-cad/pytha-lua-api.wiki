@@ -8,6 +8,8 @@ A full list of functions can be found in the sidebar on the right. Some importan
 - [pyui.set_window_title](pyui.set_window_title)
 - [pyui.create_label](pyui.create_label)
 - [pyui.select_folder](pyui.select_folder)
+- [pyui.select_open_file](pyui.select_open_file)
+- [pyui.select_save_file](pyui.select_save_file)
 
 ## See also
 [pytha](pytha)
