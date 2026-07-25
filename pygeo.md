@@ -4,13 +4,17 @@ These functions operate on geometric loop or chain data and return cleaned or mo
 
 Currently available functions:
 
+- [`pygeo.is_in_polygon`](pygeo.is_in_polygon)
+- [`pygeo.is_on_polygon_boundary`](pygeo.is_on_polygon_boundary)
 - [`pygeo.clean_polygon_2d`](pygeo.clean_polygon_2d)
 - [`pygeo.clean_polygon_2d_ex`](pygeo.clean_polygon_2d_ex)
 - [`pygeo.offset_polyline`](pygeo.offset_polyline)
 - [`pygeo.offset_polyline_ex`](pygeo.offset_polyline_ex)
 - [`pygeo.offset_polygon`](pygeo.offset_polygon)
 - [`pygeo.offset_polygon_ex`](pygeo.offset_polygon_ex)
+
 - [`pygeo.create_triangulation`](pygeo.create_triangulation)
+
 
 ## Notes
 
@@ -27,6 +31,11 @@ The offset functions can be used to:
 - offset open or closed polyline chains by a given distance
 - control the treatment of convex corners (sharp, rounded, chamfer)
 - produce either plain point lists or chains with reconstructed arc segments
+
+The point-test functions can be used to:
+
+- test whether a point lies inside a polygon via its winding number
+- test whether a point lies on a polygon boundary within a tolerance
 
 The returned loop orientation follows the usual convention:
 
