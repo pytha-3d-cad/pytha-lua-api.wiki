@@ -45,6 +45,15 @@ For matrices or arrays-of-vectors, the Lua representation required a large numbe
 - [`pymath.least_squares`](pymath.least_squares)
 - [`pymath.least_squares_box_constrained`](pymath.least_squares_box_constrained)
 
+## Root finding
+
+Polynomial coefficients are given in **descending** power order, the order in which the polynomial is written down: `{1, -3, 2}` is `x² - 3x + 2`.
+
+- [`pymath.solve_quadratic`](pymath.solve_quadratic) — the two real roots of `a x² + b x + c`, as separate return values
+- [`pymath.solve_polynomial`](pymath.solve_polynomial) — the real roots of a polynomial of arbitrary degree, as an array
+
+Both handle degenerate input (vanishing leading coefficients) gracefully and take an optional tolerance controlling whether a barely-touching or barely-complex root pair still counts as real.
+
 ## Rotations
 
 ### Rotation Matrices

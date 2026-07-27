@@ -23,8 +23,8 @@ Type | Description
 ### Notes:
 
 - The triangulation covers the convex hull of `points`. If the result must be restricted to a polygonal region with holes, filter the returned triangles against the region after the call.
-- Constraint edges may reference any pair of points; they are not restricted to a closed outline. Multiple boundary loops can be passed together to triangulate regions with holes.
-- Duplicate or near-duplicate points cause the triangulation to fail.
+- Constraint edges may reference any pair of points; they are not restricted to a closed outline. Multiple boundary loops can be passed together to triangulate regions with holes. Constaint edges may, however, not intersect.
+- Duplicate points cause the triangulation to fail.
 - The function operates on 2D coordinates in the `u/v` plane only. To work in 3D, project the points into a local plane using [`push_local_coordinates`](pytha.push_local_coordinates) and lift the result back afterwards.
 
 ### Example:
