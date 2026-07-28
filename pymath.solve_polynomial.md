@@ -22,9 +22,9 @@ Type | Description
 `roots` | A new array of the real roots in **ascending** order. Empty if the polynomial has no real root in the interval.
 
 ### Notes:
-- The degree follows from the number of coefficients, so `{1, -3, 2}` is the quadratic `x² - 3x + 2`. Passing three coefficients gives exactly the roots of [`pymath.solve_quadratic`](pymath.solve_quadratic) with the same arguments, only as a sorted array.
+- The degree follows from the number of coefficients, so `{1, -3, 2}` is the quadratic `x² - 3x + 2`. Passing three coefficients gives the same roots as [`pymath.solve_quadratic`](pymath.solve_quadratic) with the same arguments, as a sorted array — except that a double root appears only once here, while `solve_quadratic` returns it twice.
 - Leading zeros simply lower the degree, so a padded array such as `{0, 0, 1, -2}` is solved as the linear polynomial `x - 2`. This makes it safe to build coefficient arrays of a fixed length.
-- Each root is reported once, except that a root of even multiplicity (where the curve touches the axis without crossing it) may appear as two near-identical entries.
+- Each root is reported once, whatever its multiplicity, so the length of the result is not the degree. At higher degrees a root of even multiplicity may still surface as two near-identical entries.
 - A root lying exactly on a `min` or `max` bound you specified may or may not be reported. Widen the interval slightly if a boundary root matters.
 - The constant polynomial and the identically zero polynomial both return an empty array — in the latter case every number is a root, so there is nothing discrete to report.
 - The degree is limited to 64. Note that root finding from coefficients becomes numerically delicate well before that, so prefer the lowest degree that describes your problem.
@@ -46,7 +46,7 @@ local q = pymath.solve_polynomial({1, -3, 2})         -- x² - 3x + 2
 -- q ≈ {1, 2}                                         -- same roots as solve_quadratic(1, -3, 2)
 
 local t = pymath.solve_polynomial({1, -2, 1})         -- x² - 2x + 1, touches the axis
--- t ≈ {1, 1}                                         -- double root
+-- t ≈ {1}                                            -- double root, reported once
 
 local n = pymath.solve_polynomial({1, 0, 1})          -- x² + 1
 -- n == {}                                            -- no real root
