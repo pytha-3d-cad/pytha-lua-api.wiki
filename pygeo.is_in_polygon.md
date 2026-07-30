@@ -13,7 +13,7 @@ Parameter | Type | Description
 
 ### Return value
 Return | Type | Description
----|---
+---|---|---
 `inside` | `boolean` | `true` if the point lies inside the polygon (positive winding number).
 `winding` | `integer` | The winding number of the polygon around the test point.
 
