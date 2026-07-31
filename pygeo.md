@@ -1,6 +1,6 @@
-The `pygeo.*` api functions contain geometry-processing helpers for 2D polygonal data.
+The `pygeo.*` api functions contain geometry-processing helpers for 2D polygonal data and for coordinate lists.
 
-These functions operate on geometric loop or chain data and return cleaned or modified loops. They do not create PYTHA parts themselves.
+These functions operate on geometric loop, chain or point data and return cleaned or modified results. They do not create PYTHA parts themselves.
 
 Currently available functions:
 
@@ -14,6 +14,7 @@ Currently available functions:
 - [`pygeo.offset_polygon_ex`](pygeo.offset_polygon_ex)
 
 - [`pygeo.create_triangulation`](pygeo.create_triangulation)
+- [`pygeo.find_duplicate_coordinates`](pygeo.find_duplicate_coordinates)
 
 
 ## Notes
@@ -36,6 +37,7 @@ The point-test functions can be used to:
 
 - test whether a point lies inside a polygon via its winding number
 - test whether a point lies on a polygon boundary within a tolerance
+- detect coordinates that coincide within a tolerance, so that they can be merged
 
 The returned loop orientation follows the usual convention:
 
