@@ -23,4 +23,4 @@ This function is especially useful for mouse dragging to determine an interactiv
 
 
 ## See also
-[pyux](pyux), [identify_part](pyux.identify_part), [identify_coordinate](pyux.identify_coordinate), [identify_point_on_plane](pyux.identify_point_on_plane), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler)
+[pyux](pyux), [identify_part](pyux.identify_part), [identify_coordinate](pyux.identify_coordinate), [identify_coordinate_on_plane](pyux.identify_coordinate_on_plane), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler)

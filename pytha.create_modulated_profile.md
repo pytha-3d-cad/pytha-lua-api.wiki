@@ -1,4 +1,4 @@
-Creates a modulated profile in PYTHA as new part. It uses an element handle to a face-part (e.g. a [poly_face](pytha.create_poly_face)) as its base cross section and a 2D modulation curve as the profile cross section.
+Creates a modulated profile in PYTHA as new part. It uses an element handle to a face-part (e.g. a [polygon](pytha.create_polygon)) as its base cross section and a 2D modulation curve as the profile cross section.
 
 Similar to the modulated profile variant in the PYTHA user interface.
 
@@ -69,4 +69,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [create_profile](pytha.create_profile), [create_poly_face](pytha.create_poly_face), [create_sweep](pytha.create_sweep)
+[pytha](pytha), [element handles](pytha-Element-Handles), [create_profile](pytha.create_profile), [create_polygon](pytha.create_polygon), [create_sweep](pytha.create_sweep)

@@ -24,4 +24,4 @@ Each popup menu `item` is represented by a table with the following options:
 Minimum PYTHA Version: **V26**
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list)
+[Control Gallery](pyui-Control-Gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list)

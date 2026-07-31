@@ -20,8 +20,8 @@ Type | Description
 
 ### Remarks
 
-This function will open a project including all of its presets, such as plot sheets and pen and layer settings, discarding the current project. In contrast, [import_pyo](pyux.import_pyo) will import a file into the current project, but will not overwrite the presets.
+This function will open a project including all of its presets, such as plot sheets and pen and layer settings, discarding the current project. In contrast, [import_pyo](pytha.import_pyo) will import a file into the current project, but will not overwrite the presets.
 
 ### See also:
 
-[pytha](pytha), [import_pyo](pyux.import_pyo), [select_pyo](pyux.select_pyo), [list_pyos](pyux.list_pyos)
+[pytha](pytha), [import_pyo](pytha.import_pyo), [select_pyo](pyux.select_pyo), [list_pyos](pyux.list_pyos)

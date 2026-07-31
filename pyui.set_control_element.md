@@ -19,4 +19,4 @@ None
 If the path refers to a material file, the material contained in it is loaded and shown by the control.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [Path Handles](pytha-Path-Handles), [pyui.select_folder](pyui.select_folder)
+[Control Gallery](pyui-Control-Gallery), [Path Handles](pytha-Path-Handles), [pyui.select_folder](pyui.select_folder)

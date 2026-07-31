@@ -22,4 +22,4 @@ Type | Description
 When the user changes the text in the control, the [on_change handler](pyui.set_on_change_handler) is called.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler), [create_text_display](pyui.create_text_display), [create_label](pyui.create_label)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler), [create_text_display](pyui.create_text_display), [create_label](pyui.create_label)

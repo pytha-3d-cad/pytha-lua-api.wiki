@@ -23,4 +23,4 @@ When the user changes the text in the control, the [on_change handler](pyui.set_
 By default the range of the spin button is set from 1 to 100. To change this range use [set_control_range](pyui.set_control_range).
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_control_range](pyui.set_control_range), [set_on_change_handler](pyui.set_on_change_handler), [create_text_display](pyui.create_text_display), [create_label](pyui.create_label)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [set_control_range](pyui.set_control_range), [set_on_change_handler](pyui.set_on_change_handler), [create_text_display](pyui.create_text_display), [create_label](pyui.create_label)

@@ -15,4 +15,4 @@ control:hide_control([visibility])
 None
 
 ## See also
-[Control Gallery](pyui-control-gallery), [show_control](pyui.show_control), [enable_control](pyui.enable_control), [disable_control](pyui.disable_control), [delete_control](pyui.delete_control)
+[Control Gallery](pyui-Control-Gallery), [show_control](pyui.show_control), [enable_control](pyui.enable_control), [disable_control](pyui.disable_control), [delete_control](pyui.delete_control)

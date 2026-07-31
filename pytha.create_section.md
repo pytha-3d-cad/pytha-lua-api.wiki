@@ -25,6 +25,7 @@ Property | Type | Description
 `angle` | `number` | Additional section angle to rotate the plane around.
 `rotation` | `number` | Rotation of the section representation in 90° steps
 `name` | `string` | Section name
+`target` | `string` | `"plot"` (default): the section is only shown on the plot sheet. `"model_plot"`: the section is also shown in the model area. (Requires PYTHA V27 or later.)
 
 ### Example:
 
@@ -45,6 +46,8 @@ If `elements` resolves to an empty part selection, all model parts are used.
 If `position` is given, the section plane is positioned through that point. Otherwise a default position is used.
 
 If `name` is omitted, an automatic section name is generated.
+
+By default (`target = "plot"`) the section geometry is only visible once inserted on a plot sheet. With `target = "model_plot"` the section is also shown directly in the model area.
 
 The function returns a section handle.
 

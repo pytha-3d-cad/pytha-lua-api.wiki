@@ -1,4 +1,4 @@
-Creates a straight or rounded profile in PYTHA as new part. It uses an element handle to a face-part (e.g. a [poly_face](pytha.create_poly_face)) as its cross section.
+Creates a straight or rounded profile in PYTHA as new part. It uses an element handle to a face-part (e.g. a [polygon](pytha.create_polygon)) as its cross section.
 
 Similar to the `Parts -> Profile` function in the PYTHA user interface.
 

@@ -25,8 +25,8 @@ pytha.create_material(name [,options])
 | `refractive_index` | `number` | Index of refraction (e.g. 1.5 for glass). |
 | `glossiness` | `number` | Gloss sharpness `[0, 1]` (0 = matte, 1 = mirror). |
 | `roughness` | `number` | Surface micro-roughness `[0, 1]` (physically based; higher values broaden the specular lobe). |
-| `texture` | `string` or `file_handle` | Path to a diffuse texture image (any format PYTHA supports, e.g. PNG, JPG). Accepts a raw path string or a file handle returned by [`pyux.select_file`](pyux.select_file). |
-| `bump` | `string` or `file_handle` | Path to a bump/normal map image. Same format rules as `texture`. |
+| `texture` | `path handle` | Diffuse texture image (any format PYTHA supports, e.g. PNG, JPG). Takes a [path handle](pytha-Path-Handles), e.g. from [`pyio.get_plugin_folder_path`](pyio.get_plugin_folder_path) or [`pyux.get_library_handle`](pyux.get_library_handle). Raw path strings are not accepted. |
+| `bump` | `path handle` | Bump/normal map image. Same rules as `texture`. |
 | `texture_mapping` | `string` | Texture projection mode: `"flat"` (default), `"sphere"`, `"cylinder"`, or `"none"`. |
 | `texture_repeat` | `{u, v}` | Texture repeat distance in mm: `{width, height}` of one tile. |
 | `hidden` | `boolean` | `true` hides the material in the material library UI. |
@@ -40,7 +40,7 @@ pytha.create_material(name [,options])
 
 **Notes:**
 
-- The returned handle is a first-class element handle: [`get_element_type`](pytha.get_element_type) returns `"material"`, handles can be compared with `==`, and [`get_element_own_pid`](pytha.get_element_own_pid) returns its persistent ID.
+- The returned handle is a first-class element handle: [`get_element_type`](pytha.get_element_type) returns `"material"`, handles can be compared with `==`.
 - Material names must be unique within the document. If a material with the given name already exists, use [`find_material`](pytha.find_material) to retrieve its handle instead of creating a duplicate.
 - This function requires modify access and cannot be called from a read-only context.
 
@@ -58,7 +58,7 @@ local brass = pytha.create_material("Messing", {
     update_thumbnail = true,
 })
 
-local part = pytha.create_box(50, 30, 10)
+local part = pytha.create_block(50, 30, 10)
 pytha.set_element_material(part, brass)
 ```
 
@@ -75,19 +75,17 @@ local r = pytha.get_element_attribute(brass, "reflective")  -- returns number
 local c = pytha.get_element_attribute(brass, "color")       -- returns {r, g, b}
 ```
 
-Create a material with a texture picked interactively:
+Create a material with a texture shipped in the plugin folder:
 
 ```lua
-local tex = pyux.select_file(".png")
-if tex then
-    local wood = pytha.create_material("Eiche", {
-        texture         = tex,
-        texture_mapping = "flat",
-        texture_repeat  = { 600, 600 },
-        update_thumbnail = true,
-    })
-    pytha.set_element_material(part, wood)
-end
+local tex = pyio.get_plugin_folder_path("resource/textures/oak.png")
+local wood = pytha.create_material("Eiche", {
+    texture          = tex,
+    texture_mapping  = "flat",
+    texture_repeat   = { 600, 600 },
+    update_thumbnail = true,
+})
+pytha.set_element_material(part, wood)
 ```
 
 Rename a material:
@@ -102,4 +100,4 @@ Minimum PYTHA Version: **V27**
 
 **See also:**
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [find_material](pytha.find_material), [enumerate_materials](pytha.enumerate_materials), [get_element_material](pytha.get_element_material), [set_element_material](pytha.set_element_material), [set_element_attributes](pytha.set_element_attributes), [get_element_attribute](pytha.get_element_attribute), [set_element_name](pytha.set_element_name)
+[pytha](pytha), [element handles](pytha-Element-Handles), [path handles](pytha-Path-Handles), [find_material](pytha.find_material), [enumerate_materials](pytha.enumerate_materials), [get_element_material](pytha.get_element_material), [set_element_material](pytha.set_element_material), [set_element_attributes](pytha.set_element_attributes), [get_element_attribute](pytha.get_element_attribute), [set_element_name](pytha.set_element_name)

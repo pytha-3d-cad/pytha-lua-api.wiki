@@ -21,4 +21,4 @@ The list values can contain comments separated by a semicolon `;`. These comment
 
 ### See also:
 
-[pytha](pytha), [Attribute ID](pytha-Attributes), [Attribute ID](pytha-Attributes), [Element handles](pytha-Element-Handles), [set_element_attribute](pytha.set_element_attribute), [get_element_attribute](pytha.get_element_attribute)
+[pytha](pytha), [Attribute ID](pytha-Attributes), [Attribute ID](pytha-Attributes), [Element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [get_element_attribute](pytha.get_element_attribute)

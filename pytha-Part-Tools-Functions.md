@@ -16,7 +16,16 @@ Boolean Intersection | [`boole_part_intersection`](pytha.boole_part_intersection
 Boolean Template| [`boole_part_template`](pytha.boole_part_template)
 Cutting Plane | [`cut_element`](pytha.cut_element)
 Faces to Part | [`merge_parts`](pytha.merge_parts)
+Silhouette | [`create_silhouette`](pytha.create_silhouette)
+Cross-section face | [`create_part_section`](pytha.create_part_section)
 Quick Action | [`run_action`](pytha.run_action)
+
+### Analysis:
+
+| Purpose | Lua Api Function |
+|----|----|
+Compute the silhouette (outline) of a part as 2D loops | [`analyze_part_silhouette`](pytha.analyze_part_silhouette)
+Compute the cross-section of a plane-cut part as 2D loops | [`analyze_part_section`](pytha.analyze_part_section)
 
 
 ## See also:

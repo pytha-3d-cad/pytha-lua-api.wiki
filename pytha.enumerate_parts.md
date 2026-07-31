@@ -12,4 +12,4 @@ for part in pytha.enumerate_parts() do
 end
 ```
 
-where `part` is an [`element handle`](pytha-Element-Handle).
+where `part` is an [`element handle`](pytha-Element-Handles).

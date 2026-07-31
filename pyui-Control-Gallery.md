@@ -40,4 +40,4 @@ To activate/deactivate a control (display it greyed out), use [`enable_control`]
 Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization/ translation](pyui-Localization-and-Translation)!
 
 ## See also
-[First Dialog](pyui-first-dialog), [Dialog Layout](pyui-dialog-layout), [Localization](pyui-Localization-and-Translation), [pyui](pyui)
+[First Dialog](pyui-First-Dialog), [Dialog Layout](pyui-Dialog-Layout), [Localization](pyui-Localization-and-Translation), [pyui](pyui)

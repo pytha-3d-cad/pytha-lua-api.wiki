@@ -22,4 +22,4 @@ Type | Description
 There is no on_click handler for the Cancel-button!
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [create_ok_button](pyui.create_ok_button), [create_button](pyui.create_button)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [create_ok_button](pyui.create_ok_button), [create_button](pyui.create_button)

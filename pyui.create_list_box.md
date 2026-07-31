@@ -30,4 +30,4 @@ When the user changes the selected option of a list box, the [on_change handler]
 Minimum PYTHA Version: **V26**
 
 ## See also
-[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [reset_content](pyui.reset_content), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_radio_button](pyui.create_radio_button), [create_align](pyui.create_align), [create_empty](pyui.create_empty)
+[Control Gallery](pyui-Control-Gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [reset_content](pyui.reset_content), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_radio_button](pyui.create_radio_button), [create_align](pyui.create_align), [create_empty](pyui.create_empty)

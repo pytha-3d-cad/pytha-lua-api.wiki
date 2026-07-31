@@ -22,4 +22,4 @@ Note that the return value is a `control_handle` for the end of the group and di
 There are no group-related events.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [create_group_box](pyui.create_group_box), [create_foldable_group_box](pyui.create_foldable_group_box), [set_control_text](pyui.set_control_text), [create_scrollable_box](pyui.create_scrollable_box)
+[Control Gallery](pyui-Control-Gallery), [create_group_box](pyui.create_group_box), [create_foldable_group_box](pyui.create_foldable_group_box), [set_control_text](pyui.set_control_text), [create_scrollable_group_box](pyui.create_scrollable_group_box)

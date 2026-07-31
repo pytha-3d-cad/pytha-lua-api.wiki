@@ -18,4 +18,4 @@ Type | Description
 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [create_empty](pyui.create_empty)
+[Control Gallery](pyui-Control-Gallery), [create_empty](pyui.create_empty)

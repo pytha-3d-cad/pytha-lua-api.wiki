@@ -22,4 +22,4 @@ Type | Description
 Use [`set_control_text`](pyui.set_control_text) to change the caption text later.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [create_label](pyui.create_label), [create_standalone_label](pyui.create_standalone_label), [create_group_box](pyui.create_group_box)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [create_label](pyui.create_label), [create_standalone_label](pyui.create_standalone_label), [create_group_box](pyui.create_group_box)

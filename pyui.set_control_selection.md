@@ -19,4 +19,4 @@ None
 The on_change handler is not invoked when the index is changed programmatically with this function.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler), [create_text_box](pyui.create_text_box), [create_label](pyui.create_label)
+[Control Gallery](pyui-Control-Gallery), [insert_control_item](pyui.insert_control_item), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler), [create_text_box](pyui.create_text_box), [create_label](pyui.create_label)

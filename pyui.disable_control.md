@@ -15,4 +15,4 @@ control:disable_control([enabled])
 None
 
 ## See also
-[Control Gallery](pyui-control-gallery), [enable_control](pyui.enable_control), [show_control](pyui.show_control), [hide_control](pyui.hide_control), [set_control_text](pyui.set_control_text)
+[Control Gallery](pyui-Control-Gallery), [enable_control](pyui.enable_control), [show_control](pyui.show_control), [hide_control](pyui.hide_control), [set_control_text](pyui.set_control_text)

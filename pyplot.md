@@ -14,6 +14,8 @@ For coordinates and dimensions inside a plotted view or detail (for example clip
 - [`pyplot.insert_detail`](pyplot.insert_detail)
 - [`pyplot.delete_detail`](pyplot.delete_detail)
 - [`pyplot.insert_section`](pyplot.insert_section)
+- [`pyplot.hide_section_lines`](pyplot.hide_section_lines)
+- [`pyplot.hide_section_texts`](pyplot.hide_section_texts)
 
 ## Plot Annotations:
 - [`pyplot.insert_text`](pyplot.insert_text)

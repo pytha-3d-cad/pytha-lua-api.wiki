@@ -16,4 +16,4 @@ dialog:equalize_column_widths(columns)
 None
 
 ## See also
-[Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-Dialog-Layout), [set_column_stretch](pyui.set_column_stretch), [create_label](pyui.create_label), [create_text_box](pyui.create_text_box)
+[Control Gallery](pyui-Control-Gallery), [Dialog Layout](pyui-Dialog-Layout), [set_column_stretch](pyui.set_column_stretch), [create_label](pyui.create_label), [create_text_box](pyui.create_text_box)

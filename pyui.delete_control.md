@@ -18,4 +18,4 @@ None
 The control handle becomes invalid once the control has been deleted. To hide a control without removing it, use [`hide_control`](pyui.hide_control) instead.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [hide_control](pyui.hide_control), [show_control](pyui.show_control), [enable_control](pyui.enable_control)
+[Control Gallery](pyui-Control-Gallery), [hide_control](pyui.hide_control), [show_control](pyui.show_control), [enable_control](pyui.enable_control)

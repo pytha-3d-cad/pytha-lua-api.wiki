@@ -45,4 +45,4 @@ Minimum PYTHA Version: **V26**
 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_button](pyui.create_button), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)
+[Control Gallery](pyui-Control-Gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_button](pyui.create_button), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)

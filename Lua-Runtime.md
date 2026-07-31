@@ -25,6 +25,8 @@ The PYTHA lua runtime runs in a sandboxed environment to protect the user from r
 - `os.tmpname`
 - No `debug` library
 
+Exception: while a debugger is attached, `print` is available and writes to the VS Code Debug Console. See [[Debugging with VS Code|Debugging-with-VS-Code]].
+
 In addition, a PYTHA plugin runs with ample (but in principle limited) memory and instruction budget. A malicious plugin could still hog the user interface thread indefinitely, but the budget restriction is a line of defense against mundane programming errors.
 
 ### Unit Notation

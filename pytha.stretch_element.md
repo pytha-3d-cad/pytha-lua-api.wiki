@@ -27,4 +27,4 @@ For example, `pivot={0,0,"low"}` will stretch an element around `0,0,w_min`.
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [zoom_element](pytha.zoom_element), [extend_element](pytha.extend_element)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [zoom_element](pytha.zoom_element), [extend_element](pytha.extend_element)

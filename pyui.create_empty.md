@@ -20,4 +20,4 @@ Type | Description
 To align a row of elements the use of [pyui.create_align](pyui.create_align) is preferred.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button), [create_align](pyui.create_align)
+[Control Gallery](pyui-Control-Gallery), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button), [create_align](pyui.create_align)

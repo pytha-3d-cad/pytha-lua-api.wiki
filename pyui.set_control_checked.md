@@ -19,4 +19,4 @@ None
 The on_change handler is not invoked when the text is changed programmatically with this function.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_control_selection](pyui.set_control_selection), [set_on_click_handler](pyui.set_on_click_handler), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [set_control_selection](pyui.set_control_selection), [set_on_click_handler](pyui.set_on_click_handler), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)

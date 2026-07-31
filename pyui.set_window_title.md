@@ -15,4 +15,4 @@ dialog:set_window_title(text)
 None
 
 ## See also
-[Dialog Layout](pyui-dialog-layout), [Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text)
+[Dialog Layout](pyui-Dialog-Layout), [Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text)

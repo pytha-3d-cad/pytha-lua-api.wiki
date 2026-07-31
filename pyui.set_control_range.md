@@ -20,4 +20,4 @@ None
 `bound_min` and `bound_max` only limit the range of the spin buttons, but not any input in the text box.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [create_text_spin](pyui.create_text_spin), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler)
+[Control Gallery](pyui-Control-Gallery), [create_text_spin](pyui.create_text_spin), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler)

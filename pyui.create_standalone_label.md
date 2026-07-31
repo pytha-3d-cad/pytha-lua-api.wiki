@@ -23,4 +23,4 @@ Type | Description
 `control_handle` | A handle to the newly created control
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [create_label](pyui.create_label), [create_text_display](pyui.create_text_display), [create_text_box](pyui.create_text_box)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [create_label](pyui.create_label), [create_text_display](pyui.create_text_display), [create_text_box](pyui.create_text_box)

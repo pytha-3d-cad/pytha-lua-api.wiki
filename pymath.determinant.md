@@ -36,4 +36,4 @@ Minimum PYTHA Version: **V27**
 
 ### See also:
 
-[pymath](pymath), [pymath.dot](pymath.dot), [pymath.solve_transpose](pymath.solve_transpose), [pymath.inverse](pymath.inverse)
+[pymath](pymath), [pymath.dot](pymath.dot), [pymath.solve_linear](pymath.solve_linear), [pymath.inverse](pymath.inverse)

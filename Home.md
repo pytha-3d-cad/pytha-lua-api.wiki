@@ -8,6 +8,8 @@ For autocomplete, inline parameter documentation, snippets and a `config.xml` sc
 ext install pytha-3d-cad.pytha-lua-support
 ```
 
+The same extension also contains the debugger for PYTHA plugins — see [[Debugging with VS Code|Debugging-with-VS-Code]].
+
 ## Getting started
 
 A basic understanding of the programming language **Lua** is required. Many resources on Lua can be found on the web, but the guide "[Programming in Lua](https://www.lua.org/pil/contents.html)" is a very good starting point (note that this is the online version of a [book](https://www.lua.org/pil/) and the most recent editions are only available in print). For hardcore-programmers, we recommend the [Lua reference manual](https://www.lua.org/manual/5.3/).
@@ -21,6 +23,7 @@ The PYTHA Lua API is split into different namespaces which have their own docume
 - [pyio](pyio) for file IO and persisting settings
 - [pyux](pyux) for user interactions with the scene
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
+- [pydim](pydim) for creating dimensions in the model
 - [pymsg](pymsg) for cooperation between plugins via message handlers
 - [pygeo](pygeo) for 2D geometry processing helpers (polygon cleanup, offsetting)
 - [pymath](pymath) for tensor and matrix math (multiplication, transposition) and quaternions
@@ -28,3 +31,4 @@ The PYTHA Lua API is split into different namespaces which have their own docume
 ### Notes
 - PYTHA uses **Lua Version 5.3**.
 - The PYTHA Lua runtime is a customized version with extensions to the Lua syntax and some restrictions regarding the standard libraries. See [Lua Runtime](Lua-Runtime)
+- Plugins can be debugged in Visual Studio Code with breakpoints, variable inspection and stepping. See [[Debugging with VS Code|Debugging-with-VS-Code]]

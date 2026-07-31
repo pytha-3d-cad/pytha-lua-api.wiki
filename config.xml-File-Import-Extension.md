@@ -41,7 +41,7 @@ Parameter | Type | Description
 `file` | [`path_handle`](pytha-Path-Handles) | Handle of the file that the user has selected for import. This is always a plain path handle and cannot be used to browse the directory.
 `directory` | [`path_handle`](pytha-Path-Handles) or `nil` | *(only when `scope` is `folder` or `recursive`)* A path handle to the folder the file lives in, with the corresponding [access level](pytha-Path-Handles).
 
-See the file parsing functions, e.g. [`parse_csv()`](pyio.parse_csv), [`parse_xml_to_tree()`](pyio.parse_xml_to_tree) etc. for options how to access the file contents.
+See the file parsing functions, e.g. [`parse_csv()`](pyio.parse_csv), [`parse_xml()`](pyio.parse_xml) etc. for options how to access the file contents.
 
 ### Remarks:
 You can automatically call the import extension from the command line via `/Plugin "plugin_guid/extension_id" "file_path"`.

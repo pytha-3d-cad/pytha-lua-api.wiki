@@ -25,4 +25,4 @@ For example, `pivot={0,0,"low"}` will zoom an element around `0,0,w_min`.
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [stretch_element](pytha.stretch_element), [extend_element](pytha.extend_element)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [stretch_element](pytha.stretch_element), [extend_element](pytha.extend_element)

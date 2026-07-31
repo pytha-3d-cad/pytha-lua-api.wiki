@@ -15,4 +15,4 @@ control:set_control_related_below([related])
 None
 
 ## See also
-[Control Gallery](pyui-control-gallery), [Dialog Layout](pyui-Dialog-Layout), [set_control_related_right](pyui.set_control_related_right), [equalize_column_widths](pyui.equalize_column_widths)
+[Control Gallery](pyui-Control-Gallery), [Dialog Layout](pyui-Dialog-Layout), [set_control_related_right](pyui.set_control_related_right), [equalize_column_widths](pyui.equalize_column_widths)

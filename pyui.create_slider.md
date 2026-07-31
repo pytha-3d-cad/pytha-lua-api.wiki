@@ -21,4 +21,4 @@ Type | Description
 Use [`set_control_range`](pyui.set_control_range) to define the value range of the slider. When the user moves the slider, the [on_change handler](pyui.set_on_change_handler) is called.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_range](pyui.set_control_range), [set_on_change_handler](pyui.set_on_change_handler), [create_text_spin](pyui.create_text_spin)
+[Control Gallery](pyui-Control-Gallery), [set_control_range](pyui.set_control_range), [set_on_change_handler](pyui.set_on_change_handler), [create_text_spin](pyui.create_text_spin)

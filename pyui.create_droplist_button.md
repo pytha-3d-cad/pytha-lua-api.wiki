@@ -22,4 +22,4 @@ Type | Description
 When the user picks an option, the [on_change handler](pyui.set_on_change_handler) is called `on_change_handler(text, new_index)` with the selected text and the index of the chosen option (see [create_drop_list](pyui.create_drop_list)).
 
 ## See also
-[Control Gallery](pyui-control-gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [reset_content](pyui.reset_content), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_button](pyui.create_button)
+[Control Gallery](pyui-Control-Gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [reset_content](pyui.reset_content), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_button](pyui.create_button)

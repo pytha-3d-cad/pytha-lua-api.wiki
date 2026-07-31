@@ -46,4 +46,4 @@ Minimum PYTHA Version: **V26**
 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_on_click_handler](pyui.set_on_click_handler), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [create_drop_list](pyui.create_drop_list)
+[Control Gallery](pyui-Control-Gallery), [set_on_click_handler](pyui.set_on_click_handler), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [create_drop_list](pyui.create_drop_list)

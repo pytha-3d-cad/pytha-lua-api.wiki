@@ -17,4 +17,4 @@ None
 
 
 ## See also
-[Control Gallery](pyui-control-gallery), [clear_control_items](pyui.clear_control_items), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_combo_box](pyui.create_combo_box)
+[Control Gallery](pyui-Control-Gallery), [clear_control_items](pyui.clear_control_items), [set_control_selection](pyui.set_control_selection), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_combo_box](pyui.create_combo_box)

@@ -31,4 +31,4 @@ If an element point coincides with a division coordinate, it will be half way di
 
 ### See also:
 
-[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](Axes-and-directions), [stretch_element](pytha.stretch_element), [zoom_element](pytha.extend_element)
+[pytha](pytha), [Part Tools Functions](pytha-Part-Tools-Functions), [Element Handles](pytha-Element-Handles), [Axes and directions](pytha-Axes-and-Directions), [stretch_element](pytha.stretch_element), [zoom_element](pytha.zoom_element)

@@ -24,4 +24,4 @@ Type | Description
 When the user changes the selected option of a radio button group, (e.g. by clicking on one button), the [on_click handler](pyui.set_on_click_handler) for the newly selected option is called.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [set_on_click_handler](pyui.set_on_click_handler), [create_linked_radio_button](pyui.create_linked_radio_button), [create_check_box](pyui.create_check_box), [create_drop_list](pyui.create_drop_list)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [set_on_click_handler](pyui.set_on_click_handler), [create_linked_radio_button](pyui.create_linked_radio_button), [create_check_box](pyui.create_check_box), [create_drop_list](pyui.create_drop_list)

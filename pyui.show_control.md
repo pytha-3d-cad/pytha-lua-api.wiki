@@ -15,4 +15,4 @@ control:show_control([visibility])
 None
 
 ## See also
-[Control Gallery](pyui-control-gallery), [enable_control](pyui.enable_control), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [create_text_box](pyui.create_text_box), [create_label](pyui.create_label)
+[Control Gallery](pyui-Control-Gallery), [enable_control](pyui.enable_control), [set_control_text](pyui.set_control_text), [set_control_checked](pyui.set_control_checked), [create_text_box](pyui.create_text_box), [create_label](pyui.create_label)

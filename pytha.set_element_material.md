@@ -15,5 +15,5 @@ The `material` handle has to be retreived via [select_material](pyux.select_mate
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [select_material](pytha.select_material)
+[pytha](pytha), [element handles](pytha-Element-Handles), [set_element_attributes](pytha.set_element_attributes), [select_material](pyux.select_material)
 

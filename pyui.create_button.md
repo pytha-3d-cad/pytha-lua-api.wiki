@@ -22,4 +22,4 @@ Type | Description
 When the user pushes the button, the [on_click handler](pyui.set_on_click_handler) is called.
 
 ## See also
-[Control Gallery](pyui-control-gallery), [set_control_text](pyui.set_control_text), [set_on_click_handler](pyui.set_on_click_handler), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button)
+[Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [set_on_click_handler](pyui.set_on_click_handler), [create_ok_button](pyui.create_ok_button), [create_cancel_button](pyui.create_cancel_button)

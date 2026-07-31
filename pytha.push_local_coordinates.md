@@ -27,4 +27,4 @@ Multiple local coordinate systems can be nested. `origin` and `axis` always refe
 
 ### See also:
 
-[pytha](pytha), [Axes and directions](Axes-and-directions), [pop_local_coordinates](pytha.pop_local_coordinates)
+[pytha](pytha), [Axes and directions](pytha-Axes-and-Directions), [pop_local_coordinates](pytha.pop_local_coordinates)
