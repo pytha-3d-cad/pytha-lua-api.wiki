@@ -56,7 +56,13 @@ In case a control is not placed into its expected position (like the text box in
 
 ## Adjusting the widths
 
-Dialog layout is automatic, so there is only limited options to adjust the width and height of controls. Sometimes, however, it is desirable that related controls or layout-columns have equal widths (e.g. for the Ok and Cancel buttons). In this case, you can use [`equalize_column_widths`](pyui.equalize_column_widths). In some cases, columns are stretched too much. In this case, you can intervene with [`set_column_stretch`](pyui.set_column_stretch).
+Dialog layout is automatic, so there is only limited options to adjust the width and height of controls. Sometimes, however, it is desirable that related controls or layout-columns have equal widths (e.g. for the Ok and Cancel buttons). In this case, you can use [`equalize_column_widths`](pyui.equalize_column_widths). In some cases, columns are stretched too much. In this case, you can intervene with [`set_column_stretch`](pyui.set_column_stretch). And if a column comes out too narrow, [`set_column_min_width`](pyui.set_column_min_width) (V27) puts a lower bound on it.
+
+## Adjusting the heights
+
+Controls that hold a variable amount of content - list boxes, text areas, thumbnail previews - get a default height that is often too small for the task at hand. [`set_control_min_height`](pyui.set_control_min_height) (V27) enlarges an individual control without affecting the rest of the layout.
+
+Both minimums are given in dialog units (DLU) rather than pixels, so they scale with the dialog font and the display scaling. As a rule of thumb, four horizontal DLU are the width of one character and eight vertical DLU are one line of text.
 
 ## Updating dialog layout after initialization
 In case a control is added after initialization function invoked by [`run_modal_dialog`](pyui.run_modal_dialog), it will not appear in the dialog automatically. In this case invoke `update_dialog_layout` when the new control items are fully configured.

@@ -35,6 +35,10 @@ To show/hide a control (i.e. to change its visibility), use [`show_control`](pyu
 
 To activate/deactivate a control (display it greyed out), use [`enable_control`](pyui.enable_control).
 
+## Control Size
+
+Controls are measured automatically, so their size follows the content and the dialog font. If a control comes out too small - typically a list box or a text area that should show more entries - use [`set_control_min_height`](pyui.set_control_min_height) (V27) to give it a minimum height. The corresponding lower bound for the width of a layout column is [`set_column_min_width`](pyui.set_column_min_width) (V27). Both are described in [Dialog Layout](pyui-Dialog-Layout).
+
 ## Localization
 
 Please remember to add `pyloc` before those strings that will appear in the dialog to enable seamless [localization/ translation](pyui-Localization-and-Translation)!
