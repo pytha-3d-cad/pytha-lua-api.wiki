@@ -33,13 +33,13 @@ for mat in pytha.enumerate_materials() do
 end
 ```
 
-Collect all materials whose name starts with `"Holz"`:
+Collect all materials whose name starts with `"Wood"`:
 
 ```lua
 local wood = {}
 for mat in pytha.enumerate_materials() do
     local name = pytha.get_element_name(mat)
-    if name:sub(1, 4) == "Holz" then
+    if name:sub(1, 4) == "Wood" then
         wood[#wood + 1] = mat
     end
 end

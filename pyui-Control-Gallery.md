@@ -11,6 +11,7 @@ Api Call | Control | Picture
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
 [`create_text_spin()`](pyui.create_text_spin) | Text box with a spin button control |
 [`create_button()`](pyui.create_button) | A button that the user can press |
+[`create_image()`](pyui.create_image) | A borderless static image (icon assigned with [`set_control_icon()`](pyui.set_control_icon), V27) |
 [`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
 [`create_cancel_button()`](pyui.create_cancel_button) | Cancel button to abort the action and end the plugin |
 [`create_check_box()`](pyui.create_check_box) | Check box where the user can select an option (yes or no) |
@@ -34,6 +35,10 @@ See also the pages for the [`on_change_handler`](pyui.set_on_change_handler) and
 To show/hide a control (i.e. to change its visibility), use [`show_control`](pyui.show_control). Note: a hidden control still takes space in the dialog layout. 
 
 To activate/deactivate a control (display it greyed out), use [`enable_control`](pyui.enable_control).
+
+## Cue Banners
+
+Text boxes, text displays, text spins and combo boxes can display a grey placeholder text while they are empty. Use [`set_control_cuebanner`](pyui.set_control_cuebanner) to set it.
 
 ## Control Size
 

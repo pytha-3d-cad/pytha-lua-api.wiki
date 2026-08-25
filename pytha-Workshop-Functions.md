@@ -21,7 +21,18 @@ Dado | [`create_dado`](pytha.create_dado)
 |----|----|
 List edge banding automatics | [`list_edge_banding_automatics`](pytha.list_edge_banding_automatics)
 Apply edge banding automatic | [`apply_edge_banding_automatic`](pytha.apply_edge_banding_automatic)
+Assign edge banding | [`apply_edge_banding`](pytha.apply_edge_banding)
+Remove edge banding | [`remove_edge_banding`](pytha.remove_edge_banding)
+
+## Directions
+
+| PYTHA Function | Lua Api Function |
+|----|----|
+Grain direction | [`set_grain_direction`](pytha.set_grain_direction) and [`remove_grain_direction`](pytha.remove_grain_direction)
+X axis | [`set_x_axis_direction`](pytha.set_x_axis_direction) and [`remove_x_axis_direction`](pytha.remove_x_axis_direction)
+
+Single edges are addressed by the coordinates of their end points, see [Edge Specification](pytha-Edge-Specification).
 
 ## See also:
 
-[pytha](pytha), [Parts Functions](pytha-Parts-Functions), [Faces Functions](pytha-Faces-Functions), [Part Tools Functions](pytha-Part-Tools-Functions)
+[pytha](pytha), [Edge Specification](pytha-Edge-Specification), [Parts Functions](pytha-Parts-Functions), [Faces Functions](pytha-Faces-Functions), [Part Tools Functions](pytha-Part-Tools-Functions)

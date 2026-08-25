@@ -24,7 +24,7 @@ pytha.find_material(name)
 **Example:**
 
 ```lua
-local mat = pytha.find_material("Messing")
+local mat = pytha.find_material("Brass")
 if mat then
     pytha.set_element_attributes(mat, { reflective = 0.9, update_thumbnail = true })
 end
@@ -33,7 +33,7 @@ end
 Assign an existing material to a new part, or create it if it does not exist yet:
 
 ```lua
-local mat = pytha.find_material("Glas") or pytha.create_material("Glas", {
+local mat = pytha.find_material("Glass") or pytha.create_material("Glass", {
     color           = { 0.9, 0.95, 1.0 },
     transparent     = 0.85,
     refractive_index = 1.5,

@@ -1,10 +1,17 @@
-The `pydim.*` api functions create dimensions in the PYTHA model programmatically — the same dimensions a user creates with the `Dimensions` functions in the PYTHA user interface.
+The `pydim.*` api functions create the annotations of the PYTHA model programmatically — the dimensions a user creates with the `Dimensions` functions, and the 2d texts and leaders of the `Text` functions in the PYTHA user interface.
 
-## Functions:
+## Dimension functions:
 - [`pydim.create_linear_dimension`](pydim.create_linear_dimension) — create a linear dimension between two part points (optionally with saw angle).
 - [`pydim.create_radial_dimension`](pydim.create_radial_dimension) — create a radius, diameter, center or arc-length dimension from three points on an arc.
 - [`pydim.create_angular_dimension`](pydim.create_angular_dimension) — create an angle dimension between two edges, or an edge-distance dimension for parallel edges.
 - [`pydim.create_perpendicular_dimension`](pydim.create_perpendicular_dimension) — create a perpendicular dimension from a point onto an edge.
+- [`pydim.delete_dimension`](pydim.delete_dimension) — delete dimensions.
+
+## Annotation text functions:
+- [`pydim.create_text`](pydim.create_text) — create a 2d annotation text, optionally with a leader.
+- [`pydim.get_text`](pydim.get_text) — read content, placement and appearance of a text.
+- [`pydim.update_text`](pydim.update_text) — change content, placement or appearance of a text.
+- [`pydim.delete_text`](pydim.delete_text) — delete texts together with their leaders.
 
 ## Dimension points
 
@@ -42,5 +49,13 @@ A new dimension uses the current default dimension style (`Environment -> Settin
 - `style_file` — a [path handle](pytha-Path-Handles) to a dimension style file (as saved from the dimension attributes dialog) that is loaded as the base style.
 - `style` — a table with individual style settings (pens, delimiters, text, tolerances, ...) applied on top.
 
+## Annotation texts
+
+2d annotation texts are drawing aids, not 3d objects — they live in one view like a dimension does and are typically used for labels such as position numbers. For 3d text see [`pytha.create_text_3d`](pytha.create_text_3d), for texts on a plot sheet [`pyplot.insert_text`](pyplot.insert_text).
+
+The anchor of a text has the same form as a dimension point, but is resolved more leniently: a coordinate that hits a part point binds the text to that point so it follows the part, while a coordinate that matches no point simply yields a free text instead of an error.
+
+A leader is a property of its text: [`pydim.create_text`](pydim.create_text) creates at most one leader together with the text, [`pydim.update_text`](pydim.update_text) changes or removes it, and [`pydim.delete_text`](pydim.delete_text) deletes it with the text. There is no separate leader handle. A user can still attach further leaders interactively, so [`pydim.get_text`](pydim.get_text) reports a `leader_count`.
+
 ## See also:
-[pytha](pytha), [pyplot](pyplot), [Element Handles](pytha-Element-Handles), [Path Handles](pytha-Path-Handles)
+[pytha](pytha), [pyplot](pyplot), [Element Handles](pytha-Element-Handles), [Path Handles](pytha-Path-Handles), [pytha.create_text_3d](pytha.create_text_3d), [pyplot.insert_text](pyplot.insert_text)
