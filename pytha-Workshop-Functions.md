@@ -9,6 +9,8 @@ Here we link to the functions belonging to the **Workshop** module of PYTHA, cov
 Drilling | [`create_cam_drill`](pytha.create_cam_drill)
 Groove | [`create_cam_groove`](pytha.create_cam_groove)
 
+Whether a part carries CAM machining information rather than being regular CAD geometry can be queried with [`is_part_cam_machining`](pytha.is_part_cam_machining).
+
 ## Generators
 
 | PYTHA Function | Lua Api Function |
