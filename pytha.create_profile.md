@@ -51,6 +51,7 @@ local rounded_profiles = pytha.create_profile(base_part, 120, {
 ### Notes:
 
 - The `base_part` is not deleted.
+- A positive `height` extrudes along the face normal of `base_part`. A polygon defined clockwise therefore grows in the opposite direction of one defined counter-clockwise, see [Face orientation and normals](pytha-Axes-and-Directions#face-orientation-and-normals).
 - If `base_part` contains multiple faces, profiles over all faces will be created.
 - For modulated cross sections, use [`pytha.create_modulated_profile`](pytha.create_modulated_profile).
 

@@ -34,6 +34,20 @@ local origin = {1000, 500, 0}
 pytha.create_block(length, width, height, origin, {u_axis = {1,1,0}, w_axis = "z"}) 
 ```
 
+## Face orientation and normals
+
+For faces built from a point list (e.g. [`create_polygon`](pytha.create_polygon) or [`create_polygon_ex`](pytha.create_polygon_ex)), the order of the points defines the direction of the face normal. Points given counter-clockwise (as seen from the positive `w` direction) produce a normal pointing along `+w`; points given clockwise produce a normal pointing along `-w` (right-hand rule). The `u/v/w` axes only define the plane, they do not flip the normal.
+
+```lua
+-- counter-clockwise: normal points to +z
+pytha.create_polygon({{0, 0}, {1, 0}, {0.5, 1}})
+
+-- same triangle, clockwise: normal points to -z
+pytha.create_polygon({{0, 0}, {0.5, 1}, {1, 0}})
+```
+
+The normal matters for lighting, for the extrusion direction of [`create_profile`](pytha.create_profile) and for consistently oriented shells (see the winding convention of [`create_part_from_mesh`](pytha.create_part_from_mesh)).
+
 ## Local Coordinates
 
 Especially in situations, where several parts need to be created with a given placement (e.g. in a cabinet generator), local coordinate systems come in handy. By pushing a local coordinate system ([`push_local_coordinates`](pytha.push_local_coordinates)), you can replace the active coordinate system with one that is better adapted to the situation at hand. 
@@ -56,4 +70,4 @@ Local coordinate systems are remembered until they are explicitly popped again. 
 In more complex situations, it can be handy to nest local coordinate systems. The nested coordinates are always specified with respect to their direct ancestor. The pop operation removes the innermost nested coordinate system in a first-in-last-out stack.
 
 ## See also
-[create_block](pytha.create_block), [push_local_coordinates](pytha.push_local_coordinates), [pop_local_coordinates](pytha.pop_local_coordinates), [create_block](pytha.create_block)
+[create_block](pytha.create_block), [create_polygon](pytha.create_polygon), [push_local_coordinates](pytha.push_local_coordinates), [pop_local_coordinates](pytha.pop_local_coordinates)

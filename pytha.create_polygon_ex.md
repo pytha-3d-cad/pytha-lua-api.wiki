@@ -31,6 +31,7 @@ Type | Description
 
 For the polygon-segments, entry `loop_segments[n]` in the segment table describes the polyline-segment between point `loop_points[n]` and `loop_points[n+1]`.
 The first loop must have a well defined orientation; it is therefore not valid to define e.g. a semicircle via two points of which one has an arc. 
+The order of the points also determines the direction of the face normal: counter-clockwise (as seen from `+w`) gives a normal along `+w`, clockwise gives a normal along `-w`. See [Face orientation and normals](pytha-Axes-and-Directions#face-orientation-and-normals).
 
 ### Example:
 

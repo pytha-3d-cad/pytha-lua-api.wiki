@@ -27,7 +27,7 @@ Type | Description
 
 ### Winding convention
 
-Each triangle must be wound **counter-clockwise (CCW) as seen from outside** the solid, i.e. its vertices appear in CCW order when looking at the face against its outward-pointing normal (right-hand rule). For an internal surface (a bore or a socket) "outside" is the empty space, so its CCW winding makes the normal point *into* the cavity, away from the material. Wind every face consistently to this rule — a mix of CCW and CW faces yields inverted (back-facing) surfaces.
+Each triangle must be wound **counter-clockwise (CCW) as seen from outside** the solid, i.e. its vertices appear in CCW order when looking at the face against its outward-pointing normal (right-hand rule). For an internal surface (a bore or a socket) "outside" is the empty space, so its CCW winding makes the normal point *into* the cavity, away from the material. Wind every face consistently to this rule — a mix of CCW and CW faces yields inverted (back-facing) surfaces. See also [Face orientation and normals](pytha-Axes-and-Directions#face-orientation-and-normals).
 
 ### Notes:
 

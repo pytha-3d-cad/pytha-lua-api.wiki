@@ -16,6 +16,9 @@ Type | Description
 ---|---
 `element_handle` | The element handle of the resulting part
 
+### Notes:
+
+- The parts must overlap in volume or share a common face area. Parts that touch only along an edge or at a single point cannot be merged and are left as separate parts.
 
 ### See also:
 
