@@ -1,8 +1,8 @@
 Create a button that the user can press. If you want to create an Ok or Cancel button, see [create_ok_button](pyui.create_ok_button) or [create_cancel_button](pyui.create_cancel_button) instead.
 
 ```lua
-pyui.create_button(dialog, col_spec [,text])
-dialog:create_button(col_spec, text)
+pyui.create_button(dialog, col_spec [,text [, options]])
+dialog:create_button(col_spec, text [, options])
 ```
 ### Parameters
 
@@ -11,6 +11,11 @@ dialog:create_button(col_spec, text)
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
 `text` | `string` | Initial text-content of the control
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

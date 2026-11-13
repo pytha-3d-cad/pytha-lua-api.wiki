@@ -1,8 +1,8 @@
 Creates a borderless static image control. The displayed image is assigned with [set_control_icon](pyui.set_control_icon) and is automatically scaled to match the current display scaling (DPI) of the dialog. The control is purely decorative: it has no border, no text and no event handlers.
 
 ```lua
-pyui.create_image(dialog, col_spec)
-dialog:create_image(col_spec)
+pyui.create_image(dialog, col_spec [, options])
+dialog:create_image(col_spec [, options])
 ```
 ### Parameters
 
@@ -10,6 +10,11 @@ dialog:create_image(col_spec)
 |---|---|---|
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

@@ -1,8 +1,8 @@
 Create a button with an attached drop-down list. Clicking the button opens a list of options for the user to choose from. Use [`insert_control_item`](pyui.insert_control_item) to populate the list and [`reset_content`](pyui.reset_content) to clear it.
 
 ```lua
-pyui.create_droplist_button(dialog, col_spec [,text])
-dialog:create_droplist_button(col_spec [,text])
+pyui.create_droplist_button(dialog, col_spec [,text [, options]])
+dialog:create_droplist_button(col_spec [,text [, options]])
 ```
 ### Parameters
 
@@ -11,6 +11,11 @@ dialog:create_droplist_button(col_spec [,text])
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
 `text` | `string` | Optional: Initial label of the button
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

@@ -54,6 +54,27 @@ In case a control is not placed into its expected position (like the text box in
 - [[dialog:create_empty(2)|pyui.create_empty]] to create an empty placeholder. In the example, the placeholder would occupy space in column 2, row 3. So the subsequent text box would now be placed in row 4 - next to the label.
 - [[dialog:create_align({1,4})|pyui.create_align]] to ensure that the subsequent controls from column 1 to and including column 4 now come to rest on the same row.
 
+## Inserting a control at a position
+
+Controls are placed in the order in which they are created. The `insert_after` option overrides that order: the new control takes the layout position directly behind the control that is passed, and the following controls move back by one position. This is mainly useful for controls that are created after the dialog has been initialized, where the natural creation order would put them at the very end.
+
+```lua
+local name_label = dialog:create_label(1, "Name")
+local name_box   = dialog:create_text_box(2)
+local ok_button  = dialog:create_ok_button(2)
+
+-- later, e.g. in an on_click handler:
+local note_label = dialog:create_label(1, "Comment", {insert_after = name_box})
+local note_box   = dialog:create_text_box(2, "", {insert_after = note_label})
+dialog:update_dialog_layout()
+```
+
+Without `insert_after`, the two new controls would appear below the Ok button. With it, they come to rest between the name and the Ok button. A whole row is inserted by chaining the option: the first control refers to the last control of the preceding row, each further control to the one just created.
+
+`insert_after` expects a `control_handle` of the same dialog. A handle of a different dialog is ignored silently and the control is appended at the end as usual. The option is accepted by every `create_...` function except [`create_popup_menu`](pyui.create_popup_menu), which is not part of the dialog layout.
+
+Note that `insert_after` changes the grid placement only. The keyboard (tabulator) order still follows the order in which the controls were created.
+
 ## Adjusting the widths
 
 Dialog layout is automatic, so there is only limited options to adjust the width and height of controls. Sometimes, however, it is desirable that related controls or layout-columns have equal widths (e.g. for the Ok and Cancel buttons). In this case, you can use [`equalize_column_widths`](pyui.equalize_column_widths). In some cases, columns are stretched too much. In this case, you can intervene with [`set_column_stretch`](pyui.set_column_stretch). And if a column comes out too narrow, [`set_column_min_width`](pyui.set_column_min_width) (V27) puts a lower bound on it.

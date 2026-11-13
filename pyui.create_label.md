@@ -16,6 +16,7 @@ dialog:create_label(col_spec [,text [, options]])
 ### Options
 
 - `align`: Optional alignment of the text `"left"`, `"center"` or `"right"` 
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

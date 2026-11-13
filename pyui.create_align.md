@@ -1,8 +1,8 @@
 Aligns all following items for the specified columns in one row. 
 
 ```lua
-pyui.create_align(dialog, col_spec)
-dialog:create_align(col_spec)
+pyui.create_align(dialog, col_spec [, options])
+dialog:create_align(col_spec [, options])
 ```
 ### Parameters
 
@@ -10,6 +10,11 @@ dialog:create_align(col_spec)
 |---|---|---|
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `{first, last}` | Specification of the column-span that will be aligned
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

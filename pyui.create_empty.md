@@ -1,8 +1,8 @@
 Create an placeholder dialog item. This function can be used to space values in a dialog.
 
 ```lua
-pyui.create_empty(dialog, col_spec)
-dialog:create_empty(col_spec)
+pyui.create_empty(dialog, col_spec [, options])
+dialog:create_empty(col_spec [, options])
 ```
 ### Parameters
 
@@ -10,6 +10,11 @@ dialog:create_empty(col_spec)
 |---|---|---|
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the empty control is placed
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description

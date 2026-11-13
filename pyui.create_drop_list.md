@@ -3,8 +3,8 @@ Create a drop-down list for the user to select one of multiple options. Use [`in
 Note that radio buttons and list boxes  are other ways to present multiple options to the user. They require more space but are also more easily accessible. 
  
 ```lua
-pyui.create_drop_list(dialog, col_spec)
-dialog:create_drop_list(col_spec)
+pyui.create_drop_list(dialog, col_spec [, options])
+dialog:create_drop_list(col_spec [, options])
 ```
 ### Parameters
 
@@ -12,6 +12,11 @@ dialog:create_drop_list(col_spec)
 |---|---|---|
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
+`options` | `{...}` | Table of options
+
+### Options
+
+- `insert_after`: Optional `control_handle` of the same dialog. The new control is placed directly behind that control instead of at the end of the layout - see [Dialog Layout](pyui-Dialog-Layout).
 
 ### Return value
 Type | Description
