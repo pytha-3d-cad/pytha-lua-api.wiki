@@ -16,7 +16,7 @@ Type | Description
 ---|---
 `q` | A new quaternion, the product `q1 * q2`.
 
-### Notes:
+### Remarks:
 - Quaternion multiplication is **not commutative**: `q1 * q2 ≠ q2 * q1` in general.
 - As a composition of rotations, `pymath.multiply_quat(q1, q2)` applies `q2` first and then `q1` (the same order as multiplying rotation matrices).
 - If both operands are unit quaternions, the result is a unit quaternion.

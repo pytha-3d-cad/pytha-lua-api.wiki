@@ -26,8 +26,8 @@ pytha.get_element_material(element)
 Read the material of a selected part and print its name:
 
 ```lua
-local sel = pytha.get_selection()
-if #sel > 0 then
+local sel = pyux.select_part(false)
+if sel then
     local mat = pytha.get_element_material(sel[1])
     if mat then
         print("Material:", pytha.get_element_name(mat))

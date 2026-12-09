@@ -30,7 +30,7 @@ Type | Description
 ---|---
 `{element_handle, ...}` | A table containing the element handles of the newly created parts. Often it is just one element.
 
-### Example
+### Example:
 
 ```lua
 local profiles = pytha.create_profile(base_part, 120)
@@ -48,7 +48,7 @@ local rounded_profiles = pytha.create_profile(base_part, 120, {
 })
 ```
 
-### Notes:
+### Remarks:
 
 - The `base_part` is not deleted.
 - A positive `height` extrudes along the face normal of `base_part`. A polygon defined clockwise therefore grows in the opposite direction of one defined counter-clockwise, see [Face orientation and normals](pytha-Axes-and-Directions#face-orientation-and-normals).

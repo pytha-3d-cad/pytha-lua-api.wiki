@@ -18,6 +18,8 @@ Key | Type | Description
 `functions` | `boolean` | Group is closed in functions
 `geometry` | `boolean` | Group geometry is rigid
 
+`nil` if `element` was deleted. A handle that is not a group raises an error.
+
 
 ### Version Support:
 

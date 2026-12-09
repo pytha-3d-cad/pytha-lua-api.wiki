@@ -4,7 +4,7 @@ Stops an animation. The animation must have been set up using `pyux.set_animatio
 pyux.stop_animation()
 ```
 
-### Note:
+### Remarks:
 
 To restart the animation afterwardsm call `pyux.start_animation` again. 
 
@@ -15,5 +15,5 @@ Animations are only valid for the current modal scope and are automatically stop
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [pyux](pyux), [set_animation_handler](pyux.set_animation_handler), [start_animation](pyux.start_animation), [start_timer](pyux.start_timer)

@@ -3,15 +3,15 @@ Create a list box for the user to select one of multiple options. Use [`insert_c
 Note that radio buttons and drop lists are another way to present multiple options to the user. 
  
 ```lua
-pyui.create_list_box(dialog, col_spec [, options])
-dialog:create_list_box(col_spec [, options])
+pyui.create_list_box(dialog, col_spec [,text [, options]])
+dialog:create_list_box(col_spec [,text [, options]])
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
+`text` | `string` | Not used. Pass `nil` if options follow.
 `options` | `{...}` | Table of options
 
 ### Options
@@ -34,5 +34,5 @@ When the user changes the selected option of a list box, the [on_change handler]
 
 Minimum PYTHA Version: **V26**
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [insert_control_item](pyui.insert_control_item), [set_control_selection](pyui.set_control_selection), [reset_content](pyui.reset_content), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list), [create_radio_button](pyui.create_radio_button), [create_align](pyui.create_align), [create_empty](pyui.create_empty)

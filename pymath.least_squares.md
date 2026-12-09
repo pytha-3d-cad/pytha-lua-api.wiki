@@ -14,7 +14,7 @@ Type | Description
 ---|---
 `x` | A new vector of length `n` minimizing `|A . x - b|`, or `nil` if `A` does not have full column rank.
 
-### Notes:
+### Remarks:
 - For a square `A` (`m == n`) this function also calculates the solution of `A . x == b`. But prefer [`pymath.solve_linear`](pymath.solve_linear) in this case
 - A matrix with fewer rows than columns (`m < n`) cannot have full column rank, so it returns `nil` like any other rank-deficient case.
 - This function employs a dense direct solver

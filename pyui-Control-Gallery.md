@@ -4,6 +4,7 @@ Api Call | Control | Picture
 ---|---|---
 [`create_label()`](pyui.create_label) | Label or Static Text |
 [`create_standalone_label()`](pyui.create_standalone_label) | Same as label, but with larger spacing to neighbouring controls |
+[`create_caption()`](pyui.create_caption) | Caption, a heading-style label to title a group of controls |
 [`create_group_box()`](pyui.create_group_box) | Group box |
 [`create_foldable_group_box()`](pyui.create_foldable_group_box) | Group box that the user can unfold/collapse |
 [`create_scrollable_group_box()`](pyui.create_scrollable_group_box) | Group box that the user can scroll |
@@ -11,6 +12,7 @@ Api Call | Control | Picture
 [`create_text_display()`](pyui.create_text_display) | A read-only text box, where you can display a value |
 [`create_text_spin()`](pyui.create_text_spin) | Text box with a spin button control |
 [`create_button()`](pyui.create_button) | A button that the user can press |
+[`create_droplist_button()`](pyui.create_droplist_button) | A button that opens a list of options to choose from |
 [`create_image()`](pyui.create_image) | A borderless static image (icon assigned with [`set_control_icon()`](pyui.set_control_icon), V27) |
 [`create_ok_button()`](pyui.create_ok_button) | Ok-Button (usually to dismiss the dialog and accept the result) |
 [`create_cancel_button()`](pyui.create_cancel_button) | Cancel button to abort the action and end the plugin |
@@ -23,6 +25,9 @@ Api Call | Control | Picture
 [`create_pen_list()`](pyui.create_pen_list) | Drop-Down List to select a pen |
 [`create_linetype_list()`](pyui.create_linetype_list) | Drop-Down List to select a linetype |
 [`create_layer_list()`](pyui.create_layer_list) | Drop-Down List to select a layer |
+[`create_slider()`](pyui.create_slider) | Slider to select a value from a range |
+[`create_progress_bar()`](pyui.create_progress_bar) | Progress bar (style set with [`set_control_style()`](pyui.set_control_style)) |
+[`create_thumbnail_preview()`](pyui.create_thumbnail_preview) | Preview image of a material |
 
 ## Event handlers
 

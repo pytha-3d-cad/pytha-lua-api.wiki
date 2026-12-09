@@ -3,13 +3,13 @@ Wait for the specified amount of time. This may be useful to display an intermed
 ```lua
 pyui.wait([duration])
 ```
-### Parameters
-|| Type | Description |
-|---|---|---|
+
+Parameter | Type | Description
+---|---|---
 `duration` | `number` | Waiting time in seconds
 
 ### Return value
 None
 
-## See also
+### See also:
 [run_modal_dialog](pyui.run_modal_dialog)

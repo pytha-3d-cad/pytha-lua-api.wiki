@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `mat` | A new rotation matrix, represented as an array of row-vectors. 3×3 when an `axis` is given, 2×2 when only an `angle` is given.
 
-### Notes:
+### Remarks:
 - With two arguments you get the 3×3 axis rotation; with a single (numeric) argument the 2×2 planar rotation.
 - All angles are in degrees.
 - The 2×2 matrix is `{{cos θ, -sin θ}, {sin θ, cos θ}}`.

@@ -24,7 +24,7 @@ Type | Description
 
 The outer loop is returned counter-clockwise, inner loops (holes) clockwise. For a closed loop the first point is not repeated at the end.
 
-### Notes:
+### Remarks:
 
 - The projection direction is the `w_axis`. By default (no `origin` and no axes) the part is viewed along the global z-axis.
 - The returned coordinates are 2D `u/v` coordinates in the plane of the projection frame.

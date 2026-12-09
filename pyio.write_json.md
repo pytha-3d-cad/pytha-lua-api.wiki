@@ -1,13 +1,16 @@
 Writes a Lua data structure to a JSON file.
 
 ```lua
-pyio.write_json(file, value)
+pyio.write_json(file, value [, options])
 ```
 
 Parameter | Type | Description
 ---|---|---
 `file` | `path handle` | The file to write. The [path handle](pytha-Path-Handles) must grant write access.
-`value` | `any` | A Lua value (typically a table) that should be serialized to JSON
+`value` | `table` | A Lua table that should be serialized to JSON
+`options` | `string` or `{...}` | Optional: the name of the encoding, or a table that may contain the following options:
+`options.encoding` | `string` | Encoding of the output file: `"utf8"` (default) or `"utf8-bom"`
+`options.number_format` | `string` | Format of non-integer numbers: `"%.<n>f"` or `"%.<n>g"` with `n` from 0 to 17
 
 ### Return value
 Type | Description
@@ -60,7 +63,9 @@ Only string keys are written for JSON objects. Non-string keys are ignored.
 
 Unsupported Lua types (e.g. functions, userdata) are written as `null`.
 
-The output encoding is UTF-8.
+The output encoding is UTF-8, without a byte order mark unless `"utf8-bom"` is given.
+
+Writing to a file the plugin has chosen itself requires the parts list license. Without it the Lua error `No parts list license available` is raised.
 
 A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_folder](pyui.select_folder) with `"full"` access. Passing a read-only handle raises an error. `false` is returned when the file cannot be opened or written.
 
@@ -68,6 +73,6 @@ A writable [path handle](pytha-Path-Handles) can be obtained from [pyui.select_f
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pyio](pyio), [pyio.parse_json](pyio.parse_json), [pyui.select_folder](pyui.select_folder)

@@ -17,7 +17,7 @@ Currently available functions:
 - [`pygeo.find_duplicate_coordinates`](pygeo.find_duplicate_coordinates)
 
 
-## Notes
+### Remarks:
 
 The `pygeo.*` namespace is intended for geometric preprocessing and analysis.
 
@@ -46,6 +46,6 @@ The returned loop orientation follows the usual convention:
 
 Refer to each function's detail page for its minimum PYTHA version.
 
-## See also:
+### See also:
 
 [pytha](pytha), [pyux](pyux)

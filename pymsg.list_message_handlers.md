@@ -42,6 +42,6 @@ Because several plugins may register a handler for the same topic, the returned 
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pymsg](pymsg), [pymsg.send_message](pymsg.send_message), [config.xml: Message Handler Extension](config.xml-Message-Handler-Extension)

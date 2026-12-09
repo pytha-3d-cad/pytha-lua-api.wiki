@@ -3,14 +3,13 @@ Display a simple message to the user. There is only one button (ok) to dismiss t
 ```lua
 pyui.alert(message)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `message` | `string` | The message to be displayed
 
 ### Return value
 None
 
-## See also
+### See also:
 [run_modal_dialog](pyui.run_modal_dialog)

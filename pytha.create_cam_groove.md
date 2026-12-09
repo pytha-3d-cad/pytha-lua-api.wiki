@@ -27,7 +27,7 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
-### Remarks
+### Remarks:
 This function is similar to [`create_rectangle`](pytha.create_rectangle), but the resulting part additionally carries the CAM machining information. In addition, the groove rectangle is **centered in `v` direction**. Half of the width is in `+v`, half in `-v`. This matches the CNC experience of running a tool along the `u`-axis.
 
 ### Version Support:

@@ -13,4 +13,4 @@ In contrast, `layers` can be used to structure equivalent parts in different con
 
 ### See also:
 
-[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [create_group](pytha.create_group), [dissolve_group](pytha.dissolve_group)
+[pytha](pytha), [Attributes Functions](pytha-Attributes-Functions), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups), [create_group](pytha.create_group), [dissolve_group](pytha.dissolve_group), [set_element_group](pytha.set_element_group), [get_group_members](pytha.get_group_members), [get_group_descendants](pytha.get_group_descendants), [get_element_parent_group](pytha.get_element_parent_group), [get_element_common_group](pytha.get_element_common_group), [enumerate_groups](pytha.enumerate_groups)

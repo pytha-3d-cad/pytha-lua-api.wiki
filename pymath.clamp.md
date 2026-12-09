@@ -16,7 +16,7 @@ Type | Description
 ---|---
 `r` | The clamped number, or a new vector with each component clamped.
 
-### Notes:
+### Remarks:
 - With a single argument, the value is clamped into `[0, 1]`.
 - For a scalar `t` the bounds must be numbers (or `nil`).
 - `t` is not modified.

@@ -17,7 +17,7 @@ Type | Description
 `x` | A new vector of length `n` minimizing `|A . x - b|` while satisfying every box constraint.
 `nil, reason` | On failure, `nil` and a string describing the cause: `"rank deficient"`, `"invalid bounds"` (some `lower` exceeds its `upper`), or `"iteration limit exceeded"`.
 
-### Notes:
+### Remarks:
 - A variable is constrained only where you supply a bound. `nil` entries, and `nil` sides of a `{lower, upper}` pair, leave that direction free.
 - A matrix with fewer rows than columns (`m < n`) cannot have full column rank, so it returns `nil, "rank deficient"` like any other rank-deficient case.
 - This function employs a dense direct solver

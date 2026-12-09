@@ -11,5 +11,5 @@ None
 ### Return value
 None
 
-## See also
+### See also:
 [alert](pyui.alert)

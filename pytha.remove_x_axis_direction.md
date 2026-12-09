@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `number` | The number of edges the x axis was removed from
 
-### Notes:
+### Remarks:
 
 - Works exactly like [`remove_grain_direction`](pytha.remove_grain_direction), but on the x axis attribute.
 - The grain direction of the part is not touched.

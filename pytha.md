@@ -28,12 +28,12 @@ You may also want to read about the following important concepts:
 
 - [Element Handles](pytha-Element-Handles)
 
-### Note
+### Remarks:
 
 The `pytha.*` namespace operates on the **model (construction space)**.
 
 For workflows involving plotted output (e.g. sheets, details, plotted sections), see the [`pyplot`](pyplot) namespace.
 
-## See also:
+### See also:
 
 [pyplot](pyplot), [pyio](pyio), [pyui](pyui)

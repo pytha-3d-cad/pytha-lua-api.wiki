@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `common_group` | An element handles of the group. `nil` if no such group exists.
 
-### Remarks
+### Remarks:
 `common_group` may well be included in `elements`, as this allows to find the topmost group of e.g. an imported pyo. 
 
 ### See also:

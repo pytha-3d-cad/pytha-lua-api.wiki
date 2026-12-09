@@ -3,10 +3,9 @@ Sets the `on_right_click` handler for mouse clicks in the graphics area.
 ```lua
 pyux.set_on_right_click_handler(func)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `func` | `function` | A lua function that is invoked for every mouse click. `nil` will remove the handler.
 
 
@@ -28,7 +27,7 @@ function on_click_handler(info)
 `info.alt_key` | `boolean` | Status of the virtual ALT key.  
 
 
-### Note:
+### Remarks:
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 
@@ -36,5 +35,5 @@ This handler is specific to the current modal environment / dialog and can only 
 
 Minimum PYTHA Version: **V26**
 
-## See also
+### See also:
 [pyux](pyux), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_left_dragstart_handler](pyux.set_on_left_dragstart_handler), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)

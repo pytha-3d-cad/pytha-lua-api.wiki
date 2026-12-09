@@ -17,7 +17,7 @@ Type | Description
 ---|---
 `mat` | A new 3×3 rotation matrix `rot(z, alpha) · rot(x, beta) · rot(z, gamma)`, represented as an array of three row-vectors.
 
-### Notes:
+### Remarks:
 - Uses the **ZXZ** convention; all angles are in degrees.
 - The inverse operation is [`pymath.euler_angles_from_matrix`](pymath.euler_angles_from_matrix).
 

@@ -18,7 +18,7 @@ Type | Description
 ---|---
 `result` | A new vector, matrix or tensor (rank `a_rank + b_rank - 2`), whose axes are the non-contracted axes of `t1` (in order) followed by those of `t2`. If both operands are vectors, the full contraction yields a single `number` (scalar dot product).
 
-### Notes:
+### Remarks:
 - The contracted dimensions must be equal: `a`'s `a_axis` and `b`'s `b_axis` must have the same size.
 - `a` and `b` are not modified. For a function that does not allocate new tables, see [`pymath.dot_inplace`](pymath.dot_inplace).
 

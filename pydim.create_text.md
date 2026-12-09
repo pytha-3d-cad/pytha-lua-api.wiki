@@ -8,7 +8,7 @@ pydim.create_text(text, anchor [,options])
 
 Parameter | Type | Description
 ---|---|---
-`text` | `string` | The text content. An empty string creates nothing and returns `nil`.
+`text` | `string` or `{span, ...}` | The text content, or a table of spans for a formatted text (see below). An empty string creates nothing and returns `nil`.
 `anchor` | `{{x,y,z} [,part]}` | The anchor: the coordinate at index 1 and, optionally, a part [element handle](pytha-Element-Handles) at index 2 that restricts the point search to that part. The coordinate is projected into `options.view` to position the text. If it coincides with a part point, the text is bound to that point (see **Anchoring** below). Group handles are not allowed.
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.view` | `string` | The view in which the text is displayed: `"xy"`, `"-xy"`, `"xz"`, `"-xz"`, `"yz"`, `"-yz"` or `"axo"` (default `"axo"`).
@@ -63,6 +63,26 @@ If the anchor coordinate coincides with a point of a part (within the modelling 
 `"baseline_left"` | `"baseline_center"` | `"baseline_right"`
 `"bottom_left"` | `"bottom_center"` | `"bottom_right"`
 
+### Formatted text
+
+Instead of a string, `text` can be a table of spans. Each span is a table with its own text and format; the spans are joined to one text.
+
+Key | Type | Description
+---|---|---
+`text` | `string` | The text of the span. Spans with an empty text are ignored.
+`size` | `number` | Text height of the span.
+`font` | `string` | Font family of the span.
+`pen` | `number` | Pen of the span.
+`bold` | `boolean` | Bold type.
+`italic` | `boolean` | Italic type.
+`underline` | `boolean` | Underlined type.
+
+Every key a span does not mention is taken from the style of the text.
+
+```lua
+pydim.create_text({{text = "Door "}, {text = "left", bold = true, pen = 2}}, {{600, 400, 0}}, {view = "xy"})
+```
+
 ### Example:
 
 ```lua
@@ -91,6 +111,6 @@ pydim.create_text("12", {{600, 400, 0}, part},
 
 Minimum PYTHA Version: **V27**
 
-## See also:
+### See also:
 
 [pydim](pydim), [pydim.get_text](pydim.get_text), [pydim.update_text](pydim.update_text), [pydim.delete_text](pydim.delete_text), [element handles](pytha-Element-Handles), [pytha.create_text_3d](pytha.create_text_3d), [pyplot.insert_text](pyplot.insert_text)

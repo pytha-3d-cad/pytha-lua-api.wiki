@@ -14,7 +14,7 @@ Type | Description
 ---|---
 `x` | A new vector of length `n` solving `A . x == b`, or `nil` if `A` is singular (not solvable).
 
-### Notes:
+### Remarks:
 - `A` must be square, otherwise an error is raised.
 - You should prefer `pymath.solve_linear` to calculating the inverse explicitly, because it is more numerically accurate (and faster)
 

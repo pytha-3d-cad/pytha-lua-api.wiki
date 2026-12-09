@@ -27,11 +27,11 @@ Field | Type | Description
 `type` | `string` | `"open"` or `"closed"` indicates whether the chain is closed.
 `points` | `{{x,y,z}, ...}` | Coordinates of the chain points. For a closed chain the first point is not repeated at the end.
 `segments` | `{segment_1, segment_2, ...}` | Specification of the segments between consecutive points. A line segment is reported as an empty table `{}`. An arc segment contains the fields below.
-`segment.r` | `number` | Radius of the arc.
+`segment.radius` | `number` | Radius of the arc.
 `segment.orientation` | `"cw"` or `"ccw"` | Clockwise or counter-clockwise orientation of the arc.
 `segment.select_arc` | `"small"` or `"large"` | Selection of the small or large arc with that radius and orientation.
 
-### Notes:
+### Remarks:
 
 - Arc segments are detected from the input point sequence using the 2D analysis tolerance and angle settings of PYTHA.
 - The chain is processed in its local plane; the returned points lie in that same plane.

@@ -1,6 +1,6 @@
 Here we link to the functions belonging to the **Workshop** module of PYTHA, covering CAM machining, joinery generators and edge banding.
 
-> **Note:** These functions require the **Workshop** license. Without it, the call raises an error. You can test for availability beforehand with `check_license_workshop` (or `check_license_edge_banding` for edge banding).
+> **Note:** These functions require the **Workshop** license. Without it, the call raises an error. You can test for availability beforehand with [`check_license_workshop`](pytha.check_license_workshop) (or [`check_license_edge_banding`](pytha.check_license_edge_banding) for edge banding). [`check_license_nesting`](pytha.check_license_nesting) and [`check_license_factory`](pytha.check_license_factory) test for the Nesting and Factory licenses.
 
 ## CAM Machining
 

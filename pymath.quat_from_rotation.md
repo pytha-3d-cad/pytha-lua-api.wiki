@@ -16,7 +16,7 @@ Type | Description
 ---|---
 `q` | A new unit quaternion `{x, y, z, w}` describing the rotation.
 
-### Notes:
+### Remarks:
 - `axis` need not be a unit vector; it is normalized internally. A zero-length (or near-zero) axis falls back to an implementation-defined unit axis, so pass a well-defined non-zero axis for predictable results.
 - The inverse operation is [`pymath.rotation_from_quat`](pymath.rotation_from_quat).
 

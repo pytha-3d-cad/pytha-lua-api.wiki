@@ -4,10 +4,9 @@ Assigns an icon to a button-style control ([create_button](pyui.create_button), 
 pyui.set_control_icon(control, icon_files [, options])
 control:set_control_icon(icon_files, options)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control ` | `control_handle` | Control handle of a button-style or image control
 `icon_files` | `path_handle` or `{path_handle, ...}` | A single icon file, or a list of files with the same motif at different resolutions (see notes)
 `options` | `table` | Optional options table, see below
@@ -21,7 +20,7 @@ Recognized fields of the `options` table:
 ### Return value
 None
 
-## Note
+### Remarks:
 
 Two ways to provide the icon, both supporting crisp display at any display scaling:
 
@@ -38,32 +37,30 @@ To make a button taller (e.g. a prominent action button of two or three lines of
 
 ```lua
 function open_dialog()
-    local dialog = pyui.create_dialog("my_plugin_dialog")
-    dialog:set_window_title("Icon buttons")
+    pyui.run_modal_dialog(function(dialog)
+        dialog:set_window_title("Icon buttons")
 
-    -- variant 1: multi-resolution .ico file
-    local export_button = dialog:create_button(1, "Export")
-    export_button:set_control_icon(pyio.get_plugin_folder_path("icons/export.ico"))
+        -- variant 1: multi-resolution .ico file
+        local export_button = dialog:create_button(1, "Export")
+        export_button:set_control_icon(pyio.get_plugin_folder_path("icons/export.ico"))
 
-    -- variant 2: png set, two lines tall with a larger icon
-    local run_button = dialog:create_button(1, "Run machining")
-    run_button:set_control_icon({
-        pyio.get_plugin_folder_path("icons/run_16.png"),
-        pyio.get_plugin_folder_path("icons/run_32.png"),
-        pyio.get_plugin_folder_path("icons/run_48.png"),
-    }, {size = 32})
-    run_button:set_control_min_height(16)
+        -- variant 2: png set, two lines tall with a larger icon
+        local run_button = dialog:create_button(1, "Run machining")
+        run_button:set_control_icon({
+            pyio.get_plugin_folder_path("icons/run_16.png"),
+            pyio.get_plugin_folder_path("icons/run_32.png"),
+            pyio.get_plugin_folder_path("icons/run_48.png"),
+        }, {size = 32})
+        run_button:set_control_min_height(16)
 
-    dialog:create_ok_button(1)
-    pyui.run_modal_dialog(dialog)
+        dialog:create_ok_button(1)
+    end)
 end
 ```
 
 ### Version Support:
 
-**Minimum PYTHA Version: V27**
+Minimum PYTHA Version: **V27**
 
-The function is absent (`nil`) in older versions, so a plugin can probe for it with `if pyui.set_control_icon then ... end`.
-
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [create_button](pyui.create_button), [create_droplist_button](pyui.create_droplist_button), [set_control_text](pyui.set_control_text), [update_dialog_layout](pyui.update_dialog_layout), [get_plugin_folder_path](pyio.get_plugin_folder_path)

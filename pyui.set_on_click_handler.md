@@ -4,10 +4,9 @@ Sets the `on_click` handler function for controls that support this event. The c
 pyui.set_on_click_handler(control, func)
 control:set_on_click_handler(func)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control` | `control_handle` | A control handle returned by one of the `pyui.create_xxx` control creation functions
 `func` | `function` | A lua function that is invoked for every change event
 
@@ -16,7 +15,7 @@ control:set_on_click_handler(func)
 |---|---|
 `control_handle` | The `control` handle is returned again
 
-### Note:
+### Remarks:
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 The parameters to the `on_click` handler differ slightly depending on the control on which it is used
@@ -28,6 +27,8 @@ function on_click_handler([state])
 || Type | Description |
 |---|---|---|
 `state` | `boolean` | The new state of the control (if applicable)
+
+Some controls pass an index instead: the [droplist button](pyui.create_droplist_button) calls `on_click_handler(index)` with the 1-based index of the chosen option.
 
 A useful pattern is to write the handler function inline
 
@@ -44,5 +45,5 @@ end)
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_button](pyui.create_button), [create_check_box](pyui.create_check_box), [create_radio_button](pyui.create_radio_button)

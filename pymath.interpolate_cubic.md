@@ -17,7 +17,7 @@ Type | Description
 ---|---
 `curve` | A flat list of control points describing the cubic Bézier segments, or `nil` if the curve could not be built (see Notes). Each control point has the same shape as an input point (a `d`-vector, or a plain number when `points` was given as a flat list of numbers). Successive segments share their joint control point: points `1..4` are the first segment, `4..7` the second, and so on. An `"open"` curve returns `3 * (n - 1) + 1` control points, a `"closed"` curve `3 * n` (its last segment closes back to the first point).
 
-### Notes:
+### Remarks:
 - The curve passes through every input point: control point `3 * k + 1` equals input point `k + 1`.
 - Each group of four consecutive control points is a cubic Bézier segment that can be passed straight to [`pymath.eval_bezier`](pymath.eval_bezier).
 - For `"closed"`, give the distinct vertices — do not repeat the first point at the end.

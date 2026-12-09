@@ -4,15 +4,13 @@ Starts a periodic timer that triggers timer events. The timer must have been set
 pyux.start_timer(seconds, timer)
 ```
 
-### Parameters
-
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `seconds` | `number` | Timer interval in seconds. Must be greater than `0`.
 `timer` | `timer_token` | Identifier of the timer that was returned by [`set_timer_handler`](pyux.set_timer_handler)
 
 
-### Note:
+### Remarks:
 
 Starts a timer that periodically invokes the registered timer handler. Note: the timer can only be called when the plugin code is not actively running. 
 
@@ -28,5 +26,5 @@ For backwards compatibility (deprecated): if no `timer_token` is passed, any one
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [pyux](pyux), [set_timer_handler](pyux.set_timer_handler), [stop_timer](pyux.stop_timer)

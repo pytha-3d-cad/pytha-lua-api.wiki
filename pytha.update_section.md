@@ -25,6 +25,6 @@ This is useful after model changes when dependent section geometry should be reg
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pytha.create_section](pytha.create_section), [pytha.delete_section](pytha.delete_section)

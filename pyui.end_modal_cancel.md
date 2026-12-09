@@ -4,7 +4,7 @@ Cancels a modal (sub-) dialog. Equivalent to pressing the  Cancel button.
 pyui.end_modal_cancel() 
 ```
 
-### Note:
+### Remarks:
 
 This function is specific to the current modal environment / dialog and can only be set within a (sub-) dialog.
 

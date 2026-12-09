@@ -14,11 +14,9 @@ The `file` handle has to be retreived via [select_pyo](pyux.select_pyo).
 
 
 ### Return value
-Type | Description
----|---
-`{element_handle, ...}` | A table containing the element handles of the newly imported parts 
+None
 
-### Remarks
+### Remarks:
 
 This function will open a project including all of its presets, such as plot sheets and pen and layer settings, discarding the current project. In contrast, [import_pyo](pytha.import_pyo) will import a file into the current project, but will not overwrite the presets.
 

@@ -4,15 +4,14 @@ Hide a control. A hidden control still takes up space in the dialog layout. This
 pyui.hide_control(control [,visibility])
 control:hide_control([visibility])
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control ` | `control_handle` | Control handle
 `visibility` | `boolean` | Optional: new visibility, default: `false`
 
 ### Return value
 None
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [show_control](pyui.show_control), [enable_control](pyui.enable_control), [disable_control](pyui.disable_control), [delete_control](pyui.delete_control)

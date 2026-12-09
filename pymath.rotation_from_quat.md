@@ -16,7 +16,7 @@ Type | Description
 `axis` | A new unit 3-vector, the rotation axis.
 `angle` | The rotation angle in **degrees**.
 
-### Notes:
+### Remarks:
 - This is the inverse of [`pymath.quat_from_rotation`](pymath.quat_from_rotation).
 - Returns **two** values; `axis` is normalized.
 

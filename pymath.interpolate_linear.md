@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `r` | `v + (w - v) * t` — a number if the inputs are numbers, otherwise a new vector of the same dimension.
 
-### Notes:
+### Remarks:
 - `t` is not clamped: values outside `[0, 1]` extrapolate beyond `v` or `w`. Combine with [`pymath.clamp`](pymath.clamp) if clamping is wanted.
 - Both vectors must have the same dimension; `v` and `w` are not modified.
 - For spherical interpolation of rotations see [`pymath.interpolate_quat`](pymath.interpolate_quat); for a smooth curve through several points see [`pymath.interpolate_cubic`](pymath.interpolate_cubic).

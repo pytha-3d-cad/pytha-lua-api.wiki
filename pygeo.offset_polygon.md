@@ -21,7 +21,7 @@ Type | Description
 `offset_loops` | `{{loop_points_1} [, {loop_points_2}, ...]}` | List of offset loops in the same structure as [`pytha.create_polygon_ex`](pytha.create_polygon_ex) input. May contain more than one loop if the offset splits the original (e.g. an inward offset that cuts a narrow region in two), or zero loops if the offset collapses the polygon entirely.
 `mantle_faces` | `{{loop_points_1, original_segment_index=integer} [, ...]}` | List of mantle faces, one per original polygon edge, in the same order as the input edges. Each entry is a closed loop in the same structure as [`pytha.create_polygon_ex`](pytha.create_polygon_ex) input, plus an additional named field `original_segment_index`. The index is 1-based and identifies the edge from `points[i]` to `points[i+1]` (or from `points[#points]` to `points[1]` for the last edge) that produced this mantle.
 
-### Notes:
+### Remarks:
 
 - The function performs a purely 2D operation in the local `u/v` plane and does not create any elements in the project.
 - The orientation of `points` is preserved. For a counter-clockwise input, the offset loops are also counter-clockwise.

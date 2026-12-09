@@ -3,10 +3,9 @@ Sets the `on_left_dragstart` handler for mouse dragging in the graphics area.
 ```lua
 pyux.set_on_left_dragstart_handler(function)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `function` | `function` | A lua function that is invoked when dragging is started. `nil` will remove the handler.
 
 
@@ -26,7 +25,7 @@ function on_click_handler(info)
 `info.shift_key` | `boolean` | Status of the virtual SHIFT key.
 `info.alt_key` | `boolean` | Status of the virtual ALT key.  
 
-### Note:
+### Remarks:
 
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
@@ -38,5 +37,5 @@ In order to retreive `on_left_dragmove` and `on_left_dragend` events, the `on_le
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [set_on_left_dragmove_handler](pyux.set_on_left_dragmove_handler), [set_on_left_dragend_handler](pyux.set_on_left_dragend_handler), [set_on_left_click_handler](pyux.set_on_left_click_handler), [set_on_right_click_handler](pyux.set_on_right_click_handler), [show_cursor_crosshair](pyux.show_cursor_crosshair)

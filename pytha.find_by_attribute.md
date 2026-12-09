@@ -17,7 +17,7 @@ Type | Description
 ---|---
 `elements` | `{handle, ...}` | Array of [element handles](pytha-Element-Handles) whose attribute equals `value`. Returns an empty table if nothing matches.
 
-### Notes:
+### Remarks:
 
 - The match is on the formatted value string, so numeric and list attributes are compared as they are displayed, not as raw internal values.
 - The search is a linear scan over all elements of the requested type(s). For large models, pass `element_type` to limit the scan.

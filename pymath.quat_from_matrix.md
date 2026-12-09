@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `q` | A new unit quaternion `{x, y, z, w}` describing the same rotation as `mat`.
 
-### Notes:
+### Remarks:
 - `mat` is expected to be a proper rotation matrix (orthogonal, determinant `+1`).
 - The inverse operation is [`pymath.matrix_from_quat`](pymath.matrix_from_quat).
 

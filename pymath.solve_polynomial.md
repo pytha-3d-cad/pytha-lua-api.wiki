@@ -21,7 +21,7 @@ Type | Description
 ---|---
 `roots` | A new array of the real roots in **ascending** order. Empty if the polynomial has no real root in the interval.
 
-### Notes:
+### Remarks:
 - The degree follows from the number of coefficients, so `{1, -3, 2}` is the quadratic `x² - 3x + 2`. Passing three coefficients gives the same roots as [`pymath.solve_quadratic`](pymath.solve_quadratic) with the same arguments, as a sorted array — except that a double root appears only once here, while `solve_quadratic` returns it twice.
 - Leading zeros simply lower the degree, so a padded array such as `{0, 0, 1, -2}` is solved as the linear polynomial `x - 2`. This makes it safe to build coefficient arrays of a fixed length.
 - Each root is reported once, whatever its multiplicity, so the length of the result is not the degree. At higher degrees a root of even multiplicity may still surface as two near-identical entries.

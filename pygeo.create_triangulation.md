@@ -20,7 +20,7 @@ Type | Description
 `triangle_edges` | `{{k1,k2,k3}, ...}` | List of edge index triples. The edge `k_j` of triangle `i` lies opposite vertex `p_j` of the same triangle. Edges shared between two triangles carry the same index in both, which allows the result to be traversed as an edge graph.
 `triangle_neighbours` | `{{n1,n2,n3}, ...}` | List of neighbour triangle indices. The neighbour `n_j` of triangle `i` is the triangle sharing the edge opposite vertex `p_j`, as a 1-based index into `triangles`. A value of `0` indicates that the corresponding edge lies on the boundary of the triangulation and has no neighbour.
 
-### Notes:
+### Remarks:
 
 - The triangulation covers the convex hull of `points`. If the result must be restricted to a polygonal region with holes, filter the returned triangles against the region after the call.
 - Constraint edges may reference any pair of points; they are not restricted to a closed outline. Multiple boundary loops can be passed together to triangulate regions with holes. Constaint edges may, however, not intersect.

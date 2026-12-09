@@ -17,7 +17,7 @@ Return | Type | Description
 `inside` | `boolean` | `true` if the point lies inside the polygon (positive winding number).
 `winding` | `integer` | The winding number of the polygon around the test point.
 
-### Notes:
+### Remarks:
 
 - Positive winding is always counter-clockwise (CCW). A point inside a clockwise loop receives a negative winding number and is therefore reported as outside.
 - Holes are supported by connecting the outside with the hole through an arbitrary connecting edge that is traversed once in each direction (see the example). The two traversals cancel out exactly, so the connecting edge is transparent: every point — even a point exactly on the connecting edge — is classified as if the edge were not present. A hole must be traversed clockwise.

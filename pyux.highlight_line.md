@@ -23,7 +23,7 @@ To remove the highlight line use [pyux.clear_highlights](pyux.clear_highlights).
 Minimum PYTHA Version: **V26**
 
 
-## See also:
+### See also:
 
 [pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.highlight_coordinate](pyux.highlight_coordinate), [pyux.highlight_element](pyux.highlight_element), [pyux.select_coordinate](pyux.select_coordinate)
 

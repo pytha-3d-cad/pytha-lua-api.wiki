@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `m` | The same table passed in, now transposed (returned for convenience).
 
-### Notes:
+### Remarks:
 - `axis1` and `axis2` must address axes of equal size, otherwise an error is raised. For a non-square (shape-changing) transpose, use [`pymath.transpose`](pymath.transpose).
 - If `axis1 == axis2`, `m` is left unchanged.
 - `nil` holes in `m` are filled with `0.0`.

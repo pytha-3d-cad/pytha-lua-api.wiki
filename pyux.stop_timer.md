@@ -4,14 +4,12 @@ Stops a periodic timer. The timer must have been set up by [set_timer_handler](p
 pyux.stop_timer(timer)
 ```
 
-### Parameters
-
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `timer` | `timer_token` | Identifier of the timer that was returned by [`set_timer_handler`](pyux.set_timer_handler)
 
 
-### Note:
+### Remarks:
 
 After this call, no more timer events will be dispatched to the timer handler until the timer is potentially restarted.
 
@@ -24,5 +22,5 @@ For backwards compatibility (deprecated): if nil is passed instead of `timer_tok
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [pyux](pyux), [set_timer_handler](pyux.set_timer_handler), [start_timer](pyux.start_timer), [stop_animation](pyux.stop_animation)

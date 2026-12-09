@@ -21,7 +21,9 @@ Key | Possible Values | Description
 `zoom_v` | `boolean` | A boolean that specifies whether the group can be stretched in v-direction: `false` (default) or `true`
 `zoom_w` | `boolean` | A boolean that specifies whether the group can be stretched in w-direction: `false` (default) or `true`
 
-### Remarks
+`nil` if `element` was deleted. A handle that is not a group raises an error.
+
+### Remarks:
 When replacing groups in PYTHA with the automatic replacement function the original group will determine the orientation of the replacement part (e.g. whether to be centered or oriented at the front/back side) while the loaded replacement group carries the information in which directions it can be stretched to fit the size of the original part. For further information on this topic please refer to the PYTHA manuals.
 
 ### See also:

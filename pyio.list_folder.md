@@ -50,6 +50,6 @@ The handle must grant directory access (see [Access levels](pytha-Path-Handles))
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pyio](pyio), [Path Handles](pytha-Path-Handles), [pyio.append_path](pyio.append_path), [get_library_handle](pyux.get_library_handle)

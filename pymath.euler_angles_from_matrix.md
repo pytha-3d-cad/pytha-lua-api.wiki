@@ -17,7 +17,7 @@ Type | Description
 `beta` | x-rotation, in **degrees**; returned in the range `[0, 180]`.
 `gamma` | Final z-rotation, in **degrees**.
 
-### Notes:
+### Remarks:
 - Uses the **ZXZ** convention `rot(z, alpha) · rot(x, beta) · rot(z, gamma)`.
 - Returns **three** separate values, not a table.
 - `beta` is returned in `[0, 180]`. To obtain an equivalent solution with `beta` in `[-90, 90]`, apply the identity:

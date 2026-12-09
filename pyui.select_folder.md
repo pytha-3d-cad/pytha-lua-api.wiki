@@ -4,8 +4,6 @@ Displays the system folder-selection dialog and returns a [path handle](pytha-Pa
 pyui.select_folder(access, title, options)
 ```
 
-### Parameters
-
 Parameter | Type | Description
 ---|---|---
 `access` | `string` | The access to request for the selected folder. One of `"read"` (read only) or `"full"` (create, modify and delete files).
@@ -47,6 +45,6 @@ end
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pyui](pyui), [Path Handles](pytha-Path-Handles), [pyui.select_open_file](pyui.select_open_file), [pyui.select_save_file](pyui.select_save_file), [pyio.write_lines](pyio.write_lines), [pyio.append_path](pyio.append_path), [pyio.list_folder](pyio.list_folder)

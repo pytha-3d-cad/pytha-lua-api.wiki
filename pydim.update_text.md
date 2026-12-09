@@ -11,6 +11,7 @@ Parameter | Type | Description
 `text` | `element_handle` | An [element handle](pytha-Element-Handles) of type `"text"`.
 `changes` | `{...}` | The fields to change. Every field the table does not mention keeps its current value.
 `changes.text` | `string` | The new text content.
+`changes.spans` | `{span, ...}` | The new text content as a table of spans, see [`pydim.create_text`](pydim.create_text). Cannot be combined with `changes.text`. A span with `field = true` cannot be written and raises an error.
 `changes.angle` | `number` | Rotation of the text in degrees.
 `changes.orientation` | `string` | The point of the text box that sits on the text position, see [`pydim.create_text`](pydim.create_text).
 `changes.position` | `{x,y}` | Position of the text in the plane of the view, in object units — the value [`pydim.get_text`](pydim.get_text) reports, not an offset from the anchor.
@@ -49,6 +50,6 @@ pydim.update_text(t, {leader = false})
 
 Minimum PYTHA Version: **V27**
 
-## See also:
+### See also:
 
 [pydim](pydim), [pydim.create_text](pydim.create_text), [pydim.get_text](pydim.get_text), [pydim.delete_text](pydim.delete_text), [element handles](pytha-Element-Handles)

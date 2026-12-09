@@ -4,10 +4,9 @@ Sets the range of the [spin button](https://en.wikipedia.org/wiki/Spinner_(compu
 pyui.set_control_range(control, bound_min, bound_max)
 control:set_control_range(bound_min, bound_max)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control ` | `control_handle` | Control handle
 `bound_min` | `integer` | Optional: Lower limit of the spin button range
 `bound_max` | `integer` | Optional: Upper limit of the spin button range
@@ -15,9 +14,9 @@ control:set_control_range(bound_min, bound_max)
 ### Return value
 None
 
-## Note
+### Remarks:
 
 `bound_min` and `bound_max` only limit the range of the spin buttons, but not any input in the text box.
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [create_text_spin](pyui.create_text_spin), [set_control_text](pyui.set_control_text), [set_on_change_handler](pyui.set_on_change_handler)

@@ -25,7 +25,7 @@ Type | Description
 ---|---
 `{element_handle, ...}` | A table containing the element handles of the newly created parts. Often it is just one element.
 
-### Example
+### Example:
 
 ```lua
 local profiles = pytha.create_modulated_profile(base_part, {
@@ -53,7 +53,7 @@ local additive_profiles = pytha.create_modulated_profile(base_part, {
 })
 ```
 
-### Notes:
+### Remarks:
 
 - The `base_part` is not deleted.
 - If `base_part` contains multiple faces, profiles over all faces will be created.

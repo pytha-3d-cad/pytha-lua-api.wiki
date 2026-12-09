@@ -17,6 +17,8 @@ Type | Description
 Key | Type | Description
 ---|---|---
 `text` | `string` | The text content.
+`spans` | `{span, ...}` | The formatted sections of the text, in order. Each span is a table with the keys `text`, `size`, `font`, `pen`, `bold`, `italic` and `underline`, see [`pydim.create_text`](pydim.create_text). An empty `font` stands for the font of the text. A span that shows a field has `field = true` and reports its formula as `text`.
+`bounding_box` | `{{x,y}, ...}` | The four corners of the text box, in the same coordinates as `position`.
 `view` | `string` | The view the text is displayed in. Absent for views the Lua API does not expose (perspective).
 `orientation` | `string` | The point of the text box that sits on the text position, see [`pydim.create_text`](pydim.create_text).
 `angle` | `number` | Rotation of the text in degrees.
@@ -48,6 +50,6 @@ end
 
 Minimum PYTHA Version: **V27**
 
-## See also:
+### See also:
 
 [pydim](pydim), [pydim.create_text](pydim.create_text), [pydim.update_text](pydim.update_text), [element handles](pytha-Element-Handles)

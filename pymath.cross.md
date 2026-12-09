@@ -14,7 +14,7 @@ Type | Description
 ---|---
 `w` | A new 3-vector `u × v`, perpendicular to both `u` and `v`.
 
-### Notes:
+### Remarks:
 - Both arguments must be 3-vectors (arrays of length 3) — the cross product is only provided in three dimensions.
 - `u` and `v` are not modified.
 - The orientation follows the right-hand rule: `pymath.cross({1,0,0}, {0,1,0}) == {0,0,1}`.

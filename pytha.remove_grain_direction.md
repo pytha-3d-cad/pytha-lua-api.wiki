@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `number` | The number of edges the grain direction was removed from
 
-### Notes:
+### Remarks:
 
 - A part or group handle removes the grain direction from every grain edge of those parts, including the edge on the opposite face.
 - A direction edge that was created as a free line and carries no face is deleted; an edge of the part itself only loses the attribute and returns to the main pen of the part.

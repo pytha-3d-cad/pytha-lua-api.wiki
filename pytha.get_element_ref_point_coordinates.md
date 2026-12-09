@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `{{x,y,z},...}` | A table of point coordinates
 
-### Remarks
+### Remarks:
 The function will return a list of all reference points of `element`. It is recommended to only pass a single element handle to the function in order to clearly identify the coordinates of reference point 1/2/3... of `element`.
 
 ### See also:

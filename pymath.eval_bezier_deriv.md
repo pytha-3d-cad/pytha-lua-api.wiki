@@ -14,7 +14,7 @@ Type | Description
 ---|---
 `result` | The derivative dC/dt at `t`: a `number` for scalar control points, or a vector of the same dimension for point control points.
 
-### Notes:
+### Remarks:
 - Same conventions as [`pymath.eval_bezier`](pymath.eval_bezier); only the curve's derivative is returned.
 - For control points defining a curve of degree `n - 1`, the derivative is a Bézier curve of degree `n - 2`.
 

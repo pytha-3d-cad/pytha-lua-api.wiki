@@ -3,10 +3,9 @@ Sets up a handler to create fluid animations in 3D space. Use [`pyux.start_anima
 ```lua
 pyux.set_animation_handler(handler)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `func` | `function` | A lua function that is invoked when the timer event occurs. `nil` will remove the handler.
 
 
@@ -22,7 +21,7 @@ function on_timer_handler(seconds)
 |---|---|---|
 `seconds` | `number` | Elapsed time since `pyux.start_animation` in seconds
 
-### Note:
+### Remarks:
 
 Use [`pyux.start_animation`](pyux.start_animation) to start the animation.
 
@@ -39,5 +38,5 @@ In case of lua errors, the animation handler function will silently fail!
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [pyux](pyux), [start_animation](pyux.start_animation), [stop_animation](pyux.stop_animation), [set_timer_handler](pyux.set_timer_handler)

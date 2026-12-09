@@ -21,7 +21,7 @@ Type | Description
 
 The outer loop is returned counter-clockwise, inner loops (holes) clockwise. For a closed loop the first point is not repeated at the end.
 
-### Notes:
+### Remarks:
 
 - The returned coordinates are 2D `u/v` coordinates in the cutting plane.
 - Inner contours (holes) are returned as separate loops of the same section.

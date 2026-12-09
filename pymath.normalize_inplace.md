@@ -15,7 +15,7 @@ Type | Description
 `v` | The same table that was passed in, now of unit length (returned for convenience) — or `nil` if the length of `v` is not above the threshold.
 `len` | The original length of `v` before normalization (only on success).
 
-### Notes:
+### Remarks:
 - On failure (`nil` returned) the entries of `v` are left unchanged.
 - `nil` holes in `v` are filled with `0.0`, so the vector is fully dense afterwards (also on failure).
 - All other guarantees of [`pymath.normalize`](pymath.normalize) apply: overflow-safe length computation, `nil` for non-finite input, a `threshold` of `0` rejects exactly the zero vector, and the result components lie in `[-1, 1]`.

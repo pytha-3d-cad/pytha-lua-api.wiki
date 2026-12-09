@@ -23,7 +23,7 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
-### Note:
+### Remarks:
 
 The order of `points` determines the direction of the face normal: counter-clockwise (as seen from `+w`) gives a normal along `+w`, clockwise gives a normal along `-w`. See [Face orientation and normals](pytha-Axes-and-Directions#face-orientation-and-normals).
 

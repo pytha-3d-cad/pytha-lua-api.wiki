@@ -17,7 +17,7 @@ Type | Description
 ---|---
 `result` | A new tensor with the sizes of `axis1` and `axis2` swapped. If `axis1 == axis2`, the result is an unchanged copy of `m`.
 
-### Notes:
+### Remarks:
 - `m` is not modified. To transpose in place, see [`pymath.transpose_inplace`](pymath.transpose_inplace).
 - For higher-rank tensors only the two named axes are exchanged; all other axes keep their position.
 

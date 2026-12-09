@@ -2,12 +2,10 @@ Create a popup menu for the user to select one of multiple options. The popup me
 
 ```lua
 pyui.create_popup_menu(control, item_table)
-control:create_popup_menu(item_table)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control` | `control_handle` or `nil` | Specifies the control below which the popup is created. `nil` will attach the popup to the mouse cursor.
 `item_table` | `{item1, ...}` | A table containing the list of popup menu items.
 
@@ -17,11 +15,11 @@ Each popup menu `item` is represented by a table with the following options:
 |---|---|---|
 `item.text` | `string` | Name of the popup menu item. An empty stril will create a menu separator and ignore the following options.
 `item.submenu` | `{item1, ...}` | A table containing the list of submenu items. It has the same structure as `item_table`
-`options.handler` | `function` | A lua function that is invoked when clicking the item.
+`item.handler` | `function` | A lua function that is invoked when clicking the item.
 
 ### Version Support:
 
 Minimum PYTHA Version: **V26**
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [set_on_change_handler](pyui.set_on_change_handler), [create_drop_list](pyui.create_drop_list)

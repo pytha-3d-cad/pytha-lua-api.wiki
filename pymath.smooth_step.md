@@ -9,14 +9,14 @@ Parameter | Type | Description
 ---|---|---
 `t` | `number` | Input value.
 `t_min` | `number` *(optional)* | Start of the ramp: the result is `0` for `t <= t_min`. Default `0`.
-`t_max` | `number` *(optional)* | End of the ramp: the result is `1` for `t >= t_max`. Default `1`. Must differ from `t_min`.
+`t_max` | `number` *(optional)* | End of the ramp: the result is `1` for `t >= t_max`. Default `1`. Must differ from `t_min`. `t_min` and `t_max` have to be given together.
 
 ### Return value
 Type | Description
 ---|---
 `s` | A number in `[0, 1]` that increases smoothly (with zero slope at both ends) as `t` runs from `t_min` to `t_max`, and is constant outside the interval.
 
-### Notes:
+### Remarks:
 - The ramp is the cubic Hermite smoothstep `s = 3u² - 2u³`, where `u` is `t` rescaled to `[0, 1]` and clamped.
 - Unlike [`pymath.interpolate_linear`](pymath.interpolate_linear), the result is clamped: `0` below `t_min`, `1` above `t_max`.
 - Swapping the bounds (`t_min > t_max`) yields a descending ramp from 1 down to 0.

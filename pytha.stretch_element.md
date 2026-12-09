@@ -3,7 +3,7 @@ Stretches a single element or a table of elements to a given size.
 Similar to the `Part tools -> Stretch` function in the PYTHA user interface.
 
 ```lua
-pytha.stretch_element(element, dimentsions [,options]) 
+pytha.stretch_element(element, dimensions [,options]) 
 ```
 
 Parameter | Type | Description

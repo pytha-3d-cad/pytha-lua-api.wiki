@@ -15,7 +15,7 @@ Parameter | Type | Description
 ### Return values
 none
 
-### Note:
+### Remarks:
 
 The history table is saved recursively (including sub-tables). All table-entries are saved, where the key is a `number` or `string` and where the value may be a `number`, `string`, `table`, `boolean`, [`element_handle`](pytha-Element-Handles).
 

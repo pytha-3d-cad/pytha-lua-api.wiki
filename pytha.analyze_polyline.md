@@ -24,7 +24,7 @@ Field | Type | Description
 `type` | `string` | `"open"` or `"closed"` indicates whether the chain is closed.
 `points` | `{{x,y,z}, ...}` | Coordinates of the chain points. For a closed chain the initial point is not repeated at the end.
 
-### Notes:
+### Remarks:
 
 - The order in which chains are returned is not guaranteed.
 - For a closed chain, the first point is not duplicated as the last point.

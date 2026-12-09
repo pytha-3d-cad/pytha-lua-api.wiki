@@ -15,7 +15,7 @@ Type | Description
 `u` | A new vector `v / |v|` of the same dimension, or `nil` if the length of `v` is not above the threshold.
 `len` | The original length of `v` (only on success).
 
-### Notes:
+### Remarks:
 - `v` is not modified.
 - Use the `nil` return to catch degenerate input (e.g. a zero direction vector) instead of dividing by a near-zero length yourself.
 - The length computation is overflow-safe, like [`pymath.length`](pymath.length). `nil` is also returned if the length overflows or the input is not finite.

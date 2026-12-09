@@ -18,7 +18,7 @@ Type | Description
 `type` | `string` | `"point"` if the point rests on a polygon point, `"edge"` if it rests on an edge, `nil` if it is not on the boundary.
 `index` | `integer` | 1-based number of that polygon point or edge. Not returned if `type` is `nil`.
 
-### Notes:
+### Remarks:
 
 - The input is a single loop only.
 - Edges are numbered like their start point: edge `i` runs from point `i` to point `i + 1`, and the last edge closes the loop from the last point back to point `1`.

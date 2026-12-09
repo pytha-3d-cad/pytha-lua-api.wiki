@@ -14,6 +14,7 @@ Parameter | Type | Description
 Type | Description
 ---|---
 `number` | Rotation angle of the group in degrees
+`nil` | `element` was deleted. A handle that is not a group raises an error.
 
 ### Version Support:
 

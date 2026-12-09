@@ -33,7 +33,7 @@ Type | Description
 `offset_loops` | `{{loop_points_1} [, {loop_points_2}, ...]}` | List of offset loops in the same structure as [`pytha.create_polygon_ex`](pytha.create_polygon_ex) input. Outer loops are returned counter-clockwise, hole loops are returned clockwise. May contain a different number of loops than the input if the offset splits or merges parts of the boundary.
 `mantle_faces` | `{{loop_points_1} [, {loop_points_2}, ...]}` | List of mantle faces in the same structure as [`pytha.create_polygon_ex`](pytha.create_polygon_ex) input. Each mantle is a closed loop. No per-mantle index back to the original geometry is provided in this variant, because each arc segment in the input expands into multiple mantles after tessellation and the mapping would be ambiguous; use [`pygeo.offset_polygon`](pygeo.offset_polygon) if you need the index correspondence.
 
-### Notes:
+### Remarks:
 
 - The function performs a purely 2D operation in the local `u/v` plane and does not create any elements in the project.
 - Arc segments in the input are tessellated into edges before the offset is computed; the returned loops contain only plain point coordinates. Arc, radius, angle and bulge information is not preserved in the result.

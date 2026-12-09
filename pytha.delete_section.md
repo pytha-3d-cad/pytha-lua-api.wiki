@@ -24,6 +24,6 @@ Deletion also removes section-related generated parts.
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pytha.create_section](pytha.create_section), [pytha.update_section](pytha.update_section)

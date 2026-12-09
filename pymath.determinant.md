@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `d` | The determinant of `A` as a `number`. 
 
-### Notes:
+### Remarks:
 - `A` must be square, otherwise an error is raised.
 
 ### Example:

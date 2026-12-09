@@ -4,8 +4,6 @@ Displays the system file-save dialog and returns a writable [path handle](pytha-
 pyui.select_save_file(type, title, options)
 ```
 
-### Parameters
-
 Parameter | Type | Description
 ---|---|---
 `type` | `table` *(optional)* | An array of file-type filters, each a table `{name = "Text File", filter = "*.txt"}`. A filter may hold several patterns separated by semicolons, e.g. `"*.jpg;*.jpeg"`. If omitted, any file name can be chosen.
@@ -50,6 +48,6 @@ end
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pyui](pyui), [Path Handles](pytha-Path-Handles), [pyui.select_open_file](pyui.select_open_file), [pyui.select_folder](pyui.select_folder), [pyio.append_path](pyio.append_path)

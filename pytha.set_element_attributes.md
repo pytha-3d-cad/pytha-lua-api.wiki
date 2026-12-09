@@ -11,7 +11,7 @@ Parameter | Type | Description
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
 `attributes` | `{...}` | Table of attributes with the `key` as the [attribute ID](pytha-Attributes) and the `value` as the attribute value
 
-### Remarks: 
+### Remarks:
 
 If the function raises the error `-8004` a certain attribute cannot be assigned to the element type. Please check the PYTHA attributes dialog to get a list of the attributes for each element type.
 

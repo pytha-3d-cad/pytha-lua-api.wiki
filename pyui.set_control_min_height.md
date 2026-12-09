@@ -4,17 +4,16 @@ Sets a minimum height for a single control. The control is then never shorter th
 pyui.set_control_min_height(control, height)
 control:set_control_min_height(height)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control` | `control_handle` | Control handle
 `height` | `number` | Minimum height in dialog units (DLU). `0` removes the requirement.
 
 ### Return value
 None
 
-## Note
+### Remarks:
 
 Heights are given in dialog units rather than pixels, so they scale with the dialog font and with the display scaling (DPI) of the dialog. Eight vertical DLU correspond to roughly one line of text, so a height of `80` is about ten lines.
 
@@ -26,27 +25,25 @@ Set the minimum directly after creating the control. If it is applied to a contr
 
 ```lua
 function open_dialog()
-    local dialog = pyui.create_dialog("my_plugin_dialog")
-    dialog:set_window_title("Select part")
+    pyui.run_modal_dialog(function(dialog)
+        dialog:set_window_title("Select part")
 
-    local list = dialog:create_list_box(1)
-    list:insert_control_item("Door")
-    list:insert_control_item("Drawer")
-    list:insert_control_item("Shelf")
+        local list = dialog:create_list_box(1)
+        list:insert_control_item("Door")
+        list:insert_control_item("Drawer")
+        list:insert_control_item("Shelf")
 
-    -- about 15 lines instead of the default height
-    list:set_control_min_height(120)
+        -- about 15 lines instead of the default height
+        list:set_control_min_height(120)
 
-    dialog:create_ok_button(1)
-    pyui.run_modal_dialog(dialog)
+        dialog:create_ok_button(1)
+    end)
 end
 ```
 
 ### Version Support:
 
-**Minimum PYTHA Version: V27**
+Minimum PYTHA Version: **V27**
 
-The function is absent (`nil`) in older versions, so a plugin can probe for it with `if pyui.set_control_min_height then ... end`.
-
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [Dialog Layout](pyui-Dialog-Layout), [set_column_min_width](pyui.set_column_min_width), [create_list_box](pyui.create_list_box), [create_text_area](pyui.create_text_area), [set_control_icon](pyui.set_control_icon), [update_dialog_layout](pyui.update_dialog_layout)

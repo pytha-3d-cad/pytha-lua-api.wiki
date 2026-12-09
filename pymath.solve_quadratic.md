@@ -17,7 +17,7 @@ Type | Description
 `r_small` | The root of **smaller absolute value**, or `nil` if the equation has no real root at all.
 `r_large` | The root of **larger absolute value**, or `nil` if there is no second finite root.
 
-### Notes:
+### Remarks:
 - The two roots are labelled by their **absolute value, not by their value**: for `x² + 3x + 2` the result is `-1, -2`. Use [`pymath.solve_polynomial`](pymath.solve_polynomial) if you need them in ascending order.
 - The ordering is what makes the degenerate cases predictable: when the equation collapses to a linear one (`a` at or below the internal tolerance), the surviving root is always returned as `r_small` and `r_large` is `nil`. So a single non-`nil` first return value is all you need to check.
 - A double root is returned twice, so `r_small == r_large`.

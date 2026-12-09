@@ -4,7 +4,7 @@ All functions that create controls take the column position of the control as th
 
 ```lua
 ...
-dialog:create_label_left(1, "Enter Text")
+dialog:create_label(1, "Enter Text")
 dialog:create_text_box({2,4})
 ```
 Here, the first call creates a label in the first column, the second call creates a text box that spans all columns from 2 to (and including) 4.

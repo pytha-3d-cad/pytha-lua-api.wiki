@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `result` | `{coos = {x,y,z}, normal = {x,y,z}, part = element_handle, polygon = {polygon_ex = {{loop_points_1}, ...}}}` | A result table. `coos` is the snapped 3D pick coordinate in local coordinates. `normal` is the face normal in local coordinates. `part` is the element handle of the picked part (omitted if no part was hit). `polygon.polygon_ex` is the face outline in the same loop structure as the input of [`pytha.create_polygon_ex`](pytha.create_polygon_ex): the outer loop first, hole loops afterwards. Points are 3D coordinates in local space. The whole `polygon` field is omitted if no face was identified at the cursor position.
 
-### Notes:
+### Remarks:
 
 - The function performs a single identification at the given viewport position. To pick interactively, register an event handler with [`pyux.set_on_left_click_handler`](pyux.set_on_left_click_handler) and call `identify_face` from inside it.
 - The returned loop coordinates lie on the picked face's plane. Use `normal` together with any point of the polygon (for example its first vertex) to set up a local 2D coordinate system on that face.
@@ -38,7 +38,7 @@ pick_btn:set_on_click_handler(function()
 
         if result and result.polygon and result.polygon.polygon_ex then
             local outer_loop = result.polygon.polygon_ex[1][1]
-            pyio.message(string.format("Outer loop has %d vertices",
+            print(string.format("Outer loop has %d vertices",
                 #outer_loop))
         end
     end)

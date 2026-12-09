@@ -20,7 +20,7 @@ Type | Description
 ---|---
 `points` | `{{x,y,z}, ...}` | The offset contour as a flat list of 3D points. Arcs in the offset result are returned as their endpoints only.
 
-### Notes:
+### Remarks:
 
 - Arc segments are detected from the input point sequence using the 2D analysis tolerance and angle settings of PYTHA.
 - The chain is processed in its local plane; the returned points lie in that same plane.

@@ -4,10 +4,9 @@ Sets the cue banner (placeholder text) of a control. The cue banner is displayed
 pyui.set_control_cuebanner(control, text)
 control:set_control_cuebanner(text)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control ` | `control_handle` | Control handle
 `text` | `string` | Placeholder text, or an empty string to remove the cue banner
 
@@ -24,10 +23,13 @@ None
 
 ```lua
 local function on_dialog(dlg)
-    local name = pyui.create_text_box(dlg, "")
+    local name = pyui.create_text_box(dlg, 1)
     pyui.set_control_cuebanner(name, pyloc "Part name")
 
-    local search = pyui.create_combo_box(dlg, {"Board", "Rail", "Panel"})
+    local search = pyui.create_combo_box(dlg, 2)
+    for i, item in ipairs({"Board", "Rail", "Panel"}) do
+        search:insert_control_item(item)
+    end
     search:set_control_cuebanner(pyloc "Search...")
 end
 ```
@@ -36,5 +38,5 @@ end
 
 Minimum PYTHA Version: **V27**
 
-## See also:
+### See also:
 [Control Gallery](pyui-Control-Gallery), [set_control_text](pyui.set_control_text), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [Localization and Translation](pyui-Localization-and-Translation)

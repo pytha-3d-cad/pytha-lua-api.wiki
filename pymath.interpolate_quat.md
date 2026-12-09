@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `q` | A new quaternion interpolated between `q1` and `q2`.
 
-### Notes:
+### Remarks:
 - At `t = 0` the result equals `q1`; at `t = 1` it equals `q2`.
 - `q1` and `q2` should be unit quaternions for the interpolation to describe a pure rotation.
 

@@ -1,15 +1,15 @@
 Aligns all following items for the specified columns in one row. 
 
 ```lua
-pyui.create_align(dialog, col_spec [, options])
-dialog:create_align(col_spec [, options])
+pyui.create_align(dialog, col_spec [,text [, options]])
+dialog:create_align(col_spec [,text [, options]])
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `{first, last}` | Specification of the column-span that will be aligned
+`text` | `string` | Not used. Pass `nil` if options follow.
 `options` | `{...}` | Table of options
 
 ### Options
@@ -22,5 +22,5 @@ Type | Description
 `control_handle` | A handle to the newly created control
 
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [create_empty](pyui.create_empty)

@@ -56,6 +56,6 @@ The function returns a section handle.
 Minimum PYTHA Version: **V26**
 
 
-## See also:
+### See also:
 
 [pytha.delete_section](pytha.delete_section), [pytha.update_section](pytha.update_section), [pyplot.insert_section](pyplot.insert_section)

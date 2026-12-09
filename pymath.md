@@ -109,5 +109,5 @@ Bezier curves are a versatile tool to represent spatial splines and for interpol
 - [`pymath.clamp`](pymath.clamp) — clamp a number or vector into an interval (default `[0, 1]`)
 - [`pymath.smooth_step`](pymath.smooth_step) — smooth 0-to-1 ramp over an interval (numbers only)
 
-## See also:
+### See also:
 [Math functions](Math-functions)

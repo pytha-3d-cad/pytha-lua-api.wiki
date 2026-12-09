@@ -4,10 +4,9 @@ Create a scrollable group box to present related controls under a common caption
 pyui.create_scrollable_group_box(dialog, col_spec [,text [, options]])
 dialog:create_scrollable_group_box(col_spec, text [, options])
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `dialog` | `dialog_handle` | Dialog where the control is created
 `col_spec` | `integer` or `{first, last}` | Index of the column or specification of the column-span, where the control is placed.
 `text` | `string` | Initial text-content of the control
@@ -26,5 +25,5 @@ Type | Description
 
 There are no group-related events.
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [end_group_box](pyui.end_group_box), [set_control_text](pyui.set_control_text), [create_group_box](pyui.create_group_box), [create_foldable_group_box](pyui.create_foldable_group_box)

@@ -9,7 +9,7 @@ pytha.zoom_element(element, factor [,options])
 Parameter | Type | Description
 ---|---|---
 `element` | `element_handle` or `{...}` | A single element handle or a table of element handles
-`factor` | `{l_u,l_v,l_w}` | Table giving the new dimensions 
+`factor` | `{f_u,f_v,f_w}` | Table giving the scale factors along the three axes. A value of `0` keeps the size along this axis.
 `options` | `{...}` | Optional: a table that may contain the following options:
 `options.u_axis` | `{x,y,z}` | Local coordinate u-axis for the zooming
 `options.v_axis` | `{x,y,z}` | Local coordinate v-axis for the zooming

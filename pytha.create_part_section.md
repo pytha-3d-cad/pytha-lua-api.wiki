@@ -24,7 +24,7 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the new cross-section part, or `nil` if the plane does not cut the part.
 
-### Notes:
+### Remarks:
 
 - Holes in the cross-section are kept as inner loops of the same face, not as separate contours.
 - The input parts are not modified.

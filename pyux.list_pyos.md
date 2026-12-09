@@ -1,4 +1,4 @@
-Opens the file selector and returns a list of handles to all `.pyo` files in the given folder.
+Returns a list of handles to all `.pyo` and `.pyox` files in the given folder.
 
 ```lua
 pyux.list_pyos([folder [,rebrowse]]) 
@@ -7,13 +7,13 @@ pyux.list_pyos([folder [,rebrowse]])
 Parameter | Type | Description
 ---|---|---
 `folder` | `path_handle` | Optional: handle to a directory or file
-`rebrowse` | `boolean` | Optional: open the folder selection dialog also when `folder` is specified
+`rebrowse` | `boolean` | Optional: `true` opens the folder selection dialog, starting in `folder`
 ### Return value
 Type | Description
 ---|---
-`{path_handle, ...}` | Table containing path handles to all `.pyo` files in the selected folder. `nil` if selection was cancelled.
+`{path_handle, ...}` | Table containing path handles to all `.pyo` and `.pyox` files in the folder. `nil` if the selection was cancelled, or if neither `folder` nor `rebrowse` is given.
 
-By passing `folder` to the function, the file explorer will list all `.pyo` files in `folder`. Otherwise, the folder selection dialog will open.
+By passing `folder` to the function, the files of `folder` are listed. The folder selection dialog only opens if `rebrowse` is `true`.
 
 ### See also:
 

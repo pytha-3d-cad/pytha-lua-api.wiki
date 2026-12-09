@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `element_handle` | The part the x axis was set on, or `nil` if neither an edge nor a plate was found
 
-### Notes:
+### Remarks:
 
 - Works exactly like [`set_grain_direction`](pytha.set_grain_direction), including the free line case: if an edge connects the two coordinates it becomes the x axis edge, otherwise the line is taken as a direction line on the plate it lies on.
 - A plate keeps **one** x axis. A second call replaces the first.

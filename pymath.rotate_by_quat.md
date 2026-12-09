@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `w` | A new 3-vector, `v` rotated by `q` (about `center` if given).
 
-### Notes:
+### Remarks:
 See [pymath](pymath#quaternions) for the quaternion and vector representations.
 
 If many points need to be rotated, it's more performant to build the rotation matrix [`pymath.matrix_from_quat`](pymath.matrix_from_quat) and use matrix multiplication [`pymath.dot`](pymath.dot).

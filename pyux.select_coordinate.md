@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `{x,y,z}` | Coordinate of the picked point. `nil` if operation was cancelled.
 
-## See also:
+### See also:
 
 [pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.highlight_coordinate](pyux.highlight_coordinate), [pyux.select_part](pyux.select_part)
 

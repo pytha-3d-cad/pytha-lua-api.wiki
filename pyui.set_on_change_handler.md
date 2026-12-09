@@ -4,10 +4,9 @@ Sets the `on_change` handler for controls that support it. The change event is u
 pyui.set_on_change_handler(control, func)
 control:set_on_change_handler(func)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `control` | `control_handle` | A control handle returned by one of the `pyui.create_xxx` control creation functions
 `func` | `function` | A lua function that is invoked for every change event
 
@@ -16,7 +15,7 @@ control:set_on_change_handler(func)
 |---|---|
 `control_handle` | The `control` handle is returned again
 
-### Note:
+### Remarks:
 This handler is specific to the current modal environment / dialog and can only be set within a dialog.
 
 The parameters to the `on_change` handler differ slightly depending on the control on which it is used
@@ -45,5 +44,5 @@ end)
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [Control Gallery](pyui-Control-Gallery), [set_on_click_handler](pyui.set_on_click_handler), [create_text_box](pyui.create_text_box), [create_combo_box](pyui.create_combo_box), [create_drop_list](pyui.create_drop_list)

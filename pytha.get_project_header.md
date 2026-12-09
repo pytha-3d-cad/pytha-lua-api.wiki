@@ -15,6 +15,6 @@ Type | Description
 `string`, `string` | The name and the value of the project header line
 
 
-## See also:
+### See also:
 
 [pytha](pytha), [pytha Attributes Functions](pytha-Attributes-Functions), [set_project_header](pytha.set_project_header)

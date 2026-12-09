@@ -26,7 +26,7 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created part
 
-### Remarks
+### Remarks:
 This function is similar to [`create_circle`](pytha.create_circle), but attaches CAM stencil information as well. Note that the former takes a **diameter** parameter while `create_circle` takes a **radius**. 
 
 ### Version Support:

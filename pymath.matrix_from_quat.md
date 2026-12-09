@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `mat` | A new 3×3 rotation matrix, represented as an array of three row-vectors.
 
-### Notes:
+### Remarks:
 - `q` is normalized first, so a non-unit quaternion still yields a proper rotation matrix.
 - The inverse operation is [`pymath.quat_from_matrix`](pymath.quat_from_matrix).
 

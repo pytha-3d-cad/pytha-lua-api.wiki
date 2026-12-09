@@ -16,7 +16,7 @@ Type | Description
 ---|---
 `duplicates` | `{[i] = index, ...}` | Array parallel to `coordinates`. The entry is `nil` if the coordinate survives, otherwise it is the 1-based index of the surviving coordinate it belongs to.
 
-### Notes:
+### Remarks:
 
 - Two coordinates are duplicates if they differ by no more than `tolerance` in *each* coordinate direction. The test is therefore axis-aligned, not spherical: it accepts everything inside the cube of half-edge `tolerance` around a coordinate.
 - A surviving coordinate always carries a smaller index than the coordinates merged into it, and the reported index always refers to a surviving coordinate. Mappings never chain, and one forward pass over the result is enough to resolve them.

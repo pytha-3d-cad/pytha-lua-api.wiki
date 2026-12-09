@@ -14,7 +14,7 @@ Type | Description
 ---|---
 `result` | The curve point at `t`: a `number` if the control points are numbers, or a point of the same dimension if they are tables.
 
-### Notes:
+### Remarks:
 - All control points must be the same type; the dimension is taken from the first point.
 - For the tangent instead of the position, see [`pymath.eval_bezier_deriv`](pymath.eval_bezier_deriv).
 

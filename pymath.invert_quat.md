@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `q_inv` | A new quaternion, the inverse of `q`.
 
-### Notes:
+### Remarks:
 - This is the general inverse and is valid for non-unit quaternions. For a unit quaternion it equals the conjugate `{-x, -y, -z, w}`.
 - `pymath.multiply_quat(q, q_inv)` yields the identity quaternion `{0, 0, 0, 1}`.
 - `q` itself is not modified.

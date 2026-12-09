@@ -13,12 +13,12 @@ Type | Description
 ---|---
 `{material_handle, ...}` | A Lua array containing element handles of all materials found in the material file. The array is empty if the file contains no matching materials.
 
-### Note:
+### Remarks:
 
 Only materials whose stored material path matches the given file are returned. If the material file cannot be loaded, no value is returned.
 
 The returned handles can be passed to [`pytha.set_element_material`](pytha.set_element_material) like any other material handle.
 
-## See also:
+### See also:
 
 [pyio](pyio), [Path Handles](pytha-Path-Handles), [pyux.select_material](pyux.select_material), [pytha.set_element_material](pytha.set_element_material)

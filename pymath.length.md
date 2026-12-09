@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `len` | The 2-norm of `v`, or of `w - v` when `w` is given.
 
-### Notes:
+### Remarks:
 - Both vectors must have the same dimension.
 - The computation is overflow-safe: it stays accurate even for very large or small components.
 - For loose number arguments instead of a vector table, see the global `PYTHAGORAS(x, y, ...)` in [Math functions](Math-functions).

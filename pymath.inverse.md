@@ -13,7 +13,7 @@ Type | Description
 ---|---
 `result` | A new `n × n` matrix, the inverse of `m`, or `nil` if `m` is singular (not invertible).
 
-### Notes:
+### Remarks:
 - `m` must be square, otherwise an error is raised.
 
 See [pymath](pymath) for details on how a matrix is represented in the PYTHA Lua API.

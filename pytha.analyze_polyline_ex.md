@@ -22,11 +22,11 @@ Field | Type | Description
 `type` | `string` | `"open"` or `"closed"` indicates whether the chain is closed.
 `points` | `{{x,y,z}, ...}` | Coordinates of the chain points. The arc analysis is carried out in the local `u/w` plane, so the returned points lie in that plane (`v = 0`).
 `segments` | `{segment_1, segment_2, ...}` | Specification of the segments between consecutive points. A line segment is reported as an empty table `{}`. An arc segment contains the fields below.
-`segment.r` | `number` | Radius of the arc.
+`segment.radius` | `number` | Radius of the arc.
 `segment.orientation` | `"cw"` or `"ccw"` | Clockwise or counter-clockwise orientation of the arc.
 `segment.select_arc` | `"small"` or `"large"` | Selection of the small or large arc with that radius and orientation.
 
-### Notes:
+### Remarks:
 
 - The arc detection uses PYTHA's 2D analysis tolerance and angle settings.
 - The `segments` table is compatible with the `segments` parameter of [`create_polyline_ex`](pytha.create_polyline_ex), so a chain can be round-tripped between analysis and creation.

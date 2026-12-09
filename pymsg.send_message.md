@@ -46,6 +46,6 @@ A handler always runs in its own isolated execution and inherits the rights of t
 
 Minimum PYTHA Version: **V26**
 
-## See also:
+### See also:
 
 [pymsg](pymsg), [pymsg.list_message_handlers](pymsg.list_message_handlers), [config.xml: Message Handler Extension](config.xml-Message-Handler-Extension)

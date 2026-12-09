@@ -15,7 +15,7 @@ Type | Description
 ---|---
 `number` | The number of edges the edge banding was removed from
 
-### Notes:
+### Remarks:
 
 - A part or group handle removes the edge banding from every banded edge of those parts.
 - The edge on the opposite large face of the plate loses its banding as well.

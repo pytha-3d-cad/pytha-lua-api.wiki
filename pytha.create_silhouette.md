@@ -24,7 +24,7 @@ Type | Description
 ---|---
 `element_handle` | An element handle of the newly created silhouette part, or `nil` if the part has no silhouette.
 
-### Notes:
+### Remarks:
 
 - The projection direction is the `w_axis`. By default (no `origin` and no axes) the part is viewed along the global z-axis.
 - Only the outline is created; the result is a flat part in the `u/v` plane of the projection frame.

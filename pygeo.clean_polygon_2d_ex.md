@@ -29,7 +29,7 @@ Type | Description
 ---|---
 `loops` | `{{{u,v}, ...}, ...}` | Cleaned result as a list of loops. The outer loop is returned counter-clockwise, inner loops clockwise.
 
-### Notes:
+### Remarks:
 
 - This is a purely 2D cleanup function. Input and output use `u/v` coordinates only.
 - The input format is analogous to [`pytha.create_polygon_ex`](pytha.create_polygon_ex), but the function does not create geometry. It only cleans the loops and returns point coordinates.

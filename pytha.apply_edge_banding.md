@@ -39,7 +39,7 @@ local n = pytha.apply_edge_banding({
   }, material)
 ```
 
-### Notes:
+### Remarks:
 
 - The edge on the opposite large face of the plate is always banded along with the edge you name. It is not counted in the return value.
 - Only edges of the two largest faces of a plate can carry an edge banding. Coordinates without an edge, edges that belong to another face, and machining parts (drillings, grooves, milling) are skipped silently.

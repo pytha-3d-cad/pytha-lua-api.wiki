@@ -19,7 +19,7 @@ Type | Description
 ---|---
 `loops` | `{{{u,v}, ...}, ...}` | Cleaned result as a list of loops. The outer loop is returned counter-clockwise, inner loops clockwise.
 
-### Notes:
+### Remarks:
 
 - This is a purely 2D cleanup function. Input and output use `u/v` coordinates only.
 - The input is a single loop only. If multiple loops or holes are required, use [`pygeo.clean_polygon_2d_ex`](pygeo.clean_polygon_2d_ex).

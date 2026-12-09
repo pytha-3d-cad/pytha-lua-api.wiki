@@ -18,7 +18,7 @@ Type | Description
 ---|---
 `a` | The same table that was passed in, now holding the product (returned for convenience).
 
-### Notes:
+### Remarks:
 - `b` must be a square matrix (rank-2 tensor) whose size matches `a`'s last axis, otherwise an error is raised.
 - `a` and `b` must be different tables.
 - `nil` holes in `a` are filled with `0.0`, so the result is fully dense.

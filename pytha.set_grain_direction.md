@@ -29,7 +29,7 @@ pytha.set_grain_direction({ {0, 0, 19}, {600, 0, 19}, part })
 pytha.set_grain_direction({ {50, 50, 19}, {550, 350, 19}, part })
 ```
 
-### Notes:
+### Remarks:
 
 - A plate keeps **one** grain direction. A second call replaces the first, it does not add a second direction.
 - The edge on the opposite face of the plate is marked as well, and created if it does not exist yet, so the direction is visible from both sides.

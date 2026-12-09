@@ -11,6 +11,6 @@ Parameter | Type | Description
 
 To remove the highlight use [pyux.clear_highlights](pyux.clear_highlights)
 
-## See also:
+### See also:
 
 [pytha](pytha), [pyux](pyux), [pyux.clear_highlights](pyux.clear_highlights), [pyux.highlight_coordinate](pyux.highlight_coordinate)

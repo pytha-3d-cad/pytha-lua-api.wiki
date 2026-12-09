@@ -4,10 +4,9 @@ Sets up a timer and its handler function for timed-events in the current modal s
 pyux.set_timer_handler(handler)
 pyux.set_timer_handler(handler, existing_timer)
 ```
-### Parameters
 
-|| Type | Description |
-|---|---|---|
+Parameter | Type | Description
+---|---|---
 `handler` | `function` | A lua function that is invoked when the timer event occurs. `nil` will remove the handler.
 `existing_timer` | `timer_token` | Identifier of an existing timer
 
@@ -30,7 +29,7 @@ function on_timer_handler(info)
 `info.timer_id` | `timer_token` | Matches the return value of `set_timer_handler`
 
 
-### Note:
+### Remarks:
 
 This timer is specific to the current modal scope.
 
@@ -46,5 +45,5 @@ To create fluid animations in 3D space, [animations](pyux.set_animation_handler)
 Minimum PYTHA Version: **V26**
 
 
-## See also
+### See also:
 [pyux](pyux), [start_timer](pyux.start_timer), [stop_timer](pyux.start_timer), [set_animation_handler](pyux.set_animation_handler)
