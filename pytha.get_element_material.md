@@ -30,7 +30,7 @@ local sel = pyux.select_part(false)
 if sel then
     local mat = pytha.get_element_material(sel[1])
     if mat then
-        print("Material:", pytha.get_element_name(mat))
+        print("Material:", pytha.get_element_attribute(mat, "name"))
     else
         print("No material assigned.")
     end

@@ -80,6 +80,7 @@ Read an attribute back:
 ```lua
 local r = pytha.get_element_attribute(brass, "reflective")  -- returns number
 local c = pytha.get_element_attribute(brass, "color")       -- returns {r, g, b}
+local n = pytha.get_element_attribute(brass, "name")        -- returns the name of the material
 ```
 
 Create a material with a texture shipped in the plugin folder:
