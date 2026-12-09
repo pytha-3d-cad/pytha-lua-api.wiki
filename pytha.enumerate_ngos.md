@@ -14,6 +14,8 @@ end
 
 where `ngo` is an [`element handle`](pytha-Element-Handles).
 
+The set of NGOs is fixed when the loop starts: elements deleted in the loop body are skipped, newly created ones are not visited.
+
 ### See also:
 
 [pytha](pytha), [element handles](pytha-Element-Handles), [enumerate_parts](pytha.enumerate_parts), [enumerate_groups](pytha.enumerate_groups), [create_ngo](pytha.create_ngo)
