@@ -13,9 +13,9 @@ Parameter | Type | Description
 ### Return value
 Type | Description
 ---|---
-`string` | One of the following values `"part"`, `"group"`, `"ngo"`
+`string` | One of the following values `"part"`, `"group"`, `"ngo"`, `"camera"`
 
 
-## See also:
+### See also:
 
 [pytha](pytha), [Element Handles](pytha-Element-Handles), [Groups](pytha-Groups)

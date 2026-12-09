@@ -22,6 +22,7 @@ The PYTHA Lua API is split into different namespaces which have their own docume
 - [pyui](pyui) for creating user interfaces like dialog boxes
 - [pyio](pyio) for file IO and persisting settings
 - [pyux](pyux) for user interactions with the scene
+- [pyview](pyview) for the view, cameras, layers and display of the graphics
 - [pyplot](pyplot) for creating and managing plot sheets, details, sections and annotations
 - [pydim](pydim) for creating dimensions in the model
 - [pymsg](pymsg) for cooperation between plugins via message handlers

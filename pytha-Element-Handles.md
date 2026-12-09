@@ -4,6 +4,8 @@ All functions in the [[pytha]] api that create an element (like [`create_block`]
 
 When the underlying element of an element handle is deleted, e.g. [`pytha.delete_element()`](pytha.delete_element), you might still have orphaned handles to the deleted element. But those are not very useful any more.
 
+The cameras of the camera list are referred to by element handles of type `"camera"`, see [pyview](pyview#cameras).
+
 To determine the type of element referenced by an element handle, use [`get_element_type`](pytha.get_element_type).
 
 ## See also:
