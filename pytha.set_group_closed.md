@@ -21,4 +21,4 @@ Minimum PYTHA Version: **V26**
 
 ### See also:
 
-[pytha](pytha), [element handles](pytha-Element-Handles), [get_group_closed](pytha.get_group_closed)
+[pytha](pytha), [element handles](pytha-Element-Handles), [get_group_closed](pytha.get_group_closed), [set_group_parts_list_mode](pytha.set_group_parts_list_mode)
