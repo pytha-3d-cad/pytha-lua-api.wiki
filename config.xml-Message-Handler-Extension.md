@@ -42,7 +42,7 @@ A message handler runs with the same rights as the plugin scope that sent the me
 
 ### Version Support:
 
-Minimum PYTHA Version: **V26**
+Minimum PYTHA Version: **V27**
 
 ### See also:
 

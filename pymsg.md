@@ -24,5 +24,9 @@ The `subject` and `value` passed to a handler, and the `status` and `value` it r
 
 Anything else (functions, for example) is transferred as `nil`. Tables are transferred the same way whether they appear as values or as keys (their contents are copied recursively in both cases). When a table *key* cannot be transferred — i.e. the key itself is of a non-transferable type — that key/value pair is dropped.
 
+### Version Support:
+
+Minimum PYTHA Version: **V27**
+
 ### See also:
 [config.xml: Message Handler Extension](config.xml-Message-Handler-Extension), [pytha](pytha), [pyio](pyio)

@@ -44,7 +44,7 @@ A handler always runs in its own isolated execution and inherits the rights of t
 
 ### Version Support:
 
-Minimum PYTHA Version: **V26**
+Minimum PYTHA Version: **V27**
 
 ### See also:
 
